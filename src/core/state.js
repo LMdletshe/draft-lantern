@@ -2,6 +2,7 @@ const roleState = Object.fromEntries(roles.map((role) => [role, null]));
 const favoriteState = Object.fromEntries(roles.map((role) => [role, null]));
 
 let activeRole = "All";
+let championPoolExpanded = false;
 let activeTierRole = "All";
 let activeExplorerClass = "All";
 let activeExplorerSubclass = "All";

@@ -26,16 +26,26 @@ function renderAll() {
 document.querySelectorAll(".role-tab").forEach((button) => {
   button.addEventListener("click", () => {
     activeRole = button.dataset.role;
-    document.querySelectorAll(".role-tab").forEach((tab) => tab.classList.toggle("is-active", tab === button));
+    championPoolExpanded = true;
+    document.querySelectorAll(".role-tab").forEach((tab) => {
+      tab.classList.toggle("is-active", tab === button);
+      tab.setAttribute("aria-pressed", String(tab === button));
+    });
     renderChampionGrid();
   });
 });
 
-champSearch.addEventListener("input", renderChampionGrid);
+champSearch.addEventListener("input", searchChampionPool);
+champSearch.addEventListener("keydown", handleChampionPoolKeydown);
+championGrid.addEventListener("keydown", handleChampionPoolKeydown);
+toggleChampionPool.addEventListener("click", () => {
+  championPoolExpanded = !championPoolExpanded;
+  renderChampionGrid();
+});
 
 championGrid.addEventListener("click", (event) => {
   const pick = event.target.closest("[data-champion]");
-  if (pick) selectChampion(pick.dataset.champion, pick.dataset.role);
+  if (pick) selectChampionFromPool(pick.dataset.champion, pick.dataset.role);
 });
 
 draftSlots.addEventListener("click", (event) => {

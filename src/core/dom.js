@@ -1,5 +1,7 @@
 const championGrid = document.querySelector("#championGrid");
 const champSearch = document.querySelector("#champSearch");
+const toggleChampionPool = document.querySelector("#toggleChampionPool");
+const championPoolStatus = document.querySelector("#championPoolStatus");
 const draftSlots = document.querySelector("#draftSlots");
 const scoreBars = document.querySelector("#scoreBars");
 const gamePlan = document.querySelector("#gamePlan");

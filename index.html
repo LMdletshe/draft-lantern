@@ -5,13 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#101419" />
     <title>Draft Lantern</title>
-    <link rel="stylesheet" href="src/styles/styles.css?v=20261201-all-roles" />
+    <link rel="stylesheet" href="src/styles/styles.css?v=20261201-champion-search" />
     <link rel="stylesheet" href="src/styles/premade.css?v=20261201-premade-library" />
     <link rel="stylesheet" href="src/styles/tier-list.css?v=20261201-all-roles" />
     <link rel="stylesheet" href="src/styles/matchups.css?v=20261201-all-roles" />
     <link rel="stylesheet" href="src/styles/draft-room.css" />
     <link rel="stylesheet" href="src/styles/learn.css" />
-    <link rel="stylesheet" href="src/styles/responsive.css?v=20261201-premade-scroll" />
+    <link rel="stylesheet" href="src/styles/responsive.css?v=20261201-champion-search" />
+    <link rel="stylesheet" href="src/styles/team-builder.css?v=20261201-champion-search" />
   </head>
   <body>
     <main class="app-shell">
@@ -61,43 +62,38 @@
 
       <section id="builderView" class="app-view is-hidden" aria-label="Team builder">
         <div class="workspace">
-        <aside class="panel roster-panel">
-          <div class="panel__header">
-            <div>
-              <p class="eyebrow">Champion Pool</p>
-              <h2>Pick by role</h2>
-            </div>
-            <div class="header-actions">
-              <span id="dataStatus" class="data-status">Curated data</span>
-              <button id="resetDraft" class="icon-button" type="button" aria-label="Reset draft" title="Reset draft">
-                &#8634;
-              </button>
-            </div>
-          </div>
-
-          <div class="controls">
+        <section class="panel champion-picker" aria-label="Choose champions">
+          <div class="champion-picker__toolbar">
             <label class="search-field">
-              <span>Search</span>
-              <input id="champSearch" type="search" placeholder="Ahri, tank, engage..." autocomplete="off" />
+              <span>Find a champion</span>
+              <input id="champSearch" type="search" placeholder="Search name, class or playstyle…" autocomplete="off" aria-controls="championGrid" aria-describedby="championPoolStatus" />
             </label>
 
-            <div class="role-tabs" role="tablist" aria-label="Filter champions by role">
-              <button class="role-tab is-active" type="button" data-role="All">All</button>
-              <button class="role-tab" type="button" data-role="Top">Top</button>
-              <button class="role-tab" type="button" data-role="Jungle">Jungle</button>
-              <button class="role-tab" type="button" data-role="Mid">Mid</button>
-              <button class="role-tab" type="button" data-role="ADC">ADC</button>
-              <button class="role-tab" type="button" data-role="Support">Support</button>
+            <div class="champion-picker__roles">
+              <span>Pick for a role</span>
+              <div class="role-tabs" role="group" aria-label="Filter champions by role">
+                <button class="role-tab is-active" type="button" data-role="All" aria-pressed="true">All</button>
+                <button class="role-tab" type="button" data-role="Top" aria-pressed="false">Top</button>
+                <button class="role-tab" type="button" data-role="Jungle" aria-pressed="false">Jungle</button>
+                <button class="role-tab" type="button" data-role="Mid" aria-pressed="false">Mid</button>
+                <button class="role-tab" type="button" data-role="ADC" aria-pressed="false">ADC</button>
+                <button class="role-tab" type="button" data-role="Support" aria-pressed="false">Support</button>
+              </div>
             </div>
+            <button id="toggleChampionPool" class="text-button" type="button" aria-expanded="false" aria-controls="championGrid">Browse roster</button>
+          </div>
 
+          <div class="champion-picker__meta">
             <label class="toggle-field">
               <input id="allowOffRolePicks" type="checkbox" />
               <span>Include off-role picks</span>
             </label>
+            <p id="championPoolStatus" role="status" aria-atomic="true">Search or choose a role to add a champion.</p>
+            <span id="dataStatus" class="data-status">Curated data</span>
           </div>
 
-          <div id="championGrid" class="champion-grid" aria-live="polite"></div>
-        </aside>
+          <div id="championGrid" class="champion-grid" role="region" aria-label="Champion search results" hidden></div>
+        </section>
 
         <section class="draft-panel">
           <div class="panel__header">
@@ -109,6 +105,7 @@
               <div id="teamRating" class="rating-pill">Starter</div>
               <button id="saveDraft" class="text-button" type="button">Save</button>
               <button id="shareDraft" class="text-button" type="button">Copy link</button>
+              <button id="resetDraft" class="icon-button" type="button" aria-label="Reset draft" title="Reset draft">&#8634;</button>
             </div>
           </div>
 
@@ -425,10 +422,10 @@
     <script src="src/data/ability-evidence.js?v=20261105-qualified-matchups"></script>
     <script src="src/data/matchup-outcomes.js?v=20261201-all-roles"></script>
     <script src="src/data/team-synergies.js?v=20261201-all-roles"></script>
-    <script src="src/core/state.js?v=20261201-all-roles"></script>
-    <script src="src/core/dom.js?v=20261201-all-roles"></script>
+    <script src="src/core/state.js?v=20261201-champion-search"></script>
+    <script src="src/core/dom.js?v=20261201-champion-search"></script>
     <script src="src/core/utils.js?v=20261201-all-roles"></script>
-    <script src="src/features/team-builder.js?v=20261201-all-roles"></script>
+    <script src="src/features/team-builder.js?v=20261201-champion-search"></script>
     <script src="src/features/draft-analysis.js"></script>
     <script src="src/features/team-synergy.js?v=20261201-all-roles"></script>
     <script src="src/features/recommendations.js?v=20261201-all-roles"></script>
@@ -441,7 +438,7 @@
     <script src="src/features/matchups.js?v=20261201-all-roles"></script>
     <script src="src/features/persistence.js"></script>
     <script src="src/features/draft-room.js"></script>
-    <script src="src/core/app.js?v=20261201-premade-library"></script>
+    <script src="src/core/app.js?v=20261201-champion-search"></script>
     <script src="src/features/learn.js"></script>
     <script src="src/guides/top-lane-theory.js"></script>
     <script src="src/guides/jungle-theory.js"></script>

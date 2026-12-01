@@ -1,17 +1,4 @@
 @media (max-width: 1120px) {
-  .workspace {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .roster-panel {
-    min-height: 0;
-  }
-
-  .champion-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    max-height: 460px;
-  }
-
   .recommendation-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -252,31 +239,7 @@
     min-height: 42px;
   }
 
-  .champion-grid {
-    grid-template-columns: 1fr;
-    max-height: min(58vh, 520px);
-    padding-right: 2px;
-  }
-
-  .champion-card {
-    min-height: 0;
-  }
-
-  .champion-card__pick {
-    min-height: 104px;
-    grid-template-columns: 44px minmax(0, 1fr);
-    gap: 10px;
-    padding: 10px 42px 10px 10px;
-  }
-
-  .champion-card .champion-icon {
-    width: 44px;
-    height: 44px;
-    font-size: 0.76rem;
-  }
-
   .draft-panel,
-  .roster-panel,
   .score-panel,
   .analysis-grid > .panel,
   .matchup-panel,

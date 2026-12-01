@@ -19,30 +19,32 @@ function renderChampionGrid() {
       return a.name.localeCompare(b.name);
     });
 
+  championGrid.hidden = !championPoolExpanded;
+  toggleChampionPool.setAttribute("aria-expanded", String(championPoolExpanded));
+  toggleChampionPool.textContent = championPoolExpanded ? "Hide results"
+    : query || activeRole !== "All" ? "Show matches" : "Browse roster";
+  championPoolStatus.textContent = championPoolExpanded
+    ? `${filtered.length} champion${filtered.length === 1 ? "" : "s"}${activeRole === "All" ? "" : ` for ${activeRole}`}. Select a pick to add and lock it. Esc closes results.`
+    : "Search by name, class or playstyle, or choose a role to add a champion.";
+  if (!championPoolExpanded) {
+    championGrid.innerHTML = "";
+    return;
+  }
+
   championGrid.innerHTML = filtered
     .map((champion) => {
       const primaryRole = activeRole !== "All" ? activeRole : champion.roles[0];
       const roleFit = getRoleFit(champion, primaryRole);
-      const title = champion.official?.title ? `, ${champion.official.title}` : "";
-      const sourceTag = champion.generated ? `<span class="tag tag--generated">modeled profile</span>` : "";
-      const offRoleTag = roleFit.offRole
-        ? `<span class="off-role-note">${escapeHtml(roleFit.label)} ${escapeHtml(primaryRole)}</span>`
-        : "";
+      const pickedRole = roles.find(role => roleState[role] === champion.name);
+      const roleLabel = roleFit.offRole ? `${roleFit.label} ${primaryRole}` : champion.roles.join(" / ");
       return `
-        <article class="champion-card">
-          <button class="champion-card__pick" type="button" data-champion="${escapeHtml(champion.name)}" data-role="${escapeHtml(primaryRole)}" aria-label="Add ${escapeHtml(champion.name)} as ${escapeHtml(primaryRole)}">
-            ${getChampionIconMarkup(champion)}
+        <article class="champion-card ${pickedRole ? "is-picked" : ""}">
+          <button class="champion-card__pick" type="button" data-champion="${escapeHtml(champion.name)}" data-role="${escapeHtml(primaryRole)}" aria-label="Add ${escapeHtml(champion.name)} as ${escapeHtml(primaryRole)}" aria-pressed="${Boolean(pickedRole)}">
+            ${getChampionIconMarkup(champion, "small")}
             <div class="champion-card__body">
-              <div class="champion-card__top">
-                <h3>${escapeHtml(champion.name)}${escapeHtml(title)}</h3>
-                <span class="role-chip">${escapeHtml(champion.roles.join(" / "))}</span>
-              </div>
-              <p>${escapeHtml(champion.style)}. ${escapeHtml(champion.beginner)}</p>
-              <div class="tags">
-                ${champion.tags.slice(0, 3).map((tag) => `<span class="tag tag--${escapeHtml(tag)}">${escapeHtml(tag)}</span>`).join("")}
-                ${offRoleTag}
-                ${sourceTag}
-              </div>
+              <h3>${escapeHtml(champion.name)}</h3>
+              <span class="champion-card__roles ${roleFit.offRole ? "off-role-note" : ""}">${escapeHtml(roleLabel)}</span>
+              ${pickedRole ? `<span class="champion-card__selected">Picked · ${escapeHtml(pickedRole)}</span>` : ""}
             </div>
           </button>
           <button class="champion-card__info" type="button" data-details="${escapeHtml(champion.name)}" aria-label="View ${escapeHtml(champion.name)} details" title="Champion details">i</button>
@@ -54,6 +56,33 @@ function renderChampionGrid() {
   if (!filtered.length) {
     championGrid.innerHTML = `<p class="empty-state">No champions found. Try a role, name, or idea like "poke", "engage", "scaling", or "peel".</p>`;
   }
+}
+
+function searchChampionPool() {
+  championPoolExpanded = Boolean(champSearch.value.trim()) || activeRole !== "All";
+  renderChampionGrid();
+}
+
+function handleChampionPoolKeydown(event) {
+  if (event.key === "Escape") {
+    event.preventDefault();
+    championPoolExpanded = false;
+    renderChampionGrid();
+    champSearch.focus();
+  } else if (event.key === "ArrowDown" && event.target === champSearch) {
+    event.preventDefault();
+    championPoolExpanded = true;
+    renderChampionGrid();
+    championGrid.querySelector("[data-champion]")?.focus();
+  }
+}
+
+function selectChampionFromPool(name, role) {
+  if (!getChampion(name)) return;
+  championPoolExpanded = false;
+  champSearch.value = "";
+  selectChampion(name, role);
+  champSearch.focus();
 }
 
 function renderDraftSlots() {

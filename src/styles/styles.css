@@ -153,7 +153,7 @@ h2 {
 
 .workspace {
   display: grid;
-  grid-template-columns: minmax(320px, 420px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: 18px;
   margin-top: 18px;
   min-width: 0;
@@ -174,11 +174,6 @@ h2 {
 .draft-panel {
   border-radius: 8px;
   padding: 18px;
-}
-
-.roster-panel {
-  min-height: 720px;
-  padding: 16px;
 }
 
 .panel__header {
@@ -349,84 +344,6 @@ select:focus {
   color: var(--text);
 }
 
-.champion-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 10px;
-  margin-top: 14px;
-  max-height: 582px;
-  overflow: auto;
-  padding-right: 4px;
-}
-
-.champion-card {
-  position: relative;
-  min-height: 108px;
-  min-width: 0;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.015));
-  color: inherit;
-  overflow: hidden;
-  transition:
-    border-color 160ms ease,
-    transform 160ms ease,
-    background 160ms ease;
-}
-
-.champion-card__pick {
-  width: 100%;
-  min-height: 108px;
-  border: 0;
-  background: transparent;
-  color: inherit;
-  padding: 12px 44px 12px 12px;
-  text-align: left;
-  display: grid;
-  grid-template-columns: 52px minmax(0, 1fr);
-  gap: 12px;
-}
-
-.champion-card__info {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  display: grid;
-  width: 28px;
-  height: 28px;
-  place-items: center;
-  border: 1px solid var(--line);
-  border-radius: 50%;
-  background: rgba(16, 22, 29, 0.92);
-  color: var(--muted);
-  font-size: 0.76rem;
-  font-weight: 900;
-  z-index: 2;
-}
-
-.champion-card__info:hover {
-  border-color: var(--blue);
-  color: var(--text);
-}
-
-.champion-card:hover {
-  transform: translateY(-1px);
-  background: linear-gradient(135deg, rgba(215, 172, 85, 0.1), rgba(255, 255, 255, 0.025));
-}
-
-.champion-card__top {
-  display: flex;
-  align-items: start;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 8px;
-  min-width: 0;
-}
-
-.champion-card__body {
-  min-width: 0;
-}
-
 .champion-icon {
   width: 52px;
   height: 52px;
@@ -448,11 +365,7 @@ select:focus {
   font-size: 0.75rem;
 }
 
-.champion-card h3 {
-  margin: 0;
-  font-size: 1rem;
-  overflow-wrap: anywhere;
-}
+
 
 .role-chip,
 .tag,
@@ -470,12 +383,7 @@ select:focus {
   white-space: nowrap;
 }
 
-.champion-card p {
-  margin-bottom: 10px;
-  color: var(--muted);
-  font-size: 0.84rem;
-  line-height: 1.4;
-}
+
 
 .tags {
   display: flex;

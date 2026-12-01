@@ -48,6 +48,7 @@ src/
     team-theory.js
   styles/
     styles.css             # Global shell, team builder, recommendations, warnings
+    team-builder.css       # Compact champion picker and draft layout breakpoints
     premade.css            # Premade comp styles
     matchups.css           # Champion explorer, matchups, and champion dialog
     tier-list.css          # Tier List page, role filters and ranking rows
@@ -96,6 +97,7 @@ Do not convert files to ES modules unless the deployment model is changed delibe
 - Put best-comp templates, variations, and pair/favorite composition data in `src/data/compositions.js`.
 - Put shared helpers and Data Dragon roster/kit hydration in `src/core/utils.js`.
 - Put feature-specific rendering and behavior in the matching `src/features` file.
+- Team Builder uses a full-width draft with a collapsible champion search above it. Picker rendering and keyboard behavior belong in `src/features/team-builder.js`, disclosure state in `src/core/state.js`, and styles in `src/styles/team-builder.css`. Search and role selection open results; adding a pick closes them and returns focus to search. Arrow Down enters results and Escape closes them. Keep native/off-role eligibility and locked-core behavior intact; tests are in `tests/champion-picker.test.cjs`.
 - Reviewed synergy groups start on All roles. Each target role must remove its own outgoing pick before researching replacements. Keep candidate eligibility and source-drift checks in `src/features/team-synergy.js`, and validate every champion-to-target-role cell in `scripts/check-team-synergy.cjs`.
 - Keep reviewed rune identities/effects in `src/data/runes.js` and rune page
   validation/rendering in `src/features/runes.js`. Both counter views must use
