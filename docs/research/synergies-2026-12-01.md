@@ -1,5 +1,9 @@
 # Synergy source review, 2026-12-01
 
+This records the first expansion to 311 pairs. The later
+[all-lane source review](synergy-all-roles-2026-12-01.md) extends the library to
+565 pairs and checks every champion against all five target roles.
+
 Riot Data Dragon 16.23.1; retrieved 2026-12-01T10:53:25.261Z.
 
 ## Scope and method

@@ -29,8 +29,10 @@ function getResearchedTeamRecommendations(team, role, options = {}) {
     .map((candidate) => {
       const links = teamSynergyResearch.rules
         .filter((rule) => rule.champions.includes(candidate.name))
-        .map((rule) => ({ rule, ally: team.find((ally) => ally.name !== candidate.name && rule.champions.includes(ally.name)), inspection: inspectSynergyRule(rule) }))
-        .filter((link) => link.ally && link.inspection.usable)
+        .map((rule) => ({ rule, ally: team.find((ally) => ally.name !== candidate.name && rule.champions.includes(ally.name)) }))
+        .filter((link) => link.ally)
+        .map((link) => ({ ...link, inspection: inspectSynergyRule(link.rule) }))
+        .filter((link) => link.inspection.usable)
         .sort((a, b) => Number(b.rule.goals.includes(goalId)) - Number(a.rule.goals.includes(goalId))
           || a.rule.priority - b.rule.priority || a.rule.id.localeCompare(b.rule.id));
       if (!links.length) return null;
@@ -64,14 +66,21 @@ function getTeamSynergyCoverage() {
   }
   let championsCovered = 0;
   let rolesCovered = 0;
+  let targetRolesCovered = 0;
+  let allRolesChampionsCovered = 0;
   for (const champion of champions) {
     const coveredRoles = champion.roles.filter((role) => [...partners.get(champion.name)]
       .some((name) => getChampion(name).roles.some((partnerRole) => partnerRole !== role)));
     rolesCovered += coveredRoles.length;
     if (coveredRoles.length === champion.roles.length) championsCovered += 1;
+    const targetRoles = roles.filter((role) => [...partners.get(champion.name)]
+      .some((name) => getChampion(name).roles.includes(role)));
+    targetRolesCovered += targetRoles.length;
+    if (targetRoles.length === roles.length) allRolesChampionsCovered += 1;
   }
   return { championsTotal: champions.length, championsCovered,
-    rolesTotal: champions.reduce((sum, champion) => sum + champion.roles.length, 0), rolesCovered, pairs };
+    rolesTotal: champions.reduce((sum, champion) => sum + champion.roles.length, 0), rolesCovered, pairs,
+    targetRolesTotal: champions.length * roles.length, targetRolesCovered, allRolesChampionsCovered };
 }
 
 function renderSynergyEvidence(link) {

@@ -104,7 +104,7 @@ function scoreRecommendation(candidate, team, role, goalId = "balanced") {
 
 function getRecommendationRole() {
   const requested = recommendRole?.value;
-  return requested || roles.find((role) => !roleState[role]) || "Top";
+  return roles.includes(requested) ? requested : "All";
 }
 
 function getRecommendationsForTeam(team, role, excludedNames = new Set(), options = {}) {
@@ -134,44 +134,24 @@ function expandSynergySuggestions() {
   renderRecommendations();
 }
 
-function renderRecommendations() {
-  if (!recommendRole) return;
-
-  const previous = recommendRole.value;
-  recommendRole.innerHTML = optionList(roles, previous || roles.find((role) => !roleState[role]) || "Top");
-  const role = getRecommendationRole();
-  recommendRole.value = role;
-  // A replacement must fit the four remaining slots, not its outgoing pick.
-  const team = roles.filter((slot) => slot !== role && roleState[slot])
-    .map((slot) => getChampion(roleState[slot])).filter(Boolean);
-  const goalId = recommendGoal?.value || "balanced";
-  const context = JSON.stringify([role, goalId, roles.map((slot) => roleState[slot]), riotData.status, riotData.version, riotData.detailedChampions]);
-  if (context !== synergySuggestionContext) synergySuggestionLimit = 3;
-  synergySuggestionContext = context;
-  const qualified = getResearchedTeamRecommendations(team, role, {
-    goalId, excludedNames: new Set(selectedChampions().map((champion) => champion.name))
+function getRecommendationGroups(selection = "All", goalId = "balanced") {
+  const excludedNames = new Set(selectedChampions().map((champion) => champion.name));
+  return (selection === "All" ? roles : [selection]).map((role) => {
+    // Each replacement is evaluated against the other four slots.
+    const team = roles.filter((slot) => slot !== role && roleState[slot])
+      .map((slot) => getChampion(roleState[slot])).filter(Boolean);
+    return { role, team, currentPick: roleState[role],
+      picks: getResearchedTeamRecommendations(team, role, { goalId, excludedNames }) };
   });
-  synergySuggestionsAvailable = qualified.length;
-  const picks = qualified.slice(0, synergySuggestionLimit);
-  const coverage = getTeamSynergyCoverage();
-  teamSynergyCoverage.textContent = `Reviewed partners for ${coverage.championsCovered}/${coverage.championsTotal} champions and ${coverage.rolesCovered}/${coverage.rolesTotal} supported champion roles · ${coverage.pairs} usable pairs. This does not cover every possible pair or guarantee a pick for every open role.`;
-  recommendMore.hidden = qualified.length <= 3;
-  recommendMore.setAttribute("aria-expanded", String(synergySuggestionLimit > 3));
-  recommendMore.textContent = synergySuggestionLimit < 6 ? "Show up to six reviewed picks"
-    : synergySuggestionLimit < qualified.length ? `Show all ${qualified.length} reviewed picks` : "Show top three picks";
-  recommendationStatus.textContent = !team.length
-    ? "Add a champion in another role first to find researched partners."
-    : !qualified.length
-      ? `No reviewed ${role} synergy picks for these teammates yet. Browse the champion pool to choose manually; generic matches are not used to fill this list.`
-      : `Showing ${picks.length} of ${qualified.length} qualifying ${role} picks${roleState[role] ? ` to replace ${roleState[role]}` : ""}. Native roles only. ${qualified.length < 3 ? "Fewer than three qualify; no filler picks." : ""}`;
+}
 
-  recommendations.innerHTML = picks
-    .map((result, index) => `
+function renderRecommendationCard(result, index) {
+  return `
       <article class="recommendation-card">
         <div class="recommendation-card__top">
           ${getChampionIconMarkup(result.candidate, "small")}
           <div>
-            <h3>${escapeHtml(result.candidate.name)}</h3>
+            <h4>${escapeHtml(result.candidate.name)}</h4>
             <span>${escapeHtml(result.role)} &middot; ${escapeHtml(getDifficulty(result.candidate))} &middot; ${result.partners} researched partner${result.partners === 1 ? "" : "s"}</span>
           </div>
           <strong aria-label="Suggestion ${index + 1}">#${index + 1}</strong>
@@ -180,10 +160,50 @@ function renderRecommendations() {
         ${result.links.length > 1 ? `<details class="synergy-other"><summary>${result.links.length - 1} more researched connection${result.links.length > 2 ? "s" : ""}</summary>${result.links.slice(1).map(renderSynergyEvidence).join("")}</details>` : ""}
         <details class="synergy-fit"><summary>Modeled team fit</summary><p>${escapeHtml(result.reasons.join(" "))} These broad traits help order qualifying picks; they do not prove the combo or a win-rate advantage.</p></details>
         <div class="recommendation-card__actions">
-          <button class="text-button" type="button" data-recommend="${escapeHtml(result.candidate.name)}" data-role="${escapeHtml(result.role)}">Add pick</button>
+          <button class="text-button" type="button" data-recommend="${escapeHtml(result.candidate.name)}" data-role="${escapeHtml(result.role)}">${roleState[result.role] ? `Replace ${escapeHtml(roleState[result.role])}` : "Add pick"}</button>
           <button class="icon-button icon-button--small" type="button" data-details="${escapeHtml(result.candidate.name)}" aria-label="View ${escapeHtml(result.candidate.name)} details">i</button>
         </div>
       </article>
-    `)
-    .join("");
+    `;
+}
+
+function getRecommendationGroupStatus(group) {
+  if (!group.team.length) return group.currentPick
+    ? `${group.currentPick} already occupies ${group.role}. Add another teammate to research replacements here.`
+    : "Add a champion in another role first to find researched partners.";
+  if (!group.picks.length) return `No reviewed ${group.role} synergy picks for these teammates yet. Browse the champion pool to choose manually.`;
+  return `Showing ${Math.min(synergySuggestionLimit, group.picks.length)} of ${group.picks.length} qualifying ${group.role} picks${group.currentPick ? ` to replace ${group.currentPick}` : ""}.${group.picks.length < 3 ? " Fewer than three qualify; no filler picks." : ""}`;
+}
+
+function renderRecommendations() {
+  if (!recommendRole) return;
+  const selection = getRecommendationRole();
+  recommendRole.innerHTML = `<option value="All" ${selection === "All" ? "selected" : ""}>All roles</option>` + optionList(roles, selection);
+  recommendRole.value = selection;
+  const goalId = recommendGoal?.value || "balanced";
+  const context = JSON.stringify([selection, goalId, roles.map((slot) => roleState[slot]), riotData.status, riotData.version, riotData.detailedChampions]);
+  if (context !== synergySuggestionContext) synergySuggestionLimit = 3;
+  synergySuggestionContext = context;
+  const groups = getRecommendationGroups(selection, goalId);
+  synergySuggestionsAvailable = Math.max(0, ...groups.map(group => group.picks.length));
+  const coverage = getTeamSynergyCoverage();
+  teamSynergyCoverage.textContent = `Reviewed partners in all five roles for ${coverage.allRolesChampionsCovered}/${coverage.championsTotal} champions · ${coverage.pairs} usable pairs. Selected picks and changed evidence can reduce the available choices.`;
+  recommendMore.hidden = synergySuggestionsAvailable <= 3;
+  recommendMore.setAttribute("aria-expanded", String(synergySuggestionLimit > 3));
+  const perRole = selection === "All" ? " per role" : "";
+  recommendMore.textContent = synergySuggestionLimit < 6 ? `Show up to six reviewed picks${perRole}`
+    : synergySuggestionLimit < synergySuggestionsAvailable ? `Show all reviewed picks${perRole}` : `Show top three picks${perRole}`;
+  const populated = groups.filter(group => group.picks.length);
+  const shown = populated.reduce((sum, group) => sum + Math.min(synergySuggestionLimit, group.picks.length), 0);
+  const available = populated.reduce((sum, group) => sum + group.picks.length, 0);
+  recommendationStatus.textContent = !selectedChampions().length
+    ? "Add a champion to see researched partners across the other lanes."
+    : selection === "All" ? `Showing ${shown} of ${available} qualifying picks across ${populated.length} roles. Native roles only.`
+      : getRecommendationGroupStatus(groups[0]) + " Native roles only.";
+  recommendations.innerHTML = !selectedChampions().length ? "" : groups.map(group => `
+    <section class="recommendation-role" aria-label="${escapeHtml(group.role)} synergy picks" data-synergy-role="${escapeHtml(group.role)}">
+      <div class="recommendation-role__heading"><h3>${escapeHtml(group.role)}</h3><span>${group.currentPick ? `${group.picks.length ? "Replacing" : "Selected"} ${escapeHtml(group.currentPick)}` : "Open role"}</span></div>
+      ${selection === "All" ? `<p class="recommendation-status">${escapeHtml(getRecommendationGroupStatus(group))}</p>` : ""}
+      <div class="recommendation-grid">${group.picks.slice(0, synergySuggestionLimit).map(renderRecommendationCard).join("")}</div>
+    </section>`).join("");
 }

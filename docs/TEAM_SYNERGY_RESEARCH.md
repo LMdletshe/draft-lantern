@@ -1,14 +1,18 @@
 # Team Builder synergy research
 
-Reviewed 2026-12-01 against live Riot Data Dragon **16.23.1**: **311 champion
-pairs, all 173 champions, 306 referenced abilities**. All **263 supported
-champion-role combinations** have a usable partner in another role. Full records and official
+Reviewed 2026-12-01 against live Riot Data Dragon **16.23.1**: **565 champion
+pairs, all 173 champions, 455 referenced abilities**. Each champion has a usable
+partner in every target role, covering **865 champion-to-role cells**. All **263
+supported champion-role combinations** retain partners across the other lanes. Full records and official
 source URLs live in `src/data/team-synergies.js`.
 
 ## Shortlist contract
 
-- Show up to three picks initially. The button expands to six, then all
-  qualifying reviewed candidates, then collapses to three. It appears only
+- Start on **All roles**, grouping Top, Jungle, Mid, ADC and Support suggestions.
+  The role selector can focus one lane. Adding a first champion retains all-role
+  browsing, and resets or loading a premade squad return to All roles.
+- Show up to three picks per displayed role initially. The button expands to six
+  per role, then all qualifying reviewed candidates, then collapses to three. It appears only
   when more than three distinct candidates qualify. Draft, role, goal and
   loaded-source changes reset the list to three.
 - A candidate must have a supported native role and at least one reviewed
@@ -45,15 +49,26 @@ champion familiarity, resources, positioning and execution still matter.
 
 ## Coverage limits
 
-Every champion and supported role has at least one playable researched partner.
-The per-champion examples are in `TEAM_SYNERGY_COVERAGE.md`.
+Every reviewed champion has a researched native-role partner in each of Top,
+Jungle, Mid, ADC and Support. The anchor can occupy any other slot, including an
+off-role slot, without losing its kit interactions. The complete five-column
+matrix, partner counts and examples are in `TEAM_SYNERGY_COVERAGE.md`.
+
+The former audit counted a champion as covered after finding a partner in any
+other role. That did not prove all-lane coverage. The audit now checks all 865
+champion-to-target-role cells, and tests execute the actual recommendation query
+for each cell. A source change can reduce that coverage.
 Coverage includes knock-up follow-up, Ball delivery, Bullet Time setup,
 Sejuani melee skirmishes, repeated-attack protection, selected bot-lane chains,
 Kalista's bound ally, Galio/Shen dive follow-up and Nilah healing interactions.
 It also covers poison-assisted Twin Fang, terrain-dependent control, delayed
 protection, sleep/stasis timing and targeted catches. Every arbitrary pair is
 not covered, and not every open role has three or six suitable choices.
-Some combinations can have no eligible suggestion. Do not add a pair merely
+Already selected partners are excluded. A replacement is researched against the
+remaining four slots. If the sole anchor already occupies the requested role,
+its own synergy is excluded and the UI explains that another teammate is needed
+to research replacements. Source drift, excluded picks or a new unreviewed
+champion can leave no eligible suggestion. Do not add a pair merely
 to meet a quota; review its actual mechanics first.
 
 The December review adds 116 explicit plans across 78 champions, including
@@ -62,9 +77,18 @@ follow-up, area-damage setup, protected attack windows, Seraphine pre-shield
 healing and additional melee Frost partners. All 239 previous ability records
 matched the current sources. The expansion introduces 67 additional ability
 records. See [the source review](research/synergies-2026-12-01.md) for the
-addition inventory and condition checks. For example, Jinx has 12 qualifying
-Support options and Locke has 13 in the reviewed roster; other combinations
-can still have few or no candidates in a requested role.
+addition inventory and condition checks. For example, Jinx had 12 qualifying
+Support options and Locke had 13 at that stage of the review.
+
+The subsequent all-lane review adds 254 explicit pair plans and 149 ability
+records. It reviews named control, spell, attack and protection sequences,
+including form, stack, mark, timing and positioning conditions. Existing 311
+plans are preserved, and new follow-up plans rank after the earlier authored
+priorities. Ahri Mid now has Maokai or Camille Top, Elise/Maokai/Vi Jungle,
+Ashe/Jhin/Seraphine ADC, and several Support choices. These are roaming,
+skirmish or teamfight connections and do not imply that champions in different
+lanes are together at every stage of the game. See the
+[all-lane source review](research/synergy-all-roles-2026-12-01.md).
 
 The next-pick strip uses this research gate. Full squads adapt the selected
 Premade Comps template, its named variations and role swaps around the locked
@@ -90,7 +114,7 @@ broad draft warnings and the templates retain their modeled/curated scope.
 no-filler behavior, selected/excluded picks, goal changes, changed mechanics,
 dated sources, multi-partner ranking, replacements and expansion resets,
 alongside existing matchup/rune regression tests. Live source comparison
-checks all 306 reviewed ability records against Data Dragon 16.23.1.
+checks all 455 reviewed ability records against Data Dragon 16.23.1.
 
 `tests/draft-planner.test.cjs` checks the Locke-in-Mid example, all twelve comp
 styles with multiple locked champions, native-role eligibility, distinct picks,

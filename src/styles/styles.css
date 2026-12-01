@@ -869,6 +869,37 @@ select:focus {
   align-items: start;
 }
 
+.recommendation-groups {
+  display: grid;
+  gap: 22px;
+  min-width: 0;
+}
+
+.recommendation-role {
+  min-width: 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.recommendation-role__heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-bottom: 8px;
+}
+
+.recommendation-role__heading h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--gold);
+}
+
+.recommendation-role__heading span {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
 .recommendation-card {
   min-width: 0;
   border: 1px solid var(--line);
@@ -887,7 +918,7 @@ select:focus {
 }
 
 .recommendation-status { color: var(--gold); }
-.recommendation-more { margin-top: 14px; }
+.recommendation-more { margin-bottom: 14px; }
 .recommendation-more[hidden] { display: none; }
 .synergy-link { min-width: 0; margin: 12px 0; }
 .synergy-link h4 { margin: 0 0 8px; font-size: 0.85rem; }
@@ -915,7 +946,7 @@ select:focus {
   gap: 9px;
 }
 
-.recommendation-card__top h3 {
+.recommendation-card__top h4 {
   margin: 0;
   font-size: 0.94rem;
   overflow-wrap: anywhere;

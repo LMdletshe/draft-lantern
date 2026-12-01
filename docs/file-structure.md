@@ -28,7 +28,7 @@ src/
   features/
     team-builder.js        # Champion grid, draft slots, role selection, reset/select/clear actions
     draft-analysis.js      # Team scores, warnings, comp identity, game plan rendering
-    recommendations.js     # Next-pick scoring, reviewed partner browsing and recommendation rendering
+    recommendations.js     # All-role groups, per-role replacement context, browsing and next-pick scoring
     favorite-builder.js    # Locked-core controls and template-based squad search
     team-synergy.js         # Reviewed-pair eligibility, source drift checks and ability evidence rendering
     premade-comps.js       # Premade comp list/detail rendering and loading
@@ -60,7 +60,7 @@ docs/
   counter-coverage.md       # Generated audit table for every supported champion-role pair
   champion-classes.md       # Class hierarchy, aliases, sources and assignment review rules
   TEAM_SYNERGY_RESEARCH.md  # Pair research standard and recommendation eligibility
-  TEAM_SYNERGY_COVERAGE.md  # Generated partner counts and examples by champion role
+  TEAM_SYNERGY_COVERAGE.md  # Generated five-role partner matrix for every champion
 scripts/
   check-counter-coverage.cjs # Offline/live coverage audit; never rewrites evidence
   check-team-synergy.cjs    # Offline/live source checks and per-role partner coverage
@@ -96,6 +96,7 @@ Do not convert files to ES modules unless the deployment model is changed delibe
 - Put best-comp templates, variations, and pair/favorite composition data in `src/data/compositions.js`.
 - Put shared helpers and Data Dragon roster/kit hydration in `src/core/utils.js`.
 - Put feature-specific rendering and behavior in the matching `src/features` file.
+- Reviewed synergy groups start on All roles. Each target role must remove its own outgoing pick before researching replacements. Keep candidate eligibility and source-drift checks in `src/features/team-synergy.js`, and validate every champion-to-target-role cell in `scripts/check-team-synergy.cjs`.
 - Keep reviewed rune identities/effects in `src/data/runes.js` and rune page
   validation/rendering in `src/features/runes.js`. Both counter views must use
   `src/features/counter-evidence.js` for the same directed pairing and role.

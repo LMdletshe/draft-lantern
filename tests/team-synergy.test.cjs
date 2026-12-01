@@ -12,7 +12,7 @@ function setup() {
     'src/features/draft-analysis.js','src/features/favorite-builder.js','src/features/team-synergy.js',
     'src/features/recommendations.js','src/features/matchups.js'].forEach(file => vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),context,{filename:file}));
   vm.runInContext('hydrateBuiltInChampionProfiles()',context);
-  return { context, ...vm.runInContext('({ teamSynergyResearch, champions, getChampion, inspectSynergyRule, getTeamSynergyShortlist, getResearchedTeamRecommendations, getTeamSynergyCoverage, renderSynergyEvidence })',context) };
+  return { context, ...vm.runInContext('({ teamSynergyResearch, champions, roles, getChampion, inspectSynergyRule, getTeamSynergyShortlist, getResearchedTeamRecommendations, getRecommendationGroups, getTeamSynergyCoverage, renderSynergyEvidence })',context) };
 }
 
 test('every pair has distinct real champions, reviewed ability sources, a plan and limits', () => {
@@ -47,6 +47,8 @@ test('Jinx starts with three native support picks and can browse every reviewed 
 
 test('sparse, unknown and empty teams never get generic filler', () => {
   const api = setup();
+  // Retain exactly one real reviewed link to exercise a genuinely sparse library.
+  vm.runInContext("teamSynergyResearch.rules = [teamSynergyResearch.rules.find(rule=>rule.champions.includes('Akali') && rule.champions.some(name=>getChampion(name).roles.includes('Support')))]",api.context);
   const sparse = api.getTeamSynergyShortlist([api.getChampion('Akali')],'Support',{limit:100});
   assert.equal(sparse.length,1);
   assert.ok(sparse[0].links.every(link=>link.rule.champions.includes('Akali')));
@@ -100,6 +102,7 @@ test('multiple researched teammates rank above a single partner without duplicat
 
 test('replacing a role discards outgoing synergy and changing draft resets expansion', () => {
   const api = setup();
+  const available = api.getResearchedTeamRecommendations([api.getChampion('Jinx')],'Support').length;
   vm.runInContext(`
     var recommendRole={value:'Support',innerHTML:''}, recommendGoal={value:'balanced'};
     var recommendMore={hidden:false,setAttribute(){},textContent:''};
@@ -108,23 +111,82 @@ test('replacing a role discards outgoing synergy and changing draft resets expan
     expandSynergySuggestions();
   `,api.context);
   assert.equal(vm.runInContext("(recommendations.innerHTML.match(/class=\"recommendation-card\"/g)||[]).length",api.context),6);
-  assert.match(vm.runInContext('recommendMore.textContent',api.context),/Show all 12/);
+  assert.match(vm.runInContext('recommendMore.textContent',api.context),/Show all reviewed picks/);
   vm.runInContext('expandSynergySuggestions()',api.context);
-  assert.equal(vm.runInContext("(recommendations.innerHTML.match(/class=\"recommendation-card\"/g)||[]).length",api.context),12);
+  assert.equal(vm.runInContext("(recommendations.innerHTML.match(/class=\"recommendation-card\"/g)||[]).length",api.context),available);
   vm.runInContext('expandSynergySuggestions()',api.context);
   assert.equal(vm.runInContext('synergySuggestionLimit',api.context),3);
   vm.runInContext("expandSynergySuggestions(); recommendGoal.value='protect'; renderRecommendations()",api.context);
   assert.equal(vm.runInContext('synergySuggestionLimit',api.context),3);
-  vm.runInContext("expandSynergySuggestions(); roleState.ADC='Akali'; renderRecommendations()",api.context);
+  vm.runInContext("expandSynergySuggestions(); roleState.ADC='Ahri'; renderRecommendations()",api.context);
   assert.equal(vm.runInContext('synergySuggestionLimit',api.context),3);
-  assert.match(vm.runInContext('recommendationStatus.textContent',api.context),/Fewer than three/);
+  assert.match(vm.runInContext('recommendationStatus.textContent',api.context),/qualifying Support picks/);
   vm.runInContext("roleState.ADC=null; roleState.Top='Garen'; roleState.Mid='Orianna'; recommendRole.value='Mid'; renderRecommendations()",api.context);
   // Every replacement connection must be to Garen, never outgoing Orianna.
   assert.match(vm.runInContext('recommendations.innerHTML',api.context),/With Garen/);
   assert.doesNotMatch(vm.runInContext('recommendations.innerHTML',api.context),/With Orianna|data-recommend="Orianna"/);
   assert.match(vm.runInContext('recommendationStatus.textContent',api.context),/to replace Orianna/);
   vm.runInContext("roleState.Top=null; renderRecommendations()",api.context);
-  assert.equal(vm.runInContext('recommendations.innerHTML',api.context),'');
+  assert.doesNotMatch(vm.runInContext('recommendations.innerHTML',api.context),/class="recommendation-card"/);
+  assert.match(vm.runInContext('recommendationStatus.textContent',api.context),/Orianna already occupies Mid/);
+});
+
+test('every current champion has usable native partners in each target role', () => {
+  const api = setup();
+  const coverage = api.getTeamSynergyCoverage();
+  assert.equal(coverage.allRolesChampionsCovered,173);
+  assert.equal(coverage.targetRolesTotal,865);
+  assert.equal(coverage.targetRolesCovered,coverage.targetRolesTotal);
+  for (const anchor of api.champions) for (const role of api.roles) {
+    const picks = api.getResearchedTeamRecommendations([anchor],role);
+    assert.ok(picks.length,`${anchor.name} -> ${role}`);
+    assert.equal(new Set(picks.map(p=>p.candidate.name)).size,picks.length);
+    for (const pick of picks) {
+      assert.ok(pick.candidate.roles.includes(role));
+      assert.ok(pick.candidate.name !== anchor.name);
+      assert.ok(pick.links.every(link=>link.ally.name===anchor.name && link.inspection.usable));
+    }
+  }
+});
+
+test('Ahri Mid has partners in all four other lanes and off-role anchors retain the same research', () => {
+  const api = setup();
+  vm.runInContext("roleState.Mid='Ahri'",api.context);
+  const groups = api.getRecommendationGroups();
+  for (const [role,name] of [['Top','Camille'],['Jungle','Vi'],['ADC','Ashe'],['Support','Leona']]) {
+    assert.ok(groups.find(group=>group.role===role).picks.some(pick=>pick.candidate.name===name),role);
+  }
+  assert.equal(groups.find(group=>group.role==='Mid').picks.length,0);
+  vm.runInContext("roleState.Mid=null; roleState.Top='Ahri'",api.context);
+  const offRole = api.getRecommendationGroups();
+  assert.equal(offRole.find(group=>group.role==='Top').picks.length,0);
+  for (const role of ['Jungle','Mid','ADC','Support']) assert.ok(offRole.find(group=>group.role===role).picks.length,role);
+});
+
+test('all-role rendering starts automatically and labels occupied roles without self-synergy', () => {
+  const api = setup();
+  vm.runInContext(`
+    var recommendRole={value:'',innerHTML:''}, recommendGoal={value:'balanced'};
+    var recommendMore={hidden:false,setAttribute(){},textContent:''};
+    var recommendationStatus={textContent:''}, teamSynergyCoverage={textContent:''}, recommendations={innerHTML:''};
+    roleState.Mid='Ahri'; renderRecommendations();
+  `,api.context);
+  assert.equal(vm.runInContext('recommendRole.value',api.context),'All');
+  assert.equal((vm.runInContext('recommendations.innerHTML',api.context).match(/data-synergy-role=/g)||[]).length,5);
+  assert.match(vm.runInContext('recommendations.innerHTML',api.context),/Ahri already occupies Mid/);
+  assert.match(vm.runInContext('recommendationStatus.textContent',api.context),/across 4 roles/);
+  assert.doesNotMatch(vm.runInContext('recommendations.innerHTML',api.context),/data-recommend="Ahri"/);
+  vm.runInContext("recommendRole.value='ADC'; renderRecommendations()",api.context);
+  assert.equal((vm.runInContext('recommendations.innerHTML',api.context).match(/data-synergy-role=/g)||[]).length,1);
+  assert.match(vm.runInContext('recommendations.innerHTML',api.context),/data-synergy-role="ADC"/);
+});
+
+test('all-role coverage declines when a required catch needs review', () => {
+  const api = setup();
+  vm.runInContext("getChampion('Seraphine').official.spells[3].description='Changed charm mechanic'",api.context);
+  const coverage = api.getTeamSynergyCoverage();
+  assert.ok(coverage.targetRolesCovered<coverage.targetRolesTotal);
+  assert.ok(coverage.allRolesChampionsCovered<coverage.championsTotal);
 });
 
 test('every champion and every supported role has a playable researched partner', () => {
@@ -136,15 +198,37 @@ test('every champion and every supported role has a playable researched partner'
   assert.equal(coverage.rolesCovered,coverage.rolesTotal);
   assert.equal(coverage.pairs,api.teamSynergyResearch.rules.length);
   for (const anchor of api.champions) for (const anchorRole of anchor.roles) {
-    const partner = api.teamSynergyResearch.rules.filter(r=>r.champions.includes(anchor.name))
-      .map(r=>api.getChampion(r.champions.find(n=>n!==anchor.name)))
-      .find(p=>p.roles.some(role=>role!==anchorRole));
-    assert.ok(partner,`${anchor.name} as ${anchorRole}`);
-    const fillRole = partner.roles.find(role=>role!==anchorRole);
-    const picks = api.getTeamSynergyShortlist([anchor],fillRole,{limit:6});
-    assert.ok(picks.length && picks.length<=6,`${anchor.name} as ${anchorRole} -> ${fillRole}`);
-    picks.forEach(p=>assert.ok(p.candidate.name!==anchor.name && p.candidate.roles.includes(fillRole)));
+    vm.runInContext('roles.forEach(role=>roleState[role]=null)',api.context);
+    vm.runInContext(`roleState[${JSON.stringify(anchorRole)}]=${JSON.stringify(anchor.name)}`,api.context);
+    const groups = api.getRecommendationGroups();
+    for (const group of groups) {
+      if (group.role===anchorRole) {
+        assert.equal(group.picks.length,0);
+        continue;
+      }
+      assert.ok(group.picks.length,`${anchor.name} as ${anchorRole} -> ${group.role}`);
+      group.picks.forEach(p=>assert.ok(p.candidate.name!==anchor.name && p.candidate.roles.includes(group.role)));
+    }
   }
+});
+
+test('all-role expansion applies its limit to each lane instead of sharing one global cap', () => {
+  const api = setup();
+  vm.runInContext(`
+    var recommendRole={value:'All',innerHTML:''}, recommendGoal={value:'balanced'};
+    var recommendMore={hidden:false,setAttribute(){},textContent:''};
+    var recommendationStatus={textContent:''}, teamSynergyCoverage={textContent:''}, recommendations={innerHTML:''};
+    roleState.ADC='Jinx'; renderRecommendations();
+  `,api.context);
+  const groups = api.getRecommendationGroups();
+  const count = () => vm.runInContext('(recommendations.innerHTML.match(/class="recommendation-card"/g)||[]).length',api.context);
+  assert.equal(count(),groups.reduce((sum,group)=>sum+Math.min(3,group.picks.length),0));
+  vm.runInContext('expandSynergySuggestions()',api.context);
+  assert.equal(count(),groups.reduce((sum,group)=>sum+Math.min(6,group.picks.length),0));
+  vm.runInContext('expandSynergySuggestions()',api.context);
+  assert.equal(count(),groups.reduce((sum,group)=>sum+group.picks.length,0));
+  vm.runInContext("recommendGoal.value='pick'; renderRecommendations()",api.context);
+  assert.equal(vm.runInContext('synergySuggestionLimit',api.context),3);
 });
 
 test('coverage falls when research becomes unusable or an unreviewed champion appears', () => {

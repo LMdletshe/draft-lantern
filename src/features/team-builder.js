@@ -109,7 +109,7 @@ function selectChampion(name, role) {
   favoriteState[targetRole] = name;
   roleState[targetRole] = name;
   if (wasEmpty && recommendRole?.value === targetRole) {
-    recommendRole.value = roles.find((candidateRole) => !roleState[candidateRole]) || targetRole;
+    recommendRole.value = "All";
   }
   renderAll();
 }
@@ -126,6 +126,6 @@ function resetDraft() {
   roles.forEach((role) => {
     roleState[role] = null;
   });
-  if (recommendRole) recommendRole.value = "Top";
+  if (recommendRole) recommendRole.value = "All";
   renderAll();
 }

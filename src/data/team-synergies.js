@@ -6064,6 +6064,5352 @@ const teamSynergyResearch = {
         "scaling"
       ],
       "priority": 2
+    },
+    {
+      "id": "aatrox-maokai",
+      "champions": [
+        "Aatrox",
+        "Maokai"
+      ],
+      "refs": [
+        "Aatrox:Q",
+        "Aatrox:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Aatrox can place The Darkin Blade and Infernal Chains against a predictable target.",
+      "play": "Aim the next Q area at the stopped target and place W on its escape route.",
+      "risk": "Aatrox must adjust for each Q area; one short control effect cannot guarantee all three swings. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "aatrox-seraphine",
+      "champions": [
+        "Aatrox",
+        "Seraphine"
+      ],
+      "refs": [
+        "Aatrox:Q",
+        "Aatrox:W",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Aatrox can place The Darkin Blade and Infernal Chains against a predictable target.",
+      "play": "Aim the next Q area at the stopped target and place W on its escape route.",
+      "risk": "Aatrox must adjust for each Q area; one short control effect cannot guarantee all three swings. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ahri-maokai",
+      "champions": [
+        "Ahri",
+        "Maokai"
+      ],
+      "refs": [
+        "Ahri:Q",
+        "Ahri:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Ahri can line up Charm and the outgoing and returning Orb of Deception.",
+      "play": "Land Charm after the opening control, then align Q so its return crosses the same target.",
+      "risk": "Charm moves the enemy toward Ahri. Adjust the return angle, and stagger control instead of overlapping every spell. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ahri-camille",
+      "champions": [
+        "Ahri",
+        "Camille"
+      ],
+      "refs": [
+        "Ahri:Q",
+        "Ahri:E",
+        "Camille:R"
+      ],
+      "why": "Camille provides the opening through Hextech Ultimatum’s single-target confinement. Ahri can line up Charm and the outgoing and returning Orb of Deception.",
+      "play": "Land Charm after the opening control, then align Q so its return crosses the same target.",
+      "risk": "Charm moves the enemy toward Ahri. Adjust the return angle, and stagger control instead of overlapping every spell. The arena does not stop enemy spell casts or confine the rest of the enemy team.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ahri-vi",
+      "champions": [
+        "Ahri",
+        "Vi"
+      ],
+      "refs": [
+        "Ahri:Q",
+        "Ahri:E",
+        "Vi:R"
+      ],
+      "why": "Vi provides the opening through Cease and Desist’s targeted airborne entry. Ahri can line up Charm and the outgoing and returning Orb of Deception.",
+      "play": "Land Charm after the opening control, then align Q so its return crosses the same target.",
+      "risk": "Charm moves the enemy toward Ahri. Adjust the return angle, and stagger control instead of overlapping every spell. Vi can reach farther than her partner can safely follow, so coordinate range before the entry.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ahri-ashe",
+      "champions": [
+        "Ahri",
+        "Ashe"
+      ],
+      "refs": [
+        "Ahri:Q",
+        "Ahri:E",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Ahri can line up Charm and the outgoing and returning Orb of Deception.",
+      "play": "Land Charm after the opening control, then align Q so its return crosses the same target.",
+      "risk": "Charm moves the enemy toward Ahri. Adjust the return angle, and stagger control instead of overlapping every spell. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ahri-jhin",
+      "champions": [
+        "Ahri",
+        "Jhin"
+      ],
+      "refs": [
+        "Ahri:Q",
+        "Ahri:E",
+        "Jhin:W"
+      ],
+      "why": "Jhin provides the opening through Deadly Flourish’s conditional marked-target root. Ahri can line up Charm and the outgoing and returning Orb of Deception.",
+      "play": "First damage the intended champion to establish Jhin’s W mark; follow the confirmed root with available spells. Land Charm after the opening control, then align Q so its return crosses the same target.",
+      "risk": "Charm moves the enemy toward Ahri. Adjust the return angle, and stagger control instead of overlapping every spell. The allied-damage mark must exist before W hits, and W stops at the first champion.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ahri-seraphine",
+      "champions": [
+        "Ahri",
+        "Seraphine"
+      ],
+      "refs": [
+        "Ahri:Q",
+        "Ahri:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Ahri can line up Charm and the outgoing and returning Orb of Deception.",
+      "play": "Land Charm after the opening control, then align Q so its return crosses the same target.",
+      "risk": "Charm moves the enemy toward Ahri. Adjust the return angle, and stagger control instead of overlapping every spell. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ahri-leona",
+      "champions": [
+        "Ahri",
+        "Leona"
+      ],
+      "refs": [
+        "Ahri:Q",
+        "Ahri:E",
+        "Leona:Q",
+        "Leona:E"
+      ],
+      "why": "Leona provides the opening through Zenith Blade’s root and Shield of Daybreak’s stun. Ahri can line up Charm and the outgoing and returning Orb of Deception.",
+      "play": "Land Charm after the opening control, then align Q so its return crosses the same target.",
+      "risk": "Charm moves the enemy toward Ahri. Adjust the return angle, and stagger control instead of overlapping every spell. A missed or distant entry can leave the follow-up out of range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "akali-maokai",
+      "champions": [
+        "Akali",
+        "Maokai"
+      ],
+      "refs": [
+        "Akali:E",
+        "Akali:P",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Akali can land Shuriken Flip and choose a safer empowered-attack approach.",
+      "play": "Hit E during the controlled window, then decide whether the marked dash and passive-ring movement are safe.",
+      "risk": "E must mark the intended target. The passive still requires leaving its ring, and the return dash can put Akali behind the enemy team. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "akali-ashe",
+      "champions": [
+        "Akali",
+        "Ashe"
+      ],
+      "refs": [
+        "Akali:E",
+        "Akali:P",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Akali can land Shuriken Flip and choose a safer empowered-attack approach.",
+      "play": "Hit E during the controlled window, then decide whether the marked dash and passive-ring movement are safe.",
+      "risk": "E must mark the intended target. The passive still requires leaving its ring, and the return dash can put Akali behind the enemy team. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "akshan-gragas",
+      "champions": [
+        "Akshan",
+        "Gragas"
+      ],
+      "refs": [
+        "Akshan:Q",
+        "Akshan:P",
+        "Gragas:E",
+        "Gragas:Q"
+      ],
+      "why": "Gragas provides the opening through Body Slam’s stun and Barrel Roll’s slowing zone. Akshan can line up both Avengerang passes and build Dirty Fighting hits.",
+      "play": "Send Q through the stopped enemy and follow with attacks while a safe firing lane remains.",
+      "risk": "The return path and actual hit count matter. A stopped target does not remove enemy protection or guarantee a takedown. Body Slam hits a blocking unit first, and the barrel slow does not prevent dashes.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "akshan-ashe",
+      "champions": [
+        "Akshan",
+        "Ashe"
+      ],
+      "refs": [
+        "Akshan:Q",
+        "Akshan:P",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Akshan can line up both Avengerang passes and build Dirty Fighting hits.",
+      "play": "Send Q through the stopped enemy and follow with attacks while a safe firing lane remains.",
+      "risk": "The return path and actual hit count matter. A stopped target does not remove enemy protection or guarantee a takedown. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "alistar-maokai",
+      "champions": [
+        "Alistar",
+        "Maokai"
+      ],
+      "refs": [
+        "Alistar:Q",
+        "Alistar:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Alistar can reach Pulverize range and build Trample toward its follow-up stun.",
+      "play": "Approach during the opening control, use Q, then keep contact long enough to prepare the Trample attack.",
+      "risk": "Trample needs its own stacks. Alistar must avoid spending all control together or pushing the target away with an unrelated Headbutt. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "alistar-seraphine",
+      "champions": [
+        "Alistar",
+        "Seraphine"
+      ],
+      "refs": [
+        "Alistar:Q",
+        "Alistar:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Alistar can reach Pulverize range and build Trample toward its follow-up stun.",
+      "play": "Approach during the opening control, use Q, then keep contact long enough to prepare the Trample attack.",
+      "risk": "Trample needs its own stacks. Alistar must avoid spending all control together or pushing the target away with an unrelated Headbutt. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ambessa-ashe",
+      "champions": [
+        "Ambessa",
+        "Ashe"
+      ],
+      "refs": [
+        "Ambessa:P",
+        "Ambessa:Q",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Ambessa can connect Cunning Sweep and weave her empowered attacks between casts.",
+      "play": "Use the controlled target to set the blade angle, then attack between the short passive dashes.",
+      "risk": "The blade position and attack commands still matter. Repeated dashes can carry Ambessa beyond the rest of her team. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "anivia-seraphine",
+      "champions": [
+        "Anivia",
+        "Seraphine"
+      ],
+      "refs": [
+        "Anivia:Q",
+        "Anivia:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Anivia can place Glacial Storm and line up Flash Frost against the same target.",
+      "play": "Place R beneath the controlled enemy and time Q as follow-up when the opening control is ending.",
+      "risk": "The storm still costs mana and enemies can leave it after control ends. A short setup does not guarantee a fully developed damage window. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "annie-maokai",
+      "champions": [
+        "Annie",
+        "Maokai"
+      ],
+      "refs": [
+        "Annie:P",
+        "Annie:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Annie can place Tibbers while preparing a separate Pyromania stun.",
+      "play": "Check that Pyromania is ready and aim Tibbers at the actual group after the opening control lands.",
+      "risk": "Tibbers does not stun without the passive ready. Annie must stay close enough to follow without becoming the first target. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "annie-seraphine",
+      "champions": [
+        "Annie",
+        "Seraphine"
+      ],
+      "refs": [
+        "Annie:P",
+        "Annie:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Annie can place Tibbers while preparing a separate Pyromania stun.",
+      "play": "Check that Pyromania is ready and aim Tibbers at the actual group after the opening control lands.",
+      "risk": "Tibbers does not stun without the passive ready. Annie must stay close enough to follow without becoming the first target. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "aphelios-gragas",
+      "champions": [
+        "Aphelios",
+        "Gragas"
+      ],
+      "refs": [
+        "Aphelios:P",
+        "Aphelios:Q",
+        "Gragas:E",
+        "Gragas:Q"
+      ],
+      "why": "Gragas provides the opening through Body Slam’s stun and Barrel Roll’s slowing zone. Aphelios can use the currently available weapon ability and follow-up attacks.",
+      "play": "Call the current guns before the catch and use the relevant Q and attacks while the target remains reachable.",
+      "risk": "Weapon pair and ammo determine the follow-up. Control does not provide a missing Gravitum root or refill a weapon. Body Slam hits a blocking unit first, and the barrel slow does not prevent dashes.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "aphelios-seraphine",
+      "champions": [
+        "Aphelios",
+        "Seraphine"
+      ],
+      "refs": [
+        "Aphelios:P",
+        "Aphelios:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Aphelios can use the currently available weapon ability and follow-up attacks.",
+      "play": "Call the current guns before the catch and use the relevant Q and attacks while the target remains reachable.",
+      "risk": "Weapon pair and ammo determine the follow-up. Control does not provide a missing Gravitum root or refill a weapon. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ashe-maokai",
+      "champions": [
+        "Ashe",
+        "Maokai"
+      ],
+      "refs": [
+        "Ashe:P",
+        "Ashe:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Ashe can follow with slowing attacks or stagger Enchanted Crystal Arrow after an initial stop.",
+      "play": "Keep Ashe behind the entry, attack the reachable target and use R as a second control window when needed.",
+      "risk": "Ashe needs attack range and cannot dash out of a counter-engage. Firing R into an already long stop can waste useful control time. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "aurelionsol-seraphine",
+      "champions": [
+        "Aurelion Sol",
+        "Seraphine"
+      ],
+      "refs": [
+        "Aurelion Sol:Q",
+        "Aurelion Sol:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Aurelion Sol can keep a target near Singularity while channeling Breath of Light.",
+      "play": "Place E under the controlled target, then channel Q from a protected angle.",
+      "risk": "Q can be interrupted and hits the first enemy in its line. Singularity does not instantly execute a healthy target. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "aurora-gragas",
+      "champions": [
+        "Aurora",
+        "Gragas"
+      ],
+      "refs": [
+        "Aurora:Q",
+        "Aurora:E",
+        "Gragas:E",
+        "Gragas:Q"
+      ],
+      "why": "Gragas provides the opening through Body Slam’s stun and Barrel Roll’s slowing zone. Aurora can land Twofold Hex and aim its returning curse damage.",
+      "play": "Apply Q during the stop, choose the return angle and use E when its backward movement leaves a safe position.",
+      "risk": "Aurora needs the first Q hit before its recast matters. Her backward hop can also take her away from a useful follow-up angle. Body Slam hits a blocking unit first, and the barrel slow does not prevent dashes.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "aurora-seraphine",
+      "champions": [
+        "Aurora",
+        "Seraphine"
+      ],
+      "refs": [
+        "Aurora:Q",
+        "Aurora:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Aurora can land Twofold Hex and aim its returning curse damage.",
+      "play": "Apply Q during the stop, choose the return angle and use E when its backward movement leaves a safe position.",
+      "risk": "Aurora needs the first Q hit before its recast matters. Her backward hop can also take her away from a useful follow-up angle. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "azir-maokai",
+      "champions": [
+        "Azir",
+        "Maokai"
+      ],
+      "refs": [
+        "Azir:Q",
+        "Azir:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Azir can position Sand Soldiers for repeated attacks on a controlled target.",
+      "play": "Have a soldier in place, adjust with Q and attack from Azir’s own safe control range.",
+      "risk": "Soldier placement and attack range still limit damage. A catch outside the soldier area may require time Azir does not have. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "bard-maokai",
+      "champions": [
+        "Bard",
+        "Maokai"
+      ],
+      "refs": [
+        "Bard:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Bard can aim Cosmic Binding through a target toward a second unit or terrain.",
+      "play": "Use the predictable position to line up Q with an actual second collision behind the first target.",
+      "risk": "Q does not stun from an isolated first hit. Bard must check the second unit or wall rather than assume allied control grants it. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "bard-seraphine",
+      "champions": [
+        "Bard",
+        "Seraphine"
+      ],
+      "refs": [
+        "Bard:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Bard can aim Cosmic Binding through a target toward a second unit or terrain.",
+      "play": "Use the predictable position to line up Q with an actual second collision behind the first target.",
+      "risk": "Q does not stun from an isolated first hit. Bard must check the second unit or wall rather than assume allied control grants it. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "belveth-maokai",
+      "champions": [
+        "Bel'Veth",
+        "Maokai"
+      ],
+      "refs": [
+        "Bel'Veth:Q",
+        "Bel'Veth:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Bel'Veth can choose a Void Surge direction and a reachable Royal Maelstrom target.",
+      "play": "Use an available Q direction to enter and reserve E for a close target when the channel is useful.",
+      "risk": "Q directions have separate availability. Royal Maelstrom targets nearby enemies and still requires safe channel positioning. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "blitzcrank-gragas",
+      "champions": [
+        "Blitzcrank",
+        "Gragas"
+      ],
+      "refs": [
+        "Blitzcrank:Q",
+        "Blitzcrank:E",
+        "Gragas:E",
+        "Gragas:Q"
+      ],
+      "why": "Gragas provides the opening through Body Slam’s stun and Barrel Roll’s slowing zone. Blitzcrank can line up Rocket Grab and follow its landing with Power Fist.",
+      "play": "Aim the hook during the stop, then use E after the enemy arrives beside Blitzcrank.",
+      "risk": "The grab can be blocked and changes the enemy’s position. Allies must follow the final landing location rather than the original catch. Body Slam hits a blocking unit first, and the barrel slow does not prevent dashes.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "brand-seraphine",
+      "champions": [
+        "Brand",
+        "Seraphine"
+      ],
+      "refs": [
+        "Brand:P",
+        "Brand:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Brand can establish Blaze before aiming the conditional Sear stun.",
+      "play": "Apply a damaging spell first, then hit Q while the target is ablaze and continue the damage sequence.",
+      "risk": "Sear needs Blaze already applied for its stun. A missed first spell or a late Q breaks the intended control chain. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "braum-seraphine",
+      "champions": [
+        "Braum",
+        "Seraphine"
+      ],
+      "refs": [
+        "Braum:P",
+        "Braum:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Braum can apply the first Concussive Blows stack and keep one target available for allied attacks.",
+      "play": "Hit Q or a basic attack to start Braum’s mark, then focus the same champion with the available allied attacks.",
+      "risk": "Allies cannot start Braum’s passive without his first stack. Spell damage alone does not supply all four required attacks. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "briar-maokai",
+      "champions": [
+        "Briar",
+        "Maokai"
+      ],
+      "refs": [
+        "Briar:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Briar can keep a reachable enemy near her Blood Frenzy attacks.",
+      "play": "Enter W only when the intended enemy is a sensible frenzy target and the follow-up position is safe.",
+      "risk": "Frenzy follows its targeting rules; allied control does not give Briar free target selection or a safe exit. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "briar-seraphine",
+      "champions": [
+        "Briar",
+        "Seraphine"
+      ],
+      "refs": [
+        "Briar:W",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Briar can keep a reachable enemy near her Blood Frenzy attacks.",
+      "play": "Enter W only when the intended enemy is a sensible frenzy target and the follow-up position is safe.",
+      "risk": "Frenzy follows its targeting rules; allied control does not give Briar free target selection or a safe exit. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "caitlyn-maokai",
+      "champions": [
+        "Caitlyn",
+        "Maokai"
+      ],
+      "refs": [
+        "Caitlyn:W",
+        "Caitlyn:P",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Caitlyn can place a Yordle Snap Trap and prepare its empowered Headshot.",
+      "play": "Put W under the controlled enemy early enough for it to arm, then keep range for the trap attack.",
+      "risk": "Trap arming time and firing range still matter. A late trap can miss the control window. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "camille-ashe",
+      "champions": [
+        "Camille",
+        "Ashe"
+      ],
+      "refs": [
+        "Camille:Q",
+        "Camille:R",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Camille can time Precision Protocol attacks and reach a useful Hextech Ultimatum target.",
+      "play": "Approach the controlled target, time the second Q normally and use R only when allies can follow the confined enemy.",
+      "risk": "The second Q still needs its delay. Hextech Ultimatum confines one target and does not make a solo dive safe. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "cassiopeia-seraphine",
+      "champions": [
+        "Cassiopeia",
+        "Seraphine"
+      ],
+      "refs": [
+        "Cassiopeia:Q",
+        "Cassiopeia:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Cassiopeia can land Noxious Blast before repeated Twin Fangs.",
+      "play": "Apply Cassiopeia’s poison with Q during the setup, then use E while poison, range and mana remain.",
+      "risk": "Allied control is not poison. Cassiopeia still needs her own qualifying poison for the enhanced Twin Fang sequence. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "chogath-maokai",
+      "champions": [
+        "Cho'Gath",
+        "Maokai"
+      ],
+      "refs": [
+        "Cho'Gath:Q",
+        "Cho'Gath:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Cho'Gath can place the delayed Rupture and follow with Feral Scream.",
+      "play": "Aim Q where the controlled enemy will remain, then use W when its silence covers the return threat.",
+      "risk": "Rupture is delayed. A short stop can expire before it erupts, and using every control tool together wastes part of the sequence. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "corki-jarvaniv",
+      "champions": [
+        "Corki",
+        "Jarvan IV"
+      ],
+      "refs": [
+        "Corki:Q",
+        "Corki:R",
+        "Jarvan IV:Q",
+        "Jarvan IV:E",
+        "Jarvan IV:R"
+      ],
+      "why": "Jarvan IV provides the opening through the flag-and-drag knock-up and Cataclysm arena. Corki can land Phosphorus Bomb and Missile Barrage on a predictable target.",
+      "play": "Aim Q and an available R at the stopped enemy while keeping Corki behind his frontline.",
+      "risk": "Missile ammunition, skillshot aim and safe range still limit the follow-up. This plan does not promise an immediate kill. The knock-up must hit. Enemies can escape the arena, and its wall can obstruct allies.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "corki-seraphine",
+      "champions": [
+        "Corki",
+        "Seraphine"
+      ],
+      "refs": [
+        "Corki:Q",
+        "Corki:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Corki can land Phosphorus Bomb and Missile Barrage on a predictable target.",
+      "play": "Aim Q and an available R at the stopped enemy while keeping Corki behind his frontline.",
+      "risk": "Missile ammunition, skillshot aim and safe range still limit the follow-up. This plan does not promise an immediate kill. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "darius-ashe",
+      "champions": [
+        "Darius",
+        "Ashe"
+      ],
+      "refs": [
+        "Darius:Q",
+        "Darius:W",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Darius can reach a Crippling Strike and position Decimate’s outer blade.",
+      "play": "Use the control window to gain contact, then move to the correct Q distance rather than standing on top of the target.",
+      "risk": "The Q handle hit loses the outer-blade benefit. Darius still needs contact after the opening control ends. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "diana-ashe",
+      "champions": [
+        "Diana",
+        "Ashe"
+      ],
+      "refs": [
+        "Diana:Q",
+        "Diana:R",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Diana can apply Crescent Strike before her close-range Moonfall follow-up.",
+      "play": "Land Q on the controlled target and enter only when Diana can bring a useful group into R range.",
+      "risk": "Moonfall’s damage is delayed. A single stopped target does not guarantee a safe dive into the rest of the enemy team. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "drmundo-maokai",
+      "champions": [
+        "Dr. Mundo",
+        "Maokai"
+      ],
+      "refs": [
+        "Dr. Mundo:Q",
+        "Dr. Mundo:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Dr. Mundo can hit Infected Bonesaw and reach the next Blunt Force Trauma attack.",
+      "play": "Throw Q at the stopped enemy and approach for E only when Mundo can keep a safe route back.",
+      "risk": "The cleaver can hit another unit. Mundo still needs melee access for E and can be kited after the initial stop. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "drmundo-seraphine",
+      "champions": [
+        "Dr. Mundo",
+        "Seraphine"
+      ],
+      "refs": [
+        "Dr. Mundo:Q",
+        "Dr. Mundo:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Dr. Mundo can hit Infected Bonesaw and reach the next Blunt Force Trauma attack.",
+      "play": "Throw Q at the stopped enemy and approach for E only when Mundo can keep a safe route back.",
+      "risk": "The cleaver can hit another unit. Mundo still needs melee access for E and can be kited after the initial stop. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "draven-jarvaniv",
+      "champions": [
+        "Draven",
+        "Jarvan IV"
+      ],
+      "refs": [
+        "Draven:Q",
+        "Draven:W",
+        "Jarvan IV:Q",
+        "Jarvan IV:E",
+        "Jarvan IV:R"
+      ],
+      "why": "Jarvan IV provides the opening through the flag-and-drag knock-up and Cataclysm arena. Draven can deliver Spinning Axe attacks while choosing safe catch positions.",
+      "play": "Keep axes ready before the catch, attack the reachable target and use Blood Rush to follow a safe axe path.",
+      "risk": "Axe catches can move Draven into danger. Allied control does not make every catch or chase safe. The knock-up must hit. Enemies can escape the arena, and its wall can obstruct allies.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "draven-seraphine",
+      "champions": [
+        "Draven",
+        "Seraphine"
+      ],
+      "refs": [
+        "Draven:Q",
+        "Draven:W",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Draven can deliver Spinning Axe attacks while choosing safe catch positions.",
+      "play": "Keep axes ready before the catch, attack the reachable target and use Blood Rush to follow a safe axe path.",
+      "risk": "Axe catches can move Draven into danger. Allied control does not make every catch or chase safe. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ekko-gragas",
+      "champions": [
+        "Ekko",
+        "Gragas"
+      ],
+      "refs": [
+        "Ekko:W",
+        "Ekko:Q",
+        "Gragas:E",
+        "Gragas:Q"
+      ],
+      "why": "Gragas provides the opening through Body Slam’s stun and Barrel Roll’s slowing zone. Ekko can place Parallel Convergence and line up Timewinder’s return.",
+      "play": "Place W ahead of the fight, use the controlled target to align Q and enter the W zone only at its actual activation.",
+      "risk": "Parallel Convergence has a delay and needs Ekko inside for its stun. The first control window may end before it becomes active. Body Slam hits a blocking unit first, and the barrel slow does not prevent dashes.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ekko-ashe",
+      "champions": [
+        "Ekko",
+        "Ashe"
+      ],
+      "refs": [
+        "Ekko:W",
+        "Ekko:Q",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Ekko can place Parallel Convergence and line up Timewinder’s return.",
+      "play": "Place W ahead of the fight, use the controlled target to align Q and enter the W zone only at its actual activation.",
+      "risk": "Parallel Convergence has a delay and needs Ekko inside for its stun. The first control window may end before it becomes active. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "elise-maokai",
+      "champions": [
+        "Elise",
+        "Maokai"
+      ],
+      "refs": [
+        "Elise:E",
+        "Elise:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Elise can land human-form Cocoon before the two-form damage sequence.",
+      "play": "Stagger Cocoon after the initial stop, then use the appropriate Q for Elise’s current form and target health.",
+      "risk": "Cocoon is a skillshot and human and spider abilities have different ranges. A stopped target can still be protected by its team. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "elise-seraphine",
+      "champions": [
+        "Elise",
+        "Seraphine"
+      ],
+      "refs": [
+        "Elise:E",
+        "Elise:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Elise can land human-form Cocoon before the two-form damage sequence.",
+      "play": "Stagger Cocoon after the initial stop, then use the appropriate Q for Elise’s current form and target health.",
+      "risk": "Cocoon is a skillshot and human and spider abilities have different ranges. A stopped target can still be protected by its team. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "evelynn-maokai",
+      "champions": [
+        "Evelynn",
+        "Maokai"
+      ],
+      "refs": [
+        "Evelynn:W",
+        "Evelynn:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Evelynn can wait for Allure to mature before triggering its charm.",
+      "play": "Apply W early enough, use the setup to remain in reach and trigger the mature mark with a real hit.",
+      "risk": "The allied stop does not instantly finish Allure’s delay. Starting the damage too soon loses the planned charm. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "evelynn-ashe",
+      "champions": [
+        "Evelynn",
+        "Ashe"
+      ],
+      "refs": [
+        "Evelynn:W",
+        "Evelynn:Q",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Evelynn can wait for Allure to mature before triggering its charm.",
+      "play": "Apply W early enough, use the setup to remain in reach and trigger the mature mark with a real hit.",
+      "risk": "The allied stop does not instantly finish Allure’s delay. Starting the damage too soon loses the planned charm. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ezreal-jarvaniv",
+      "champions": [
+        "Ezreal",
+        "Jarvan IV"
+      ],
+      "refs": [
+        "Ezreal:W",
+        "Ezreal:Q",
+        "Jarvan IV:Q",
+        "Jarvan IV:E",
+        "Jarvan IV:R"
+      ],
+      "why": "Jarvan IV provides the opening through the flag-and-drag knock-up and Cataclysm arena. Ezreal can land Essence Flux and then detonate it with Mystic Shot.",
+      "play": "Aim W at the controlled champion, then send Q through a clear path before the mark expires.",
+      "risk": "Minions can block Q even when W has marked the champion. Using Arcane Shift forward can remove Ezreal’s retreat. The knock-up must hit. Enemies can escape the arena, and its wall can obstruct allies.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ezreal-ashe",
+      "champions": [
+        "Ezreal",
+        "Ashe"
+      ],
+      "refs": [
+        "Ezreal:W",
+        "Ezreal:Q",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Ezreal can land Essence Flux and then detonate it with Mystic Shot.",
+      "play": "Aim W at the controlled champion, then send Q through a clear path before the mark expires.",
+      "risk": "Minions can block Q even when W has marked the champion. Using Arcane Shift forward can remove Ezreal’s retreat. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "fiddlesticks-maokai",
+      "champions": [
+        "Fiddlesticks",
+        "Maokai"
+      ],
+      "refs": [
+        "Fiddlesticks:W",
+        "Fiddlesticks:R",
+        "Fiddlesticks:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Fiddlesticks can keep enemies near Crowstorm and Bountiful Harvest.",
+      "play": "Prepare the approach before Crowstorm, then channel W only when the controlled enemies remain inside its useful area.",
+      "risk": "A visible entry does not automatically fear enemies. W can be interrupted and movement can break the drain window. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "fiddlesticks-seraphine",
+      "champions": [
+        "Fiddlesticks",
+        "Seraphine"
+      ],
+      "refs": [
+        "Fiddlesticks:W",
+        "Fiddlesticks:R",
+        "Fiddlesticks:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Fiddlesticks can keep enemies near Crowstorm and Bountiful Harvest.",
+      "play": "Prepare the approach before Crowstorm, then channel W only when the controlled enemies remain inside its useful area.",
+      "risk": "A visible entry does not automatically fear enemies. W can be interrupted and movement can break the drain window. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "fiora-pantheon",
+      "champions": [
+        "Fiora",
+        "Pantheon"
+      ],
+      "refs": [
+        "Fiora:P",
+        "Fiora:Q",
+        "Pantheon:W"
+      ],
+      "why": "Pantheon provides the opening through Shield Vault’s targeted leap and stun. Fiora can move to an exposed vital and connect Lunge.",
+      "play": "Use the stop to choose a vital angle, then Q from that side while keeping a route for the next movement.",
+      "risk": "Control does not expose all vitals from one position. Fiora must still move and preserve her own defensive timing. Pantheon still needs leap range and can be punished after committing.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "fiora-ashe",
+      "champions": [
+        "Fiora",
+        "Ashe"
+      ],
+      "refs": [
+        "Fiora:P",
+        "Fiora:Q",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Fiora can move to an exposed vital and connect Lunge.",
+      "play": "Use the stop to choose a vital angle, then Q from that side while keeping a route for the next movement.",
+      "risk": "Control does not expose all vitals from one position. Fiora must still move and preserve her own defensive timing. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "fizz-maokai",
+      "champions": [
+        "Fizz",
+        "Maokai"
+      ],
+      "refs": [
+        "Fizz:R",
+        "Fizz:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Fizz can attach Chum the Waters and plan a safe Playful / Trickster follow-up.",
+      "play": "Aim R at the controlled champion and time the next entry around the actual shark arrival.",
+      "risk": "The shark is delayed and Fizz can lose his escape if E is spent only for damage. A catch does not guarantee safe melee access. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "fizz-ashe",
+      "champions": [
+        "Fizz",
+        "Ashe"
+      ],
+      "refs": [
+        "Fizz:R",
+        "Fizz:E",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Fizz can attach Chum the Waters and plan a safe Playful / Trickster follow-up.",
+      "play": "Aim R at the controlled champion and time the next entry around the actual shark arrival.",
+      "risk": "The shark is delayed and Fizz can lose his escape if E is spent only for damage. A catch does not guarantee safe melee access. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "galio-ashe",
+      "champions": [
+        "Galio",
+        "Ashe"
+      ],
+      "refs": [
+        "Galio:E",
+        "Galio:Q",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Galio can line up Justice Punch and place Winds of War.",
+      "play": "Follow the controlled target with E if the route is clear, then place Q over the enemy’s actual landing position.",
+      "risk": "Justice Punch stops at its first champion. An unsafe approach can separate Galio from the ranged ally he is helping. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "gangplank-seraphine",
+      "champions": [
+        "Gangplank",
+        "Seraphine"
+      ],
+      "refs": [
+        "Gangplank:E",
+        "Gangplank:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Gangplank can place a Powder Keg chain and keep Cannon Barrage on a useful area.",
+      "play": "Prepare barrels before the catch, detonate only when they are ready and place R along the enemy retreat.",
+      "risk": "Enemies can destroy barrels and leave the ultimate after control ends. Allied setup does not instantly ready a newly placed keg. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "garen-maokai",
+      "champions": [
+        "Garen",
+        "Maokai"
+      ],
+      "refs": [
+        "Garen:Q",
+        "Garen:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Garen can reach silence range and maintain Judgment contact.",
+      "play": "Move in with Q during the stop, then spin only while a safe melee position remains.",
+      "risk": "Garen still needs to cover the distance. Ranged counter-pressure or control after the setup can end his damage window. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "gnar-maokai",
+      "champions": [
+        "Gnar",
+        "Maokai"
+      ],
+      "refs": [
+        "Gnar:P",
+        "Gnar:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Gnar can position Mega Gnar’s Wallop after an opening catch.",
+      "play": "Coordinate the catch with a real Mega form window and aim W after the first control is ending.",
+      "risk": "Mini Gnar has Hyper instead of Wallop. The combo needs Rage and transformation timing rather than an assumed instant stun. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "gnar-seraphine",
+      "champions": [
+        "Gnar",
+        "Seraphine"
+      ],
+      "refs": [
+        "Gnar:P",
+        "Gnar:W",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Gnar can position Mega Gnar’s Wallop after an opening catch.",
+      "play": "Coordinate the catch with a real Mega form window and aim W after the first control is ending.",
+      "risk": "Mini Gnar has Hyper instead of Wallop. The combo needs Rage and transformation timing rather than an assumed instant stun. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "gragas-maokai",
+      "champions": [
+        "Gragas",
+        "Maokai"
+      ],
+      "refs": [
+        "Gragas:E",
+        "Gragas:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Gragas can chain Body Slam and place Barrel Roll around the final target position.",
+      "play": "Wait for the first catch to settle, connect E and put Q where the stopped enemy must move.",
+      "risk": "Body Slam can hit a blocking unit. An unplanned Explosive Cask can push the target out of the follow-up. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "graves-maokai",
+      "champions": [
+        "Graves",
+        "Maokai"
+      ],
+      "refs": [
+        "Graves:P",
+        "Graves:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Graves can line up shotgun pellets and the delayed End of the Line explosion.",
+      "play": "Use a clear firing lane for attacks and aim Q at the controlled target, using existing terrain only when it is actually there.",
+      "risk": "Shotgun pellets cannot pass through units and ammo can run out. Allied control does not create terrain for an immediate Q return. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "graves-seraphine",
+      "champions": [
+        "Graves",
+        "Seraphine"
+      ],
+      "refs": [
+        "Graves:P",
+        "Graves:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Graves can line up shotgun pellets and the delayed End of the Line explosion.",
+      "play": "Use a clear firing lane for attacks and aim Q at the controlled target, using existing terrain only when it is actually there.",
+      "risk": "Shotgun pellets cannot pass through units and ammo can run out. Allied control does not create terrain for an immediate Q return. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "gwen-maokai",
+      "champions": [
+        "Gwen",
+        "Maokai"
+      ],
+      "refs": [
+        "Gwen:Q",
+        "Gwen:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Gwen can keep Snip Snip’s center aligned while using Skip ’n Slash attacks.",
+      "play": "Prepare Q through attacks, then use the stop to hold the central line and attack during E’s window.",
+      "risk": "Q stacks and central aim remain Gwen’s responsibility. Her mist does not protect the partner standing outside it. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "gwen-seraphine",
+      "champions": [
+        "Gwen",
+        "Seraphine"
+      ],
+      "refs": [
+        "Gwen:Q",
+        "Gwen:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Gwen can keep Snip Snip’s center aligned while using Skip ’n Slash attacks.",
+      "play": "Prepare Q through attacks, then use the stop to hold the central line and attack during E’s window.",
+      "risk": "Q stacks and central aim remain Gwen’s responsibility. Her mist does not protect the partner standing outside it. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "hecarim-jarvaniv",
+      "champions": [
+        "Hecarim",
+        "Jarvan IV"
+      ],
+      "refs": [
+        "Hecarim:Q",
+        "Hecarim:E",
+        "Jarvan IV:Q",
+        "Jarvan IV:E",
+        "Jarvan IV:R"
+      ],
+      "why": "Jarvan IV provides the opening through the flag-and-drag knock-up and Cataclysm arena. Hecarim can stay near the target for repeated Rampages after his approach.",
+      "play": "Choose the direction of Devastating Charge carefully, then use Q while both allies can still reach the displaced enemy.",
+      "risk": "The charge moves the target. Pushing it away from the ranged ally can spoil the intended follow-up. The knock-up must hit. Enemies can escape the arena, and its wall can obstruct allies.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "hecarim-ashe",
+      "champions": [
+        "Hecarim",
+        "Ashe"
+      ],
+      "refs": [
+        "Hecarim:Q",
+        "Hecarim:E",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Hecarim can stay near the target for repeated Rampages after his approach.",
+      "play": "Choose the direction of Devastating Charge carefully, then use Q while both allies can still reach the displaced enemy.",
+      "risk": "The charge moves the target. Pushing it away from the ranged ally can spoil the intended follow-up. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "heimerdinger-seraphine",
+      "champions": [
+        "Heimerdinger",
+        "Seraphine"
+      ],
+      "refs": [
+        "Heimerdinger:Q",
+        "Heimerdinger:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Heimerdinger can aim the grenade center inside an established turret area.",
+      "play": "Set turrets before the catch and land E’s center while the enemy is still in that area.",
+      "risk": "A grenade edge only slows. A chase away from the turret setup loses much of this interaction. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "hwei-seraphine",
+      "champions": [
+        "Hwei",
+        "Seraphine"
+      ],
+      "refs": [
+        "Hwei:P",
+        "Hwei:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Hwei can land Spiraling Despair and build a two-spell Signature detonation.",
+      "play": "Aim R during the setup and land a second distinct damaging spell on the same champion.",
+      "risk": "The first spell alone does not complete Signature. Enemies can spread before the delayed explosions. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "illaoi-seraphine",
+      "champions": [
+        "Illaoi",
+        "Seraphine"
+      ],
+      "refs": [
+        "Illaoi:E",
+        "Illaoi:W",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Illaoi can land Test of Spirit before using Harsh Lesson near her tentacles.",
+      "play": "Pull the spirit with E during the setup, then attack from an established tentacle position.",
+      "risk": "Allied control does not create tentacles. Illaoi loses much of the setup when forced away from her prepared area. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "irelia-seraphine",
+      "champions": [
+        "Irelia",
+        "Seraphine"
+      ],
+      "refs": [
+        "Irelia:E",
+        "Irelia:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Irelia can land Flawless Duet and create her own Bladesurge mark.",
+      "play": "Place both E blades across the target, then use Q only when its mark or kill reset is actually available.",
+      "risk": "An ally’s control is not Irelia’s mark. Dashing without her own reset condition can end her attack sequence. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "janna-jarvaniv",
+      "champions": [
+        "Janna",
+        "Jarvan IV"
+      ],
+      "refs": [
+        "Janna:E",
+        "Janna:Q",
+        "Jarvan IV:Q",
+        "Jarvan IV:E",
+        "Jarvan IV:R"
+      ],
+      "why": "Jarvan IV provides the opening through the flag-and-drag knock-up and Cataclysm arena. Janna can shield the committing ally and use Howling Gale against the return threat.",
+      "play": "Put E on the ally before the trade and keep Q for the enemy trying to interrupt or chase the entry.",
+      "risk": "The shield’s attack-damage benefit needs useful attacks. A poorly aimed tornado or Monsoon can disrupt the target position. The knock-up must hit. Enemies can escape the arena, and its wall can obstruct allies.",
+      "goals": [
+        "protect",
+        "early"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "jax-seraphine",
+      "champions": [
+        "Jax",
+        "Seraphine"
+      ],
+      "refs": [
+        "Jax:P",
+        "Jax:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Jax can start consecutive attacks and time Counter Strike as follow-up.",
+      "play": "Use the opening to reach attack range, then reserve E for the enemy’s actual return attacks.",
+      "risk": "The first stop does not build Jax’s passive by itself. Counter Strike does not deny every kind of damage. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "jayce-maokai",
+      "champions": [
+        "Jayce",
+        "Maokai"
+      ],
+      "refs": [
+        "Jayce:Q",
+        "Jayce:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Jayce can aim a cannon Shock Blast through Acceleration Gate.",
+      "play": "Set cannon form and the gate angle, then fire Q through the gate at the controlled target.",
+      "risk": "Hammer Q and E are different abilities. A blocked projectile or premature hammer knockback can spoil the ranged setup. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "jayce-ashe",
+      "champions": [
+        "Jayce",
+        "Ashe"
+      ],
+      "refs": [
+        "Jayce:Q",
+        "Jayce:E",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Jayce can aim a cannon Shock Blast through Acceleration Gate.",
+      "play": "Set cannon form and the gate angle, then fire Q through the gate at the controlled target.",
+      "risk": "Hammer Q and E are different abilities. A blocked projectile or premature hammer knockback can spoil the ranged setup. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "jhin-maokai",
+      "champions": [
+        "Jhin",
+        "Maokai"
+      ],
+      "refs": [
+        "Jhin:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Jhin can extend a damaging allied catch with Deadly Flourish’s marked-target root.",
+      "play": "Confirm the target has taken allied champion damage, then aim W near the end of the opening stop.",
+      "risk": "W needs its mark condition and stops at the first champion. Shooting at an unmarked target does not provide the planned root. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "jinx-maokai",
+      "champions": [
+        "Jinx",
+        "Maokai"
+      ],
+      "refs": [
+        "Jinx:Q",
+        "Jinx:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Jinx can place Chompers and attack from a protected rocket position.",
+      "play": "Place E early enough to arm around the controlled enemy, then use Q’s appropriate weapon from behind the entry.",
+      "risk": "Chompers are delayed and rockets use mana. The catch does not guarantee a reset or protect Jinx from another angle. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "jinx-seraphine",
+      "champions": [
+        "Jinx",
+        "Seraphine"
+      ],
+      "refs": [
+        "Jinx:Q",
+        "Jinx:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Jinx can place Chompers and attack from a protected rocket position.",
+      "play": "Place E early enough to arm around the controlled enemy, then use Q’s appropriate weapon from behind the entry.",
+      "risk": "Chompers are delayed and rockets use mana. The catch does not guarantee a reset or protect Jinx from another angle. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ksante-maokai",
+      "champions": [
+        "K'Sante",
+        "Maokai"
+      ],
+      "refs": [
+        "K'Sante:Q",
+        "K'Sante:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. K'Sante can line up Ntofo Strikes and plan a separate Path Maker control window.",
+      "play": "Check Q stacks and current form before choosing the follow-up, then use the control available in that form.",
+      "risk": "All Out changes W so it no longer knocks back or stuns. Do not count that form as the same defensive control chain. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ksante-seraphine",
+      "champions": [
+        "K'Sante",
+        "Seraphine"
+      ],
+      "refs": [
+        "K'Sante:Q",
+        "K'Sante:W",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. K'Sante can line up Ntofo Strikes and plan a separate Path Maker control window.",
+      "play": "Check Q stacks and current form before choosing the follow-up, then use the control available in that form.",
+      "risk": "All Out changes W so it no longer knocks back or stuns. Do not count that form as the same defensive control chain. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kalista-jarvaniv",
+      "champions": [
+        "Kalista",
+        "Jarvan IV"
+      ],
+      "refs": [
+        "Kalista:P",
+        "Kalista:E",
+        "Jarvan IV:Q",
+        "Jarvan IV:E",
+        "Jarvan IV:R"
+      ],
+      "why": "Jarvan IV provides the opening through the flag-and-drag knock-up and Cataclysm arena. Kalista can build Rend spears through direct attacks while choosing a safe hop path.",
+      "play": "Focus the controlled target with attacks and keep a retreat route before deciding when to Rend.",
+      "risk": "The opening stop supplies no free spears. Hop spacing and actual attack access remain necessary. The knock-up must hit. Enemies can escape the arena, and its wall can obstruct allies.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kalista-seraphine",
+      "champions": [
+        "Kalista",
+        "Seraphine"
+      ],
+      "refs": [
+        "Kalista:P",
+        "Kalista:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Kalista can build Rend spears through direct attacks while choosing a safe hop path.",
+      "play": "Focus the controlled target with attacks and keep a retreat route before deciding when to Rend.",
+      "risk": "The opening stop supplies no free spears. Hop spacing and actual attack access remain necessary. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "karthus-ashe",
+      "champions": [
+        "Karthus",
+        "Ashe"
+      ],
+      "refs": [
+        "Karthus:Q",
+        "Karthus:E",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Karthus can aim delayed Lay Wastes while staying near a useful Defile area.",
+      "play": "Place Q at the controlled enemy’s position and use E only while its mana cost and proximity are worthwhile.",
+      "risk": "Q receives its isolation benefit only when the blast is isolated. A short catch does not make a front-line channel safe. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kassadin-seraphine",
+      "champions": [
+        "Kassadin",
+        "Seraphine"
+      ],
+      "refs": [
+        "Kassadin:R",
+        "Kassadin:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Kassadin can choose a Riftwalk landing and follow with Force Pulse.",
+      "play": "Enter only when mana and spell readiness allow both the damage sequence and a useful exit.",
+      "risk": "Repeated Riftwalks increase mana cost. A stopped enemy can still be surrounded by teammates who punish the landing. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "katarina-maokai",
+      "champions": [
+        "Katarina",
+        "Maokai"
+      ],
+      "refs": [
+        "Katarina:Q",
+        "Katarina:E",
+        "Katarina:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Katarina can set a dagger route before a close-range Death Lotus window.",
+      "play": "Place Q, choose a safe Shunpo target and start R only after checking the remaining enemy interruptions.",
+      "risk": "Crowd control can interrupt Death Lotus. An allied catch does not guarantee dagger positioning or a reset. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "katarina-seraphine",
+      "champions": [
+        "Katarina",
+        "Seraphine"
+      ],
+      "refs": [
+        "Katarina:Q",
+        "Katarina:E",
+        "Katarina:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Katarina can set a dagger route before a close-range Death Lotus window.",
+      "play": "Place Q, choose a safe Shunpo target and start R only after checking the remaining enemy interruptions.",
+      "risk": "Crowd control can interrupt Death Lotus. An allied catch does not guarantee dagger positioning or a reset. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kayle-maokai",
+      "champions": [
+        "Kayle",
+        "Maokai"
+      ],
+      "refs": [
+        "Kayle:P",
+        "Kayle:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Kayle can use her level-dependent attack window and Starfire Spellblade.",
+      "play": "Attack only from the range her current Divine Ascent stage supports, then use E on the reachable target.",
+      "risk": "Early Kayle cannot borrow the range of her later form. The partner must protect the actual stage she has reached. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kayle-seraphine",
+      "champions": [
+        "Kayle",
+        "Seraphine"
+      ],
+      "refs": [
+        "Kayle:P",
+        "Kayle:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Kayle can use her level-dependent attack window and Starfire Spellblade.",
+      "play": "Attack only from the range her current Divine Ascent stage supports, then use E on the reachable target.",
+      "risk": "Early Kayle cannot borrow the range of her later form. The partner must protect the actual stage she has reached. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kayn-maokai",
+      "champions": [
+        "Kayn",
+        "Maokai"
+      ],
+      "refs": [
+        "Kayn:Q",
+        "Kayn:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Kayn can line up Blade’s Reach and the two parts of Reaping Slash.",
+      "play": "Aim W through the controlled target and choose Q’s dash path so its slash can connect.",
+      "risk": "Form and positioning affect the follow-up. This plan does not assume every form adds a knock-up. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kayn-seraphine",
+      "champions": [
+        "Kayn",
+        "Seraphine"
+      ],
+      "refs": [
+        "Kayn:Q",
+        "Kayn:W",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Kayn can line up Blade’s Reach and the two parts of Reaping Slash.",
+      "play": "Aim W through the controlled target and choose Q’s dash path so its slash can connect.",
+      "risk": "Form and positioning affect the follow-up. This plan does not assume every form adds a knock-up. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kennen-seraphine",
+      "champions": [
+        "Kennen",
+        "Seraphine"
+      ],
+      "refs": [
+        "Kennen:P",
+        "Kennen:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Kennen can build Mark of the Storm with a close-range Slicing Maelstrom.",
+      "play": "Enter only when R is available and the target remains within its area long enough to accumulate marks.",
+      "risk": "Kennen needs three marks for his stun. One opening catch is not an instant full-team stun. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "khazix-maokai",
+      "champions": [
+        "Kha'Zix",
+        "Maokai"
+      ],
+      "refs": [
+        "Kha'Zix:Q",
+        "Kha'Zix:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Kha'Zix can reach Taste Their Fear range and line up Void Spike.",
+      "play": "Use the setup to approach from a safe angle, then assess whether Q’s target is actually isolated.",
+      "risk": "Control does not create isolation. Nearby enemy allies can remove the isolation benefit and punish the entry. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "khazix-ashe",
+      "champions": [
+        "Kha'Zix",
+        "Ashe"
+      ],
+      "refs": [
+        "Kha'Zix:Q",
+        "Kha'Zix:W",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Kha'Zix can reach Taste Their Fear range and line up Void Spike.",
+      "play": "Use the setup to approach from a safe angle, then assess whether Q’s target is actually isolated.",
+      "risk": "Control does not create isolation. Nearby enemy allies can remove the isolation benefit and punish the entry. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kindred-maokai",
+      "champions": [
+        "Kindred",
+        "Maokai"
+      ],
+      "refs": [
+        "Kindred:Q",
+        "Kindred:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Kindred can complete Mounting Dread’s follow-up attacks while choosing Dance of Arrows spacing.",
+      "play": "Mark a reachable target with E and keep attacking it, using Q for a safe firing position.",
+      "risk": "E still needs the follow-up attacks on that same target. A short stop cannot guarantee the third-hit finish. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kindred-seraphine",
+      "champions": [
+        "Kindred",
+        "Seraphine"
+      ],
+      "refs": [
+        "Kindred:Q",
+        "Kindred:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Kindred can complete Mounting Dread’s follow-up attacks while choosing Dance of Arrows spacing.",
+      "play": "Mark a reachable target with E and keep attacking it, using Q for a safe firing position.",
+      "risk": "E still needs the follow-up attacks on that same target. A short stop cannot guarantee the third-hit finish. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kled-maokai",
+      "champions": [
+        "Kled",
+        "Maokai"
+      ],
+      "refs": [
+        "Kled:P",
+        "Kled:Q",
+        "Kled:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Kled can keep the mounted Bear Trap tether and deliver Violent Tendencies attacks.",
+      "play": "Check that Kled is mounted, land Q and stay close enough for its yank while using W’s actual attack window.",
+      "risk": "Dismounted Q is Pocket Pistol. Losing Skaarl or breaking the tether changes the planned sequence. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kled-ashe",
+      "champions": [
+        "Kled",
+        "Ashe"
+      ],
+      "refs": [
+        "Kled:P",
+        "Kled:Q",
+        "Kled:W",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Kled can keep the mounted Bear Trap tether and deliver Violent Tendencies attacks.",
+      "play": "Check that Kled is mounted, land Q and stay close enough for its yank while using W’s actual attack window.",
+      "risk": "Dismounted Q is Pocket Pistol. Losing Skaarl or breaking the tether changes the planned sequence. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kogmaw-jarvaniv",
+      "champions": [
+        "Kog'Maw",
+        "Jarvan IV"
+      ],
+      "refs": [
+        "Kog'Maw:W",
+        "Jarvan IV:Q",
+        "Jarvan IV:E",
+        "Jarvan IV:R"
+      ],
+      "why": "Jarvan IV provides the opening through the flag-and-drag knock-up and Cataclysm arena. Kog'Maw can deliver Bio-Arcane Barrage attacks from its extended range.",
+      "play": "Activate W when the stopped target is safely reachable and keep attacking from behind allied protection.",
+      "risk": "The attack window is finite and Kog’Maw has no dash. A catch at excessive range can outlast W before meaningful damage. The knock-up must hit. Enemies can escape the arena, and its wall can obstruct allies.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kogmaw-seraphine",
+      "champions": [
+        "Kog'Maw",
+        "Seraphine"
+      ],
+      "refs": [
+        "Kog'Maw:W",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Kog'Maw can deliver Bio-Arcane Barrage attacks from its extended range.",
+      "play": "Activate W when the stopped target is safely reachable and keep attacking from behind allied protection.",
+      "risk": "The attack window is finite and Kog’Maw has no dash. A catch at excessive range can outlast W before meaningful damage. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "leblanc-maokai",
+      "champions": [
+        "LeBlanc",
+        "Maokai"
+      ],
+      "refs": [
+        "LeBlanc:E",
+        "LeBlanc:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. LeBlanc can land Ethereal Chains and detonate a Sigil of Malice.",
+      "play": "Use the setup to connect E, maintain its tether and trigger Q’s mark with another LeBlanc ability.",
+      "risk": "The chain root is delayed and its tether can break. Allied damage does not detonate LeBlanc’s own sigil for her. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "leblanc-seraphine",
+      "champions": [
+        "LeBlanc",
+        "Seraphine"
+      ],
+      "refs": [
+        "LeBlanc:E",
+        "LeBlanc:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. LeBlanc can land Ethereal Chains and detonate a Sigil of Malice.",
+      "play": "Use the setup to connect E, maintain its tether and trigger Q’s mark with another LeBlanc ability.",
+      "risk": "The chain root is delayed and its tether can break. Allied damage does not detonate LeBlanc’s own sigil for her. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "leesin-maokai",
+      "champions": [
+        "Lee Sin",
+        "Maokai"
+      ],
+      "refs": [
+        "Lee Sin:Q",
+        "Lee Sin:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Lee Sin can connect Sonic Wave and retain an allied Safeguard route.",
+      "play": "Aim Q through a clear line, use its second cast only when safe and keep the partner in reach for an exit.",
+      "risk": "Q can be blocked and Safeguard still needs a reachable target. A long second-Q chase can remove the intended retreat. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "leona-maokai",
+      "champions": [
+        "Leona",
+        "Maokai"
+      ],
+      "refs": [
+        "Leona:P",
+        "Leona:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Leona can chain Shield of Daybreak and expose a Sunlight damage window.",
+      "play": "Approach while the target is stopped, use Q as follow-up and have the partner damage the new Sunlight mark promptly.",
+      "risk": "Leona cannot consume her own Sunlight mark. Control overlap and an ally too far away can waste the damage window. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "leona-seraphine",
+      "champions": [
+        "Leona",
+        "Seraphine"
+      ],
+      "refs": [
+        "Leona:P",
+        "Leona:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Leona can chain Shield of Daybreak and expose a Sunlight damage window.",
+      "play": "Approach while the target is stopped, use Q as follow-up and have the partner damage the new Sunlight mark promptly.",
+      "risk": "Leona cannot consume her own Sunlight mark. Control overlap and an ally too far away can waste the damage window. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "lillia-maokai",
+      "champions": [
+        "Lillia",
+        "Maokai"
+      ],
+      "refs": [
+        "Lillia:W",
+        "Lillia:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Lillia can aim Watch Out! Eep’s center before repositioning for Blooming Blows.",
+      "play": "Put W’s heavy center damage on the controlled target, then move to the useful Q edge distance.",
+      "risk": "W’s edge is weaker than its center. The opening control does not remove Lillia’s need to keep moving. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "lillia-seraphine",
+      "champions": [
+        "Lillia",
+        "Seraphine"
+      ],
+      "refs": [
+        "Lillia:W",
+        "Lillia:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Lillia can aim Watch Out! Eep’s center before repositioning for Blooming Blows.",
+      "play": "Put W’s heavy center damage on the controlled target, then move to the useful Q edge distance.",
+      "risk": "W’s edge is weaker than its center. The opening control does not remove Lillia’s need to keep moving. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "lissandra-maokai",
+      "champions": [
+        "Lissandra",
+        "Maokai"
+      ],
+      "refs": [
+        "Lissandra:W",
+        "Lissandra:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Lissandra can stagger Ring of Frost or an enemy-cast Frozen Tomb after the opening stop.",
+      "play": "Reach W range and choose whether the next R is a target stun or a defensive self-cast.",
+      "risk": "Self-cast R protects Lissandra instead of stunning the selected enemy. Her short range can expose her before the follow-up. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "locke-ashe",
+      "champions": [
+        "Locke",
+        "Ashe"
+      ],
+      "refs": [
+        "Locke:Q",
+        "Locke:W",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Locke can land Ritual Nails and consume the marks through Soul Ignition attacks.",
+      "play": "Mark the controlled champion with Q, then attack the same reachable target during W.",
+      "risk": "W uses health and the marks require actual attacks. A distant catch or switched target can waste the intended damage window. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "locke-jhin",
+      "champions": [
+        "Locke",
+        "Jhin"
+      ],
+      "refs": [
+        "Locke:Q",
+        "Locke:W",
+        "Jhin:W"
+      ],
+      "why": "Jhin provides the opening through Deadly Flourish’s conditional marked-target root. Locke can land Ritual Nails and consume the marks through Soul Ignition attacks.",
+      "play": "First damage the intended champion to establish Jhin’s W mark; follow the confirmed root with available spells. Mark the controlled champion with Q, then attack the same reachable target during W.",
+      "risk": "W uses health and the marks require actual attacks. A distant catch or switched target can waste the intended damage window. The allied-damage mark must exist before W hits, and W stops at the first champion.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "lucian-maokai",
+      "champions": [
+        "Lucian",
+        "Maokai"
+      ],
+      "refs": [
+        "Lucian:P",
+        "Lucian:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Lucian can use nearby immobilization for his passive bonus-damage attacks.",
+      "play": "Stay near the control when it lands, then weave a spell and the resulting Lightslinger attacks before reassessing the chase.",
+      "risk": "Lucian must satisfy the nearby passive condition. Dashing forward can spend the escape he needs against the return engage. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "lucian-ashe",
+      "champions": [
+        "Lucian",
+        "Ashe"
+      ],
+      "refs": [
+        "Lucian:P",
+        "Lucian:E",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Lucian can use nearby immobilization for his passive bonus-damage attacks.",
+      "play": "Stay near the control when it lands, then weave a spell and the resulting Lightslinger attacks before reassessing the chase.",
+      "risk": "Lucian must satisfy the nearby passive condition. Dashing forward can spend the escape he needs against the return engage. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "lux-maokai",
+      "champions": [
+        "Lux",
+        "Maokai"
+      ],
+      "refs": [
+        "Lux:Q",
+        "Lux:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Lux can connect Light Binding and aim Final Spark before the target escapes.",
+      "play": "Stagger Q after the initial stop and fire R along the target’s actual line while it is still controlled.",
+      "risk": "Binding can hit intervening units and R has a cast window. A distant partner can create a catch Lux cannot reach. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "malphite-maokai",
+      "champions": [
+        "Malphite",
+        "Maokai"
+      ],
+      "refs": [
+        "Malphite:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Malphite can land Unstoppable Force on a predictable group.",
+      "play": "Use the first catch to choose R’s landing, then preserve a distinct follow-up window for nearby allies.",
+      "risk": "Both entries need range and cooldowns. Using the entire control chain at once can leave no answer after enemies recover. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "malzahar-maokai",
+      "champions": [
+        "Malzahar",
+        "Maokai"
+      ],
+      "refs": [
+        "Malzahar:E",
+        "Malzahar:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Malzahar can apply Malefic Visions and choose a safer Nether Grasp channel.",
+      "play": "Apply E during the setup, then channel R only when nearby enemies cannot immediately interrupt Malzahar.",
+      "risk": "Nether Grasp can be interrupted. A controlled target does not stop its allies reaching the stationary caster. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "malzahar-seraphine",
+      "champions": [
+        "Malzahar",
+        "Seraphine"
+      ],
+      "refs": [
+        "Malzahar:E",
+        "Malzahar:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Malzahar can apply Malefic Visions and choose a safer Nether Grasp channel.",
+      "play": "Apply E during the setup, then channel R only when nearby enemies cannot immediately interrupt Malzahar.",
+      "risk": "Nether Grasp can be interrupted. A controlled target does not stop its allies reaching the stationary caster. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "masteryi-seraphine",
+      "champions": [
+        "Master Yi",
+        "Seraphine"
+      ],
+      "refs": [
+        "Master Yi:Q",
+        "Master Yi:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Master Yi can gain attack access for Wuju Style while choosing Alpha Strike timing.",
+      "play": "Attack the stopped target during E and use Q only when its repositioning or untargetable window is actually useful.",
+      "risk": "Yi cannot keep supplying attacks during Alpha Strike. The first catch does not make an unsupported melee entry safe. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "mel-maokai",
+      "champions": [
+        "Mel",
+        "Maokai"
+      ],
+      "refs": [
+        "Mel:Q",
+        "Mel:E",
+        "Mel:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Mel can place Radiant Barrage and the center of Solar Snare.",
+      "play": "Aim Q over the controlled champion and place E’s center for a separate root window.",
+      "risk": "Solar Snare’s outer area slows instead of rooting. Rebuttal does not reflect projectiles or make Mel immune to every threat. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "mel-seraphine",
+      "champions": [
+        "Mel",
+        "Seraphine"
+      ],
+      "refs": [
+        "Mel:Q",
+        "Mel:E",
+        "Mel:W",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Mel can place Radiant Barrage and the center of Solar Snare.",
+      "play": "Aim Q over the controlled champion and place E’s center for a separate root window.",
+      "risk": "Solar Snare’s outer area slows instead of rooting. Rebuttal does not reflect projectiles or make Mel immune to every threat. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "mordekaiser-seraphine",
+      "champions": [
+        "Mordekaiser",
+        "Seraphine"
+      ],
+      "refs": [
+        "Mordekaiser:Q",
+        "Mordekaiser:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Mordekaiser can connect Death’s Grasp and aim Obliterate before the enemy leaves.",
+      "play": "Use the opening setup for E and Q while the partner remains in the same fight.",
+      "risk": "Realm of Death separates Mordekaiser and his victim from allied follow-up. This shared catch plan ends if he takes the target into that realm. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "morgana-maokai",
+      "champions": [
+        "Morgana",
+        "Maokai"
+      ],
+      "refs": [
+        "Morgana:Q",
+        "Morgana:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Morgana can extend a catch with Dark Binding and keep Tormented Shadow under the target.",
+      "play": "Stagger Q after the first stop and put W beneath the final rooted position.",
+      "risk": "Binding can be blocked and the target can leave W when control ends. A root does not prevent return spell casts. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "naafiri-gragas",
+      "champions": [
+        "Naafiri",
+        "Gragas"
+      ],
+      "refs": [
+        "Naafiri:Q",
+        "Naafiri:R",
+        "Gragas:E",
+        "Gragas:Q"
+      ],
+      "why": "Gragas provides the opening through Body Slam’s stun and Barrel Roll’s slowing zone. Naafiri can land repeated Darkin Daggers and choose a Hounds’ Pursuit follow-up.",
+      "play": "Connect the first Q, aim the second at the bleeding target and use R only when the pack can enter safely.",
+      "risk": "The second dagger needs the actual bleed setup. A stopped enemy does not guarantee a takedown or a safe return position. Body Slam hits a blocking unit first, and the barrel slow does not prevent dashes.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "naafiri-seraphine",
+      "champions": [
+        "Naafiri",
+        "Seraphine"
+      ],
+      "refs": [
+        "Naafiri:Q",
+        "Naafiri:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Naafiri can land repeated Darkin Daggers and choose a Hounds’ Pursuit follow-up.",
+      "play": "Connect the first Q, aim the second at the bleeding target and use R only when the pack can enter safely.",
+      "risk": "The second dagger needs the actual bleed setup. A stopped enemy does not guarantee a takedown or a safe return position. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "nasus-maokai",
+      "champions": [
+        "Nasus",
+        "Maokai"
+      ],
+      "refs": [
+        "Nasus:Q",
+        "Nasus:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Nasus can reach Siphoning Strike range and maintain contact with Wither.",
+      "play": "Approach during the stop, use Wither on the target Nasus can keep hitting and deliver Q attacks.",
+      "risk": "This does not grant Nasus a dash or supply farmed Q stacks. He can still be disengaged from after the first control window. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "nautilus-seraphine",
+      "champions": [
+        "Nautilus",
+        "Seraphine"
+      ],
+      "refs": [
+        "Nautilus:P",
+        "Nautilus:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Nautilus can stagger his attack root and Depth Charge knock-up around the opening stop.",
+      "play": "Use one control tool to gain contact and keep the other for the target’s attempt to leave.",
+      "risk": "The passive has a per-target restriction. A distant Depth Charge can start a fight the ranged partner cannot safely follow. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "neeko-maokai",
+      "champions": [
+        "Neeko",
+        "Maokai"
+      ],
+      "refs": [
+        "Neeko:E",
+        "Neeko:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Neeko can connect Tangle-Barbs and keep Blooming Burst over a predictable target.",
+      "play": "Stagger E with the first stop, then place Q over the resulting root position.",
+      "risk": "Tangle-Barbs duration depends on its path through units. A short stop may not hold the enemy for every Q bloom. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "nidalee-maokai",
+      "champions": [
+        "Nidalee",
+        "Maokai"
+      ],
+      "refs": [
+        "Nidalee:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Nidalee can land a human-form Javelin Toss before choosing the cougar follow-up.",
+      "play": "Aim the spear through a clear line during the setup and assess range and safety before changing forms.",
+      "risk": "The spear can hit another unit. A landed ranged spell does not make a close-range cougar entry safe. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "nilah-maokai",
+      "champions": [
+        "Nilah",
+        "Maokai"
+      ],
+      "refs": [
+        "Nilah:Q",
+        "Nilah:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Nilah can connect Formless Blade and obtain a useful Slipstream attack position.",
+      "play": "Aim Q during the catch and use E only when Nilah can stay near allies for the following attacks.",
+      "risk": "Nilah remains short-ranged. A dash into the enemy team can separate her from protection before her attack window begins. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "nilah-seraphine",
+      "champions": [
+        "Nilah",
+        "Seraphine"
+      ],
+      "refs": [
+        "Nilah:Q",
+        "Nilah:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Nilah can connect Formless Blade and obtain a useful Slipstream attack position.",
+      "play": "Aim Q during the catch and use E only when Nilah can stay near allies for the following attacks.",
+      "risk": "Nilah remains short-ranged. A dash into the enemy team can separate her from protection before her attack window begins. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "nocturne-maokai",
+      "champions": [
+        "Nocturne",
+        "Maokai"
+      ],
+      "refs": [
+        "Nocturne:E",
+        "Nocturne:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Nocturne can maintain Unspeakable Horror’s tether while following Duskbringer’s trail.",
+      "play": "Start the tether on the reachable target and keep its range until the fear actually triggers.",
+      "risk": "The fear is delayed and its tether can break. The allied stop does not grant Nocturne unlimited chase distance. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "nocturne-ashe",
+      "champions": [
+        "Nocturne",
+        "Ashe"
+      ],
+      "refs": [
+        "Nocturne:E",
+        "Nocturne:Q",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Nocturne can maintain Unspeakable Horror’s tether while following Duskbringer’s trail.",
+      "play": "Start the tether on the reachable target and keep its range until the fear actually triggers.",
+      "risk": "The fear is delayed and its tether can break. The allied stop does not grant Nocturne unlimited chase distance. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "nunuwillump-maokai",
+      "champions": [
+        "Nunu & Willump",
+        "Maokai"
+      ],
+      "refs": [
+        "Nunu & Willump:E",
+        "Nunu & Willump:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Nunu & Willump can prepare Snowball Barrage’s root and a useful Absolute Zero channel.",
+      "play": "Hit the snowballs while staying close enough for the finishing root, then channel R only from a protected position.",
+      "risk": "The root comes after the barrage and Absolute Zero can be interrupted. One allied catch cannot guarantee a full channel. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "nunuwillump-seraphine",
+      "champions": [
+        "Nunu & Willump",
+        "Seraphine"
+      ],
+      "refs": [
+        "Nunu & Willump:E",
+        "Nunu & Willump:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Nunu & Willump can prepare Snowball Barrage’s root and a useful Absolute Zero channel.",
+      "play": "Hit the snowballs while staying close enough for the finishing root, then channel R only from a protected position.",
+      "risk": "The root comes after the barrage and Absolute Zero can be interrupted. One allied catch cannot guarantee a full channel. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "olaf-ashe",
+      "champions": [
+        "Olaf",
+        "Ashe"
+      ],
+      "refs": [
+        "Olaf:Q",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Olaf can hit Undertow and maintain axe-assisted melee contact.",
+      "play": "Throw Q along the controlled target’s path and pick the axe up only when that route remains safe.",
+      "risk": "An axe pickup can pull Olaf into danger. A slow or initial stop does not protect him from incoming damage. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "orianna-ashe",
+      "champions": [
+        "Orianna",
+        "Ashe"
+      ],
+      "refs": [
+        "Orianna:Q",
+        "Orianna:R",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Orianna can place the Ball and time Shockwave around a predictable enemy position.",
+      "play": "Move the Ball with Q before pressing R and use its actual location as the follow-up cue.",
+      "risk": "Shockwave acts around the Ball rather than Orianna. An ally’s catch does not automatically deliver or reposition it. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ornn-maokai",
+      "champions": [
+        "Ornn",
+        "Maokai"
+      ],
+      "refs": [
+        "Ornn:Q",
+        "Ornn:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Ornn can line up Volcanic Rupture and the return of Call of the Forge God.",
+      "play": "Use the opening to aim Q and prepare the actual second cast of R for the enemy’s escape direction.",
+      "risk": "Ornn still needs to meet and redirect the ram. A short first stop does not guarantee the return knock-up. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "pantheon-seraphine",
+      "champions": [
+        "Pantheon",
+        "Seraphine"
+      ],
+      "refs": [
+        "Pantheon:W",
+        "Pantheon:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Pantheon can chain Shield Vault and line up Comet Spear.",
+      "play": "Reach W range during the stop and aim Q after the target’s final position is clear.",
+      "risk": "Pantheon must still get into targeted-leap range. Using all control together can leave both champions exposed after the burst. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "poppy-seraphine",
+      "champions": [
+        "Poppy",
+        "Seraphine"
+      ],
+      "refs": [
+        "Poppy:E",
+        "Poppy:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Poppy can choose a real wall angle for Heroic Charge and keep Hammer Shock under the target.",
+      "play": "Check existing terrain before using E, then place Q at the final landing position.",
+      "risk": "Heroic Charge only gets its terrain stun when it actually hits a wall. A poor charge can move the target away from the partner. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "pyke-maokai",
+      "champions": [
+        "Pyke",
+        "Maokai"
+      ],
+      "refs": [
+        "Pyke:Q",
+        "Pyke:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Pyke can line up Bone Skewer and Phantom Undertow’s returning stun.",
+      "play": "Use the stop to choose a hook or stab, then make sure E’s return path crosses the target.",
+      "risk": "A hook changes the enemy position and E’s stun is delayed. Allied setup does not guarantee an execute threshold. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "pyke-ashe",
+      "champions": [
+        "Pyke",
+        "Ashe"
+      ],
+      "refs": [
+        "Pyke:Q",
+        "Pyke:E",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Pyke can line up Bone Skewer and Phantom Undertow’s returning stun.",
+      "play": "Use the stop to choose a hook or stab, then make sure E’s return path crosses the target.",
+      "risk": "A hook changes the enemy position and E’s stun is delayed. Allied setup does not guarantee an execute threshold. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "qiyana-seraphine",
+      "champions": [
+        "Qiyana",
+        "Seraphine"
+      ],
+      "refs": [
+        "Qiyana:Q",
+        "Qiyana:E",
+        "Qiyana:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Qiyana can land the chosen elemental Q and plan Supreme Display of Talent around real terrain.",
+      "play": "Check the held element and wall, river or brush geometry before committing E and R.",
+      "risk": "Different elements give different Q effects. A catch away from useful terrain does not guarantee the intended ultimate stun. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "quinn-gragas",
+      "champions": [
+        "Quinn",
+        "Gragas"
+      ],
+      "refs": [
+        "Quinn:Q",
+        "Quinn:E",
+        "Gragas:E",
+        "Gragas:Q"
+      ],
+      "why": "Gragas provides the opening through Body Slam’s stun and Barrel Roll’s slowing zone. Quinn can land Blinding Assault and choose a safe Vault rebound.",
+      "play": "Hit Q during the setup and use E only when the rebound leaves Quinn in a useful firing position.",
+      "risk": "Vault moves Quinn and the target relative to each other. A bad rebound can expose her after the initial stop. Body Slam hits a blocking unit first, and the barrel slow does not prevent dashes.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "quinn-ashe",
+      "champions": [
+        "Quinn",
+        "Ashe"
+      ],
+      "refs": [
+        "Quinn:Q",
+        "Quinn:E",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Quinn can land Blinding Assault and choose a safe Vault rebound.",
+      "play": "Hit Q during the setup and use E only when the rebound leaves Quinn in a useful firing position.",
+      "risk": "Vault moves Quinn and the target relative to each other. A bad rebound can expose her after the initial stop. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "rakan-maokai",
+      "champions": [
+        "Rakan",
+        "Maokai"
+      ],
+      "refs": [
+        "Rakan:W",
+        "Rakan:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Rakan can place Grand Entrance and land Gleaming Quill from a useful return position.",
+      "play": "Use the catch to aim W, then hit Q and return near the ally who needs its heal.",
+      "risk": "The heal needs the actual Q hit and return proximity. Rakan can escape faster than his partner can follow. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "rammus-maokai",
+      "champions": [
+        "Rammus",
+        "Maokai"
+      ],
+      "refs": [
+        "Rammus:E",
+        "Rammus:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Rammus can reach Frenzying Taunt range and preserve a second control window.",
+      "play": "Approach with Q when its route is clear, then time E around the end of the opening stop.",
+      "risk": "Powerball can collide with another unit. A distant taunt can start a fight the partner cannot reach. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "rammus-seraphine",
+      "champions": [
+        "Rammus",
+        "Seraphine"
+      ],
+      "refs": [
+        "Rammus:E",
+        "Rammus:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Rammus can reach Frenzying Taunt range and preserve a second control window.",
+      "play": "Approach with Q when its route is clear, then time E around the end of the opening stop.",
+      "risk": "Powerball can collide with another unit. A distant taunt can start a fight the partner cannot reach. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "reksai-maokai",
+      "champions": [
+        "Rek'Sai",
+        "Maokai"
+      ],
+      "refs": [
+        "Rek'Sai:W",
+        "Rek'Sai:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Rek'Sai can reach a burrowed Un-burrow knock-up and follow with Queen’s Wrath attacks.",
+      "play": "Approach burrowed, use the available knock-up and attack only after reaching the right form and range.",
+      "risk": "The same target cannot be knocked up repeatedly without its restriction expiring. Unburrowed W is not the same entry tool. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "rell-maokai",
+      "champions": [
+        "Rell",
+        "Maokai"
+      ],
+      "refs": [
+        "Rell:W",
+        "Rell:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Rell can place Crash Down and stagger Shattering Strike.",
+      "play": "Connect the real W landing, then aim Q as the next stop instead of overlapping every control effect.",
+      "risk": "The approach can be interrupted. Rell’s drag is not a substitute for a confirmed knock-up or Q stun. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "renataglasc-seraphine",
+      "champions": [
+        "Renata Glasc",
+        "Seraphine"
+      ],
+      "refs": [
+        "Renata Glasc:Q",
+        "Renata Glasc:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Renata Glasc can aim Handshake and protect the returning ally with Loyalty Program.",
+      "play": "Use the controlled target to aim Q, then place E so its shield actually reaches the ally taking return damage.",
+      "risk": "Q can hit another unit and throwing the target changes its position. E must touch the intended ally to shield them. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "renekton-seraphine",
+      "champions": [
+        "Renekton",
+        "Seraphine"
+      ],
+      "refs": [
+        "Renekton:W",
+        "Renekton:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Renekton can reach Ruthless Predator range and keep a useful Slice and Dice route.",
+      "play": "Use the first dash to approach, choose the Fury timing for W and retain a route back after the stun.",
+      "risk": "Fury and first-dash contact affect the sequence. Allied control does not grant a free second dash or an empowered W. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "rengar-seraphine",
+      "champions": [
+        "Rengar",
+        "Seraphine"
+      ],
+      "refs": [
+        "Rengar:Q",
+        "Rengar:E",
+        "Rengar:W",
+        "Rengar:P",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Rengar can land Bola Strike and use an actual Ferocity choice for the follow-up.",
+      "play": "Aim E during the setup, then choose whether the next empowered ability is needed for damage, control or survival.",
+      "risk": "Ferocity can empower only the ability actually chosen. Do not assume a leap is available without its brush or ultimate condition. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "riven-maokai",
+      "champions": [
+        "Riven",
+        "Maokai"
+      ],
+      "refs": [
+        "Riven:Q",
+        "Riven:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Riven can approach with Broken Wings and stagger Ki Burst.",
+      "play": "Use available Q casts to reach the stopped target and keep W for the next useful control window.",
+      "risk": "Q casts and spacing still matter. Entering without available movement can leave Riven unable to continue or retreat. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "riven-seraphine",
+      "champions": [
+        "Riven",
+        "Seraphine"
+      ],
+      "refs": [
+        "Riven:Q",
+        "Riven:W",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Riven can approach with Broken Wings and stagger Ki Burst.",
+      "play": "Use available Q casts to reach the stopped target and keep W for the next useful control window.",
+      "risk": "Q casts and spacing still matter. Entering without available movement can leave Riven unable to continue or retreat. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ryze-maokai",
+      "champions": [
+        "Ryze",
+        "Maokai"
+      ],
+      "refs": [
+        "Ryze:E",
+        "Ryze:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Ryze can apply Spell Flux before an Overload follow-up.",
+      "play": "Use E on the controlled target and aim Q while Flux and a clear firing line remain.",
+      "risk": "A blocked Q or an expired Flux setup loses the planned follow-up. Ryze still needs mana and casting range. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ryze-seraphine",
+      "champions": [
+        "Ryze",
+        "Seraphine"
+      ],
+      "refs": [
+        "Ryze:E",
+        "Ryze:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Ryze can apply Spell Flux before an Overload follow-up.",
+      "play": "Use E on the controlled target and aim Q while Flux and a clear firing line remain.",
+      "risk": "A blocked Q or an expired Flux setup loses the planned follow-up. Ryze still needs mana and casting range. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "samira-pantheon",
+      "champions": [
+        "Samira",
+        "Pantheon"
+      ],
+      "refs": [
+        "Samira:P",
+        "Samira:R",
+        "Pantheon:W"
+      ],
+      "why": "Pantheon provides the opening through Shield Vault’s targeted leap and stun. Samira can use an immobilized-target follow-up while building her own Style.",
+      "play": "Follow a confirmed immobilize, alternate attacks and spells and use R only when S Style is actually ready.",
+      "risk": "Only an airborne enemy receives her airborne extension. A root or stun does not grant an instant ultimate. Pantheon still needs leap range and can be punished after committing.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "samira-ashe",
+      "champions": [
+        "Samira",
+        "Ashe"
+      ],
+      "refs": [
+        "Samira:P",
+        "Samira:R",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Samira can use an immobilized-target follow-up while building her own Style.",
+      "play": "Follow a confirmed immobilize, alternate attacks and spells and use R only when S Style is actually ready.",
+      "risk": "Only an airborne enemy receives her airborne extension. A root or stun does not grant an instant ultimate. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "samira-seraphine",
+      "champions": [
+        "Samira",
+        "Seraphine"
+      ],
+      "refs": [
+        "Samira:P",
+        "Samira:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Samira can use an immobilized-target follow-up while building her own Style.",
+      "play": "Follow a confirmed immobilize, alternate attacks and spells and use R only when S Style is actually ready.",
+      "risk": "Only an airborne enemy receives her airborne extension. A root or stun does not grant an instant ultimate. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "senna-maokai",
+      "champions": [
+        "Senna",
+        "Maokai"
+      ],
+      "refs": [
+        "Senna:W",
+        "Senna:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Senna can place Last Embrace and follow its delayed root with Piercing Darkness.",
+      "play": "Land W during the setup and aim Q through a valid target line while keeping Senna behind the entry.",
+      "risk": "Last Embrace is delayed. Senna still needs a valid Q target and cannot safely follow every long engage. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "senna-seraphine",
+      "champions": [
+        "Senna",
+        "Seraphine"
+      ],
+      "refs": [
+        "Senna:W",
+        "Senna:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Senna can place Last Embrace and follow its delayed root with Piercing Darkness.",
+      "play": "Land W during the setup and aim Q through a valid target line while keeping Senna behind the entry.",
+      "risk": "Last Embrace is delayed. Senna still needs a valid Q target and cannot safely follow every long engage. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "seraphine-maokai",
+      "champions": [
+        "Seraphine",
+        "Maokai"
+      ],
+      "refs": [
+        "Seraphine:E",
+        "Seraphine:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Seraphine can upgrade Beat Drop against an already immobilized enemy.",
+      "play": "Land E while the first root or stun is still active to obtain its upgraded control, then stagger R when useful.",
+      "risk": "Beat Drop must hit before the original immobilize ends. An ordinary unprepared E only slows. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "sett-maokai",
+      "champions": [
+        "Sett",
+        "Maokai"
+      ],
+      "refs": [
+        "Sett:E",
+        "Sett:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Sett can reach Facebreaker range and aim Haymaker’s center.",
+      "play": "Choose an E angle with real enemies on both sides when possible, then aim W using the Grit actually available.",
+      "risk": "Facebreaker does not always stun and the first catch does not provide free Grit. Haymaker’s center still needs accurate aim. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "sett-seraphine",
+      "champions": [
+        "Sett",
+        "Seraphine"
+      ],
+      "refs": [
+        "Sett:E",
+        "Sett:W",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Sett can reach Facebreaker range and aim Haymaker’s center.",
+      "play": "Choose an E angle with real enemies on both sides when possible, then aim W using the Grit actually available.",
+      "risk": "Facebreaker does not always stun and the first catch does not provide free Grit. Haymaker’s center still needs accurate aim. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "shaco-gragas",
+      "champions": [
+        "Shaco",
+        "Gragas"
+      ],
+      "refs": [
+        "Shaco:W",
+        "Shaco:E",
+        "Gragas:E",
+        "Gragas:Q"
+      ],
+      "why": "Gragas provides the opening through Body Slam’s stun and Barrel Roll’s slowing zone. Shaco can keep a target near a prepared Jack In The Box and follow with Two-Shiv Poison.",
+      "play": "Set the box before the catch and use E only when its damage or slow is useful for the follow-up.",
+      "risk": "A newly placed box needs to arm and can be cleared. A chase away from the box loses its planned control. Body Slam hits a blocking unit first, and the barrel slow does not prevent dashes.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "shaco-ashe",
+      "champions": [
+        "Shaco",
+        "Ashe"
+      ],
+      "refs": [
+        "Shaco:W",
+        "Shaco:E",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Shaco can keep a target near a prepared Jack In The Box and follow with Two-Shiv Poison.",
+      "play": "Set the box before the catch and use E only when its damage or slow is useful for the follow-up.",
+      "risk": "A newly placed box needs to arm and can be cleared. A chase away from the box loses its planned control. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "shen-ashe",
+      "champions": [
+        "Shen",
+        "Ashe"
+      ],
+      "refs": [
+        "Shen:E",
+        "Shen:Q",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Shen can reach Shadow Dash and use Twilight Assault attacks.",
+      "play": "Approach while the enemy is stopped, land E and pull the spirit blade through the actual fight before attacking.",
+      "risk": "The taunt still needs a hit and the blade has its own position. An unsupported long dash can expose Shen and the ranged ally. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "shyvana-maokai",
+      "champions": [
+        "Shyvana",
+        "Maokai"
+      ],
+      "refs": [
+        "Shyvana:E",
+        "Shyvana:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Shyvana can land Molten Burst and reach Emberstrike’s attack sequence.",
+      "play": "Aim E at the stopped target and follow with the Q recasts available in Shyvana’s current form.",
+      "risk": "Dragon Form changes these spells. Do not assume the extra dragon recast or fire trail is available in human form. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "shyvana-seraphine",
+      "champions": [
+        "Shyvana",
+        "Seraphine"
+      ],
+      "refs": [
+        "Shyvana:E",
+        "Shyvana:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Shyvana can land Molten Burst and reach Emberstrike’s attack sequence.",
+      "play": "Aim E at the stopped target and follow with the Q recasts available in Shyvana’s current form.",
+      "risk": "Dragon Form changes these spells. Do not assume the extra dragon recast or fire trail is available in human form. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "singed-maokai",
+      "champions": [
+        "Singed",
+        "Maokai"
+      ],
+      "refs": [
+        "Singed:Q",
+        "Singed:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Singed can keep a target near Poison Trail while choosing Fling’s final landing.",
+      "play": "Run the poison through the controlled position and use E only when its throw keeps the enemy in allied reach.",
+      "risk": "Fling moves the target. Throwing it out of the ranged ally’s attack path can undo the catch. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "singed-ashe",
+      "champions": [
+        "Singed",
+        "Ashe"
+      ],
+      "refs": [
+        "Singed:Q",
+        "Singed:E",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Singed can keep a target near Poison Trail while choosing Fling’s final landing.",
+      "play": "Run the poison through the controlled position and use E only when its throw keeps the enemy in allied reach.",
+      "risk": "Fling moves the target. Throwing it out of the ranged ally’s attack path can undo the catch. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "sion-maokai",
+      "champions": [
+        "Sion",
+        "Maokai"
+      ],
+      "refs": [
+        "Sion:Q",
+        "Sion:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Sion can charge Decimating Smash and time Soul Furnace around the approach.",
+      "play": "Start Q early enough to threaten the controlled enemy and preserve W’s shield while entering.",
+      "risk": "Q’s charge can be interrupted and a short stop may end before a full charge. The shield can break before its detonation. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "sivir-maokai",
+      "champions": [
+        "Sivir",
+        "Maokai"
+      ],
+      "refs": [
+        "Sivir:W",
+        "Sivir:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Sivir can line up Boomerang Blade and deliver Ricochet attacks.",
+      "play": "Aim both Q passes through the controlled group and use W only when Sivir has safe attack access.",
+      "risk": "A return-angle miss or loss of attack range limits the combo. A nearby catch does not prevent a separate dive. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "sivir-seraphine",
+      "champions": [
+        "Sivir",
+        "Seraphine"
+      ],
+      "refs": [
+        "Sivir:W",
+        "Sivir:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Sivir can line up Boomerang Blade and deliver Ricochet attacks.",
+      "play": "Aim both Q passes through the controlled group and use W only when Sivir has safe attack access.",
+      "risk": "A return-angle miss or loss of attack range limits the combo. A nearby catch does not prevent a separate dive. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "skarner-maokai",
+      "champions": [
+        "Skarner",
+        "Maokai"
+      ],
+      "refs": [
+        "Skarner:Q",
+        "Skarner:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Skarner can prepare his boulder attacks and select a real Ixtal’s Impact wall route.",
+      "play": "Use the catch to choose E’s path toward existing terrain, then follow with the Q attacks actually available.",
+      "risk": "Ixtal’s Impact requires a wall collision for its slam stun. Dragging the target away from the partner can spoil the follow-up. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "skarner-seraphine",
+      "champions": [
+        "Skarner",
+        "Seraphine"
+      ],
+      "refs": [
+        "Skarner:Q",
+        "Skarner:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Skarner can prepare his boulder attacks and select a real Ixtal’s Impact wall route.",
+      "play": "Use the catch to choose E’s path toward existing terrain, then follow with the Q attacks actually available.",
+      "risk": "Ixtal’s Impact requires a wall collision for its slam stun. Dragging the target away from the partner can spoil the follow-up. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "smolder-maokai",
+      "champions": [
+        "Smolder",
+        "Maokai"
+      ],
+      "refs": [
+        "Smolder:Q",
+        "Smolder:W",
+        "Smolder:P",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Smolder can aim Achooo! and follow with Super Scorcher Breath.",
+      "play": "Hit W along the controlled target’s line and use Q from a safe firing position.",
+      "risk": "Smolder’s Q evolves with earned stacks. The catch does not grant later-stage area effects or a free execute. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "smolder-seraphine",
+      "champions": [
+        "Smolder",
+        "Seraphine"
+      ],
+      "refs": [
+        "Smolder:Q",
+        "Smolder:W",
+        "Smolder:P",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Smolder can aim Achooo! and follow with Super Scorcher Breath.",
+      "play": "Hit W along the controlled target’s line and use Q from a safe firing position.",
+      "risk": "Smolder’s Q evolves with earned stacks. The catch does not grant later-stage area effects or a free execute. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "sona-maokai",
+      "champions": [
+        "Sona",
+        "Maokai"
+      ],
+      "refs": [
+        "Sona:Q",
+        "Sona:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Sona can prepare an allied damage aura and a staggered Crescendo.",
+      "play": "Stay near the partner for Q’s aura and save R for the next control window or the enemy’s return engage.",
+      "risk": "Aura range and Sona’s safety matter. Both champions grouping closely can invite an enemy area engage. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "sona-seraphine",
+      "champions": [
+        "Sona",
+        "Seraphine"
+      ],
+      "refs": [
+        "Sona:Q",
+        "Sona:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Sona can prepare an allied damage aura and a staggered Crescendo.",
+      "play": "Stay near the partner for Q’s aura and save R for the next control window or the enemy’s return engage.",
+      "risk": "Aura range and Sona’s safety matter. Both champions grouping closely can invite an enemy area engage. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "soraka-maokai",
+      "champions": [
+        "Soraka",
+        "Maokai"
+      ],
+      "refs": [
+        "Soraka:Q",
+        "Soraka:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Soraka can hit Starcall and place Equinox under a controlled enemy.",
+      "play": "Aim Q during the stop and keep E’s silence zone under the enemy long enough to threaten its later root.",
+      "risk": "Equinox’s root is delayed and enemies can leave the zone. Soraka must keep safe spacing while following the front line. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "soraka-seraphine",
+      "champions": [
+        "Soraka",
+        "Seraphine"
+      ],
+      "refs": [
+        "Soraka:Q",
+        "Soraka:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Soraka can hit Starcall and place Equinox under a controlled enemy.",
+      "play": "Aim Q during the stop and keep E’s silence zone under the enemy long enough to threaten its later root.",
+      "risk": "Equinox’s root is delayed and enemies can leave the zone. Soraka must keep safe spacing while following the front line. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "swain-seraphine",
+      "champions": [
+        "Swain",
+        "Seraphine"
+      ],
+      "refs": [
+        "Swain:E",
+        "Swain:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Swain can land Nevermove’s returning root and aim close-range Death’s Hand.",
+      "play": "Use E’s return path on the controlled target, then choose whether its pull keeps the target inside allied reach.",
+      "risk": "Nevermove’s root is on the return. An unplanned pull can move the enemy away from the partner’s intended damage area. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "sylas-seraphine",
+      "champions": [
+        "Sylas",
+        "Seraphine"
+      ],
+      "refs": [
+        "Sylas:E",
+        "Sylas:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Sylas can land Abduct and place Chain Lash on a predictable enemy.",
+      "play": "Use the appropriate E cast to reach the target and aim Q’s final area where the enemy will remain.",
+      "risk": "The chain can be blocked. This plan uses Sylas’s own kit and does not assume a useful stolen enemy ultimate. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "syndra-maokai",
+      "champions": [
+        "Syndra",
+        "Maokai"
+      ],
+      "refs": [
+        "Syndra:Q",
+        "Syndra:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Syndra can place a Dark Sphere and line up Scatter the Weak through it.",
+      "play": "Prepare Q before E when the sphere stun is intended and aim the sphere path through the stopped target.",
+      "risk": "Scatter the Weak needs a suitable sphere for its long stun. A push in the wrong direction can move the target out of allied reach. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "syndra-seraphine",
+      "champions": [
+        "Syndra",
+        "Seraphine"
+      ],
+      "refs": [
+        "Syndra:Q",
+        "Syndra:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Syndra can place a Dark Sphere and line up Scatter the Weak through it.",
+      "play": "Prepare Q before E when the sphere stun is intended and aim the sphere path through the stopped target.",
+      "risk": "Scatter the Weak needs a suitable sphere for its long stun. A push in the wrong direction can move the target out of allied reach. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "tahmkench-maokai",
+      "champions": [
+        "Tahm Kench",
+        "Maokai"
+      ],
+      "refs": [
+        "Tahm Kench:Q",
+        "Tahm Kench:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Tahm Kench can aim Abyssal Dive and land Tongue Lash after the first stop.",
+      "play": "Place W early enough for its delayed arrival and use Q on the final target position.",
+      "risk": "Q does not stun without its passive stacks. An enemy can leave before W arrives if the opening stop is too short. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "tahmkench-seraphine",
+      "champions": [
+        "Tahm Kench",
+        "Seraphine"
+      ],
+      "refs": [
+        "Tahm Kench:Q",
+        "Tahm Kench:W",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Tahm Kench can aim Abyssal Dive and land Tongue Lash after the first stop.",
+      "play": "Place W early enough for its delayed arrival and use Q on the final target position.",
+      "risk": "Q does not stun without its passive stacks. An enemy can leave before W arrives if the opening stop is too short. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "taliyah-maokai",
+      "champions": [
+        "Taliyah",
+        "Maokai"
+      ],
+      "refs": [
+        "Taliyah:W",
+        "Taliyah:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Taliyah can line up Seismic Shove through Unraveled Earth.",
+      "play": "Place E across the target’s route and aim W so the displacement crosses that field.",
+      "risk": "The shove direction and field position matter. An allied catch does not automatically put the enemy through the stones. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "taliyah-ashe",
+      "champions": [
+        "Taliyah",
+        "Ashe"
+      ],
+      "refs": [
+        "Taliyah:W",
+        "Taliyah:E",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Taliyah can line up Seismic Shove through Unraveled Earth.",
+      "play": "Place E across the target’s route and aim W so the displacement crosses that field.",
+      "risk": "The shove direction and field position matter. An allied catch does not automatically put the enemy through the stones. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "talon-maokai",
+      "champions": [
+        "Talon",
+        "Maokai"
+      ],
+      "refs": [
+        "Talon:W",
+        "Talon:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Talon can connect both Rake passes and plan a close Shadow Assault route.",
+      "play": "Aim W through the stopped target and enter only when Talon has a route to deliver his follow-up safely.",
+      "risk": "The returning blades still need to hit. A caught enemy surrounded by allies remains a dangerous place to enter. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "talon-seraphine",
+      "champions": [
+        "Talon",
+        "Seraphine"
+      ],
+      "refs": [
+        "Talon:W",
+        "Talon:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Talon can connect both Rake passes and plan a close Shadow Assault route.",
+      "play": "Aim W through the stopped target and enter only when Talon has a route to deliver his follow-up safely.",
+      "risk": "The returning blades still need to hit. A caught enemy surrounded by allies remains a dangerous place to enter. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "taric-seraphine",
+      "champions": [
+        "Taric",
+        "Seraphine"
+      ],
+      "refs": [
+        "Taric:W",
+        "Taric:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Taric can line up a linked Dazzle against a predictable target.",
+      "play": "Establish Bastion on the partner and aim the delayed E from the actual two positions.",
+      "risk": "Dazzle is delayed and the link needs range. The ally cannot aim Taric’s original cast for him. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "teemo-maokai",
+      "champions": [
+        "Teemo",
+        "Maokai"
+      ],
+      "refs": [
+        "Teemo:Q",
+        "Teemo:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Teemo can place Blinding Dart pressure around an established Noxious Trap route.",
+      "play": "Use Q against the reachable attack threat and guide the fight toward already placed traps.",
+      "risk": "Fresh mushrooms need to arm and enemies can avoid or clear them. The blind does not stop every kind of damage. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "teemo-ashe",
+      "champions": [
+        "Teemo",
+        "Ashe"
+      ],
+      "refs": [
+        "Teemo:Q",
+        "Teemo:R",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Teemo can place Blinding Dart pressure around an established Noxious Trap route.",
+      "play": "Use Q against the reachable attack threat and guide the fight toward already placed traps.",
+      "risk": "Fresh mushrooms need to arm and enemies can avoid or clear them. The blind does not stop every kind of damage. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "thresh-maokai",
+      "champions": [
+        "Thresh",
+        "Maokai"
+      ],
+      "refs": [
+        "Thresh:Q",
+        "Thresh:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Thresh can connect Death Sentence and choose Flay’s displacement direction.",
+      "play": "Stagger Q after the first stop and use E only when it keeps the enemy in the partner’s useful area.",
+      "risk": "The hook can be blocked and its second cast commits Thresh. An unsafe Flay direction can undo the original catch. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "thresh-seraphine",
+      "champions": [
+        "Thresh",
+        "Seraphine"
+      ],
+      "refs": [
+        "Thresh:Q",
+        "Thresh:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Thresh can connect Death Sentence and choose Flay’s displacement direction.",
+      "play": "Stagger Q after the first stop and use E only when it keeps the enemy in the partner’s useful area.",
+      "risk": "The hook can be blocked and its second cast commits Thresh. An unsafe Flay direction can undo the original catch. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "tristana-jarvaniv",
+      "champions": [
+        "Tristana",
+        "Jarvan IV"
+      ],
+      "refs": [
+        "Tristana:Q",
+        "Tristana:E",
+        "Jarvan IV:Q",
+        "Jarvan IV:E",
+        "Jarvan IV:R"
+      ],
+      "why": "Jarvan IV provides the opening through the flag-and-drag knock-up and Cataclysm arena. Tristana can build Explosive Charge with Rapid Fire attacks.",
+      "play": "Put E on the reachable target and use Q during the actual attack window to build the bomb.",
+      "risk": "The charge still needs hits and can expire before reaching full stacks. A jump away from protection can end the trade. The knock-up must hit. Enemies can escape the arena, and its wall can obstruct allies.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "tristana-seraphine",
+      "champions": [
+        "Tristana",
+        "Seraphine"
+      ],
+      "refs": [
+        "Tristana:Q",
+        "Tristana:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Tristana can build Explosive Charge with Rapid Fire attacks.",
+      "play": "Put E on the reachable target and use Q during the actual attack window to build the bomb.",
+      "risk": "The charge still needs hits and can expire before reaching full stacks. A jump away from protection can end the trade. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "trundle-seraphine",
+      "champions": [
+        "Trundle",
+        "Seraphine"
+      ],
+      "refs": [
+        "Trundle:Q",
+        "Trundle:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Trundle can reach Chomp range and place Pillar of Ice across the enemy retreat.",
+      "play": "Use the stop to gain contact, then place E to obstruct the escape without blocking allied movement.",
+      "risk": "The pillar affects pathing for both teams. Trundle still needs melee attacks after the first control effect ends. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "tryndamere-seraphine",
+      "champions": [
+        "Tryndamere",
+        "Seraphine"
+      ],
+      "refs": [
+        "Tryndamere:E",
+        "Tryndamere:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Tryndamere can reach repeated attacks with Spinning Slash and preserve a useful Bloodlust choice.",
+      "play": "Use E to approach from a safe angle and decide whether Q’s heal is needed before spending Fury.",
+      "risk": "Spending Fury on healing changes the attack window. A stopped target does not grant an unlimited survival duration. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "twistedfate-seraphine",
+      "champions": [
+        "Twisted Fate",
+        "Seraphine"
+      ],
+      "refs": [
+        "Twisted Fate:W",
+        "Twisted Fate:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Twisted Fate can select Gold Card and align Wild Cards after an initial catch.",
+      "play": "Actually lock Gold Card before the attack and aim Q through the resulting stopped position.",
+      "risk": "A different card gives a different effect. The first catch cannot correct a missed card selection or an unsafe attack approach. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "twitch-maokai",
+      "champions": [
+        "Twitch",
+        "Maokai"
+      ],
+      "refs": [
+        "Twitch:R",
+        "Twitch:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Twitch can line up Spray and Pray attacks and build poison for Contaminate.",
+      "play": "Attack through a safe line while R is active and use E only after applying the relevant poison stacks.",
+      "risk": "Contaminate needs poison already applied. A stopped target does not keep Twitch safe from another enemy angle. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "twitch-seraphine",
+      "champions": [
+        "Twitch",
+        "Seraphine"
+      ],
+      "refs": [
+        "Twitch:R",
+        "Twitch:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Twitch can line up Spray and Pray attacks and build poison for Contaminate.",
+      "play": "Attack through a safe line while R is active and use E only after applying the relevant poison stacks.",
+      "risk": "Contaminate needs poison already applied. A stopped target does not keep Twitch safe from another enemy angle. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "udyr-maokai",
+      "champions": [
+        "Udyr",
+        "Maokai"
+      ],
+      "refs": [
+        "Udyr:E",
+        "Udyr:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Udyr can reach Blazing Stampede’s attack stun before a Wilding Claw attack window.",
+      "play": "Approach in E, land the available stun and switch to Q when Udyr can keep attacking the same target.",
+      "risk": "The stun has a per-target restriction and stance timing matters. Allied setup does not remove Udyr’s need for melee contact. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "udyr-ashe",
+      "champions": [
+        "Udyr",
+        "Ashe"
+      ],
+      "refs": [
+        "Udyr:E",
+        "Udyr:Q",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Udyr can reach Blazing Stampede’s attack stun before a Wilding Claw attack window.",
+      "play": "Approach in E, land the available stun and switch to Q when Udyr can keep attacking the same target.",
+      "risk": "The stun has a per-target restriction and stance timing matters. Allied setup does not remove Udyr’s need for melee contact. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "urgot-maokai",
+      "champions": [
+        "Urgot",
+        "Maokai"
+      ],
+      "refs": [
+        "Urgot:E",
+        "Urgot:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Urgot can line up Disdain and keep a target in Corrosive Charge’s follow-up area.",
+      "play": "Use E only when its landing leaves allies in reach, then aim Q at the displaced enemy.",
+      "risk": "Disdain moves the target and can be avoided. Do not assume the opening catch guarantees an execute. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "urgot-seraphine",
+      "champions": [
+        "Urgot",
+        "Seraphine"
+      ],
+      "refs": [
+        "Urgot:E",
+        "Urgot:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Urgot can line up Disdain and keep a target in Corrosive Charge’s follow-up area.",
+      "play": "Use E only when its landing leaves allies in reach, then aim Q at the displaced enemy.",
+      "risk": "Disdain moves the target and can be avoided. Do not assume the opening catch guarantees an execute. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "varus-maokai",
+      "champions": [
+        "Varus",
+        "Maokai"
+      ],
+      "refs": [
+        "Varus:Q",
+        "Varus:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Varus can aim a Piercing Arrow and stagger Chain of Corruption.",
+      "play": "Choose whether to use R as the next stop and release Q along a clear line while the target remains predictable.",
+      "risk": "Charging Q takes time and the root does not instantly spread to every enemy. The target can still receive allied protection. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "varus-seraphine",
+      "champions": [
+        "Varus",
+        "Seraphine"
+      ],
+      "refs": [
+        "Varus:Q",
+        "Varus:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Varus can aim a Piercing Arrow and stagger Chain of Corruption.",
+      "play": "Choose whether to use R as the next stop and release Q along a clear line while the target remains predictable.",
+      "risk": "Charging Q takes time and the root does not instantly spread to every enemy. The target can still receive allied protection. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "vayne-maokai",
+      "champions": [
+        "Vayne",
+        "Maokai"
+      ],
+      "refs": [
+        "Vayne:W",
+        "Vayne:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Vayne can build Silver Bolts on one reachable target while choosing Tumble spacing.",
+      "play": "Attack the same stopped champion and use Q to preserve range for the next hit.",
+      "risk": "Changing targets loses the three-hit sequence. Tumble and allied control do not make a surrounded firing position safe. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "vayne-seraphine",
+      "champions": [
+        "Vayne",
+        "Seraphine"
+      ],
+      "refs": [
+        "Vayne:W",
+        "Vayne:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Vayne can build Silver Bolts on one reachable target while choosing Tumble spacing.",
+      "play": "Attack the same stopped champion and use Q to preserve range for the next hit.",
+      "risk": "Changing targets loses the three-hit sequence. Tumble and allied control do not make a surrounded firing position safe. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "veigar-maokai",
+      "champions": [
+        "Veigar",
+        "Maokai"
+      ],
+      "refs": [
+        "Veigar:W",
+        "Veigar:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Veigar can place Dark Matter while using Event Horizon’s actual edge for follow-up.",
+      "play": "Aim W at the stopped enemy and place E so its wall, rather than just the interior, blocks the escape.",
+      "risk": "Dark Matter is delayed and standing inside the cage does not itself stun. The opening stop may end before the meteor lands. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "veigar-seraphine",
+      "champions": [
+        "Veigar",
+        "Seraphine"
+      ],
+      "refs": [
+        "Veigar:W",
+        "Veigar:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Veigar can place Dark Matter while using Event Horizon’s actual edge for follow-up.",
+      "play": "Aim W at the stopped enemy and place E so its wall, rather than just the interior, blocks the escape.",
+      "risk": "Dark Matter is delayed and standing inside the cage does not itself stun. The opening stop may end before the meteor lands. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "velkoz-maokai",
+      "champions": [
+        "Vel'Koz",
+        "Maokai"
+      ],
+      "refs": [
+        "Vel'Koz:Q",
+        "Vel'Koz:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Vel'Koz can line up Plasma Fission and a protected Life Form Disintegration Ray.",
+      "play": "Use Q against the controlled target and channel R only from a position protected from remaining interruptions.",
+      "risk": "The ray is a channel and can be interrupted. One controlled enemy does not stop its teammates flanking the caster. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "velkoz-ashe",
+      "champions": [
+        "Vel'Koz",
+        "Ashe"
+      ],
+      "refs": [
+        "Vel'Koz:Q",
+        "Vel'Koz:R",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Vel'Koz can line up Plasma Fission and a protected Life Form Disintegration Ray.",
+      "play": "Use Q against the controlled target and channel R only from a position protected from remaining interruptions.",
+      "risk": "The ray is a channel and can be interrupted. One controlled enemy does not stop its teammates flanking the caster. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "vex-maokai",
+      "champions": [
+        "Vex",
+        "Maokai"
+      ],
+      "refs": [
+        "Vex:E",
+        "Vex:R",
+        "Vex:P",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Vex can place Looming Darkness and land Shadow Surge before choosing its recast.",
+      "play": "Aim E and the initial R at the controlled target, then assess the landing before committing the dash.",
+      "risk": "The first R must hit and the recast still enters danger. Vex’s passive readiness controls whether her next spell adds fear. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "vex-seraphine",
+      "champions": [
+        "Vex",
+        "Seraphine"
+      ],
+      "refs": [
+        "Vex:E",
+        "Vex:R",
+        "Vex:P",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Vex can place Looming Darkness and land Shadow Surge before choosing its recast.",
+      "play": "Aim E and the initial R at the controlled target, then assess the landing before committing the dash.",
+      "risk": "The first R must hit and the recast still enters danger. Vex’s passive readiness controls whether her next spell adds fear. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "vi-maokai",
+      "champions": [
+        "Vi",
+        "Maokai"
+      ],
+      "refs": [
+        "Vi:Q",
+        "Vi:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Vi can connect Vault Breaker or stagger Cease and Desist after the first catch.",
+      "play": "Choose one entry tool and keep the other for a useful second control window or route through the fight.",
+      "risk": "Q can hit another enemy and R can carry Vi too far ahead. An ally needs time and range to follow. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "viego-seraphine",
+      "champions": [
+        "Viego",
+        "Seraphine"
+      ],
+      "refs": [
+        "Viego:W",
+        "Viego:Q",
+        "Viego:P",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Viego can land Spectral Maw and follow with Blade of the Ruined King attacks.",
+      "play": "Charge W from a safe position, connect its stun and weave the normal Q-and-attack sequence while in Viego’s own body.",
+      "risk": "Spectral Maw can be blocked. Possessing another champion changes the available basic abilities. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "viktor-seraphine",
+      "champions": [
+        "Viktor",
+        "Seraphine"
+      ],
+      "refs": [
+        "Viktor:E",
+        "Viktor:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Viktor can place Hextech Ray and keep Arcane Storm over a controlled group.",
+      "play": "Aim E during the first stop and direct R toward the target’s actual retreat route.",
+      "risk": "The short opening does not hold enemies for the entire storm. Viktor still needs a safe casting position. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "vladimir-seraphine",
+      "champions": [
+        "Vladimir",
+        "Seraphine"
+      ],
+      "refs": [
+        "Vladimir:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Vladimir can apply Hemoplague before the partner’s main damage window.",
+      "play": "Mark the intended group with R before the allied damage lands and remain close enough for the planned follow-up.",
+      "risk": "Hemoplague does not hold targets in place. A late mark cannot amplify damage that has already happened. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "volibear-maokai",
+      "champions": [
+        "Volibear",
+        "Maokai"
+      ],
+      "refs": [
+        "Volibear:Q",
+        "Volibear:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Volibear can reach Thundering Smash and place the delayed Sky Splitter.",
+      "play": "Place E ahead of the approach and use Q when the next stun can keep the target near the strike.",
+      "risk": "Sky Splitter is delayed. Volibear needs the correct area for its shield and cannot assume the first stop lasts until the strike. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "volibear-seraphine",
+      "champions": [
+        "Volibear",
+        "Seraphine"
+      ],
+      "refs": [
+        "Volibear:Q",
+        "Volibear:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Volibear can reach Thundering Smash and place the delayed Sky Splitter.",
+      "play": "Place E ahead of the approach and use Q when the next stun can keep the target near the strike.",
+      "risk": "Sky Splitter is delayed. Volibear needs the correct area for its shield and cannot assume the first stop lasts until the strike. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "warwick-maokai",
+      "champions": [
+        "Warwick",
+        "Maokai"
+      ],
+      "refs": [
+        "Warwick:Q",
+        "Warwick:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Warwick can reach Jaws of the Beast and aim Infinite Duress at a predictable target.",
+      "play": "Choose a reachable Q approach and reserve R for a useful suppression window rather than overlapping the whole opening stop.",
+      "risk": "Infinite Duress is a committed leap and can hit the first champion in its path. An unsupported landing remains dangerous. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "warwick-ashe",
+      "champions": [
+        "Warwick",
+        "Ashe"
+      ],
+      "refs": [
+        "Warwick:Q",
+        "Warwick:R",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Warwick can reach Jaws of the Beast and aim Infinite Duress at a predictable target.",
+      "play": "Choose a reachable Q approach and reserve R for a useful suppression window rather than overlapping the whole opening stop.",
+      "risk": "Infinite Duress is a committed leap and can hit the first champion in its path. An unsupported landing remains dangerous. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "wukong-maokai",
+      "champions": [
+        "Wukong",
+        "Maokai"
+      ],
+      "refs": [
+        "Wukong:E",
+        "Wukong:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Wukong can reach Nimbus Strike range and stagger Cyclone’s knock-up.",
+      "play": "Use E to approach the caught target and time R when the next airborne window helps allies follow.",
+      "risk": "Entering ahead of the team can isolate Wukong. Multiple knock-ups at the same instant waste control time. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "xayah-jarvaniv",
+      "champions": [
+        "Xayah",
+        "Jarvan IV"
+      ],
+      "refs": [
+        "Xayah:Q",
+        "Xayah:E",
+        "Jarvan IV:Q",
+        "Jarvan IV:E",
+        "Jarvan IV:R"
+      ],
+      "why": "Jarvan IV provides the opening through the flag-and-drag knock-up and Cataclysm arena. Xayah can place Double Daggers and choose a useful Bladecaller return line.",
+      "play": "Put feathers beyond the controlled enemy and use E only when the return paths actually cross that target.",
+      "risk": "Bladecaller needs enough feathers to hit for its root. Allied control does not create or reposition the missing feathers. The knock-up must hit. Enemies can escape the arena, and its wall can obstruct allies.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "xayah-seraphine",
+      "champions": [
+        "Xayah",
+        "Seraphine"
+      ],
+      "refs": [
+        "Xayah:Q",
+        "Xayah:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Xayah can place Double Daggers and choose a useful Bladecaller return line.",
+      "play": "Put feathers beyond the controlled enemy and use E only when the return paths actually cross that target.",
+      "risk": "Bladecaller needs enough feathers to hit for its root. Allied control does not create or reposition the missing feathers. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "xerath-maokai",
+      "champions": [
+        "Xerath",
+        "Maokai"
+      ],
+      "refs": [
+        "Xerath:E",
+        "Xerath:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Xerath can connect Shocking Orb and aim Rite of the Arcane at the stopped position.",
+      "play": "Use E as a separate stop and start R only when Xerath’s stationary casting position is protected.",
+      "risk": "Shocking Orb can be blocked and its stun duration depends on travel. A distant catch is not automatic protection for Xerath’s channel. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "xerath-seraphine",
+      "champions": [
+        "Xerath",
+        "Seraphine"
+      ],
+      "refs": [
+        "Xerath:E",
+        "Xerath:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Xerath can connect Shocking Orb and aim Rite of the Arcane at the stopped position.",
+      "play": "Use E as a separate stop and start R only when Xerath’s stationary casting position is protected.",
+      "risk": "Shocking Orb can be blocked and its stun duration depends on travel. A distant catch is not automatic protection for Xerath’s channel. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "xinzhao-maokai",
+      "champions": [
+        "Xin Zhao",
+        "Maokai"
+      ],
+      "refs": [
+        "Xin Zhao:W",
+        "Xin Zhao:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Xin Zhao can line up Wind Becomes Lightning and reach Audacious Charge range.",
+      "play": "Aim W during the control and use E only when Xin can keep contact without outpacing his partner.",
+      "risk": "The ranged hit must actually connect. Diving beyond allied reach can waste the catch and remove Xin’s support. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "yasuo-ashe",
+      "champions": [
+        "Yasuo",
+        "Ashe"
+      ],
+      "refs": [
+        "Yasuo:Q",
+        "Yasuo:R",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Yasuo can line up Steel Tempest and build toward his own airborne setup.",
+      "play": "Use the stopped target to land Q, build the required Q stacks and use R only after a real airborne effect occurs.",
+      "risk": "Ashe’s stun is not airborne. It does not by itself enable Last Breath. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "yone-seraphine",
+      "champions": [
+        "Yone",
+        "Seraphine"
+      ],
+      "refs": [
+        "Yone:Q",
+        "Yone:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Yone can line up Mortal Steel and Fate Sealed around a predictable enemy.",
+      "play": "Check Q stacks before the approach and aim R through the actual controlled position.",
+      "risk": "Unstacked Q is not a free gap closer and R can miss. A stopped frontline target can still lead Yone into a bad landing. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "yorick-maokai",
+      "champions": [
+        "Yorick",
+        "Maokai"
+      ],
+      "refs": [
+        "Yorick:E",
+        "Yorick:W",
+        "Yorick:P",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Yorick can land Mourning Mist and place Dark Procession around the marked target.",
+      "play": "Hit E during the setup and position W so the enemy remains near Yorick’s real follow-up route.",
+      "risk": "The wall can be destroyed or escaped. This setup does not summon Mist Walkers that Yorick has not prepared. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "yorick-ashe",
+      "champions": [
+        "Yorick",
+        "Ashe"
+      ],
+      "refs": [
+        "Yorick:E",
+        "Yorick:W",
+        "Yorick:P",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Yorick can land Mourning Mist and place Dark Procession around the marked target.",
+      "play": "Hit E during the setup and position W so the enemy remains near Yorick’s real follow-up route.",
+      "risk": "The wall can be destroyed or escaped. This setup does not summon Mist Walkers that Yorick has not prepared. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "yunara-jarvaniv",
+      "champions": [
+        "Yunara",
+        "Jarvan IV"
+      ],
+      "refs": [
+        "Yunara:Q",
+        "Jarvan IV:Q",
+        "Jarvan IV:E",
+        "Jarvan IV:R"
+      ],
+      "why": "Jarvan IV provides the opening through the flag-and-drag knock-up and Cataclysm arena. Yunara can deliver direct Cultivation of Spirit attacks from a safe firing position.",
+      "play": "Activate Q when the controlled champion is actually reachable and attack from behind the frontline.",
+      "risk": "The attack window still needs range and resources. Spread damage is not a guarantee of every possible attack-trigger interaction. The knock-up must hit. Enemies can escape the arena, and its wall can obstruct allies.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "yunara-seraphine",
+      "champions": [
+        "Yunara",
+        "Seraphine"
+      ],
+      "refs": [
+        "Yunara:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Yunara can deliver direct Cultivation of Spirit attacks from a safe firing position.",
+      "play": "Activate Q when the controlled champion is actually reachable and attack from behind the frontline.",
+      "risk": "The attack window still needs range and resources. Spread damage is not a guarantee of every possible attack-trigger interaction. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "yuumi-maokai",
+      "champions": [
+        "Yuumi",
+        "Maokai"
+      ],
+      "refs": [
+        "Yuumi:Q",
+        "Yuumi:R",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Yuumi can guide Prowling Projectile and time Final Chapter around a committed ally.",
+      "play": "Aim Q at the caught target and position the R waves so they can damage enemies and heal the ally in the fight.",
+      "risk": "The partner must remain in useful range. Q’s empowered effects have their own travel or Best Friend conditions. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "yuumi-seraphine",
+      "champions": [
+        "Yuumi",
+        "Seraphine"
+      ],
+      "refs": [
+        "Yuumi:Q",
+        "Yuumi:R",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Yuumi can guide Prowling Projectile and time Final Chapter around a committed ally.",
+      "play": "Aim Q at the caught target and position the R waves so they can damage enemies and heal the ally in the fight.",
+      "risk": "The partner must remain in useful range. Q’s empowered effects have their own travel or Best Friend conditions. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "zaahen-seraphine",
+      "champions": [
+        "Zaahen",
+        "Seraphine"
+      ],
+      "refs": [
+        "Zaahen:Q",
+        "Zaahen:W",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Zaahen can land Dreaded Return and reach the Darkin Glaive attack and recast.",
+      "play": "Aim W at the stopped enemy and use Q’s actual attack sequence while both allies can follow the pull.",
+      "risk": "The pull moves the enemy and the Q recast still needs an attack. A catch does not guarantee passive stacks or a resurrection. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "zac-maokai",
+      "champions": [
+        "Zac",
+        "Maokai"
+      ],
+      "refs": [
+        "Zac:E",
+        "Zac:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Zac can place Elastic Slingshot and choose Stretching Strikes targets.",
+      "play": "Charge E from a safe position and use Q only when there is a real second target for its paired pull.",
+      "risk": "The jump can be interrupted and Q needs two different targets for its pull. A single stopped champion does not supply that second target. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "zed-maokai",
+      "champions": [
+        "Zed",
+        "Maokai"
+      ],
+      "refs": [
+        "Zed:Q",
+        "Zed:W",
+        "Zed:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Zed can line up the real and shadow versions of his damage sequence.",
+      "play": "Place W for the intended Q and E angles and keep a useful shadow return position.",
+      "risk": "Energy and shadow placement limit the combo. Control does not guarantee all shurikens hit or make the return point safe. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "zed-seraphine",
+      "champions": [
+        "Zed",
+        "Seraphine"
+      ],
+      "refs": [
+        "Zed:Q",
+        "Zed:W",
+        "Zed:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Zed can line up the real and shadow versions of his damage sequence.",
+      "play": "Place W for the intended Q and E angles and keep a useful shadow return position.",
+      "risk": "Energy and shadow placement limit the combo. Control does not guarantee all shurikens hit or make the return point safe. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "zeri-jarvaniv",
+      "champions": [
+        "Zeri",
+        "Jarvan IV"
+      ],
+      "refs": [
+        "Zeri:Q",
+        "Zeri:E",
+        "Jarvan IV:Q",
+        "Jarvan IV:E",
+        "Jarvan IV:R"
+      ],
+      "why": "Jarvan IV provides the opening through the flag-and-drag knock-up and Cataclysm arena. Zeri can aim Burst Fire through a useful Spark Surge firing lane.",
+      "play": "Use direct Q shots on the controlled target and spend E only when its positioning and piercing window are worthwhile.",
+      "risk": "Without the relevant piercing window Q hits the first enemy. A forward dash can remove Zeri’s retreat. The knock-up must hit. Enemies can escape the arena, and its wall can obstruct allies.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "zeri-seraphine",
+      "champions": [
+        "Zeri",
+        "Seraphine"
+      ],
+      "refs": [
+        "Zeri:Q",
+        "Zeri:E",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Zeri can aim Burst Fire through a useful Spark Surge firing lane.",
+      "play": "Use direct Q shots on the controlled target and spend E only when its positioning and piercing window are worthwhile.",
+      "risk": "Without the relevant piercing window Q hits the first enemy. A forward dash can remove Zeri’s retreat. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ziggs-maokai",
+      "champions": [
+        "Ziggs",
+        "Maokai"
+      ],
+      "refs": [
+        "Ziggs:Q",
+        "Ziggs:W",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Ziggs can aim Bouncing Bomb and choose a Satchel Charge displacement.",
+      "play": "Put Q onto the controlled position and use W only when its knockback preserves a useful allied firing line.",
+      "risk": "The bomb can bounce past the target and Satchel Charge changes positions. A poor knockback can undo the original catch. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ziggs-seraphine",
+      "champions": [
+        "Ziggs",
+        "Seraphine"
+      ],
+      "refs": [
+        "Ziggs:Q",
+        "Ziggs:W",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Ziggs can aim Bouncing Bomb and choose a Satchel Charge displacement.",
+      "play": "Put Q onto the controlled position and use W only when its knockback preserves a useful allied firing line.",
+      "risk": "The bomb can bounce past the target and Satchel Charge changes positions. A poor knockback can undo the original catch. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "zilean-ashe",
+      "champions": [
+        "Zilean",
+        "Ashe"
+      ],
+      "refs": [
+        "Zilean:Q",
+        "Zilean:W",
+        "Ashe:R",
+        "Ashe:P"
+      ],
+      "why": "Ashe provides the opening through Enchanted Crystal Arrow’s stun and her slowing attacks. Zilean can land Time Bomb and prepare a second-bomb stun with Rewind.",
+      "play": "Attach the first Q to the actual controlled target, then use W and Q for the second bomb if mana and cooldowns allow.",
+      "risk": "The second bomb must land on the same bomb-bearing unit. A missed first or second Q loses the intended stun. The arrow stops at the first champion. Ashe still needs a safe firing position and follow-up range.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "zoe-maokai",
+      "champions": [
+        "Zoe",
+        "Maokai"
+      ],
+      "refs": [
+        "Zoe:E",
+        "Zoe:Q",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai provides the opening through Twisted Advance’s targeted root. Zoe can place Sleepy Trouble Bubble and prepare a strong Paddle Star hit.",
+      "play": "Land E during the setup, wait for actual sleep and coordinate Q as the planned wake-up hit.",
+      "risk": "Damage can wake the sleeping target early. Continued allied attacks can spend the sleep before Zoe’s intended Q arrives. Maokai must reach the target. Using Bramble Smash too early can move it out of the follow-up.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "zoe-seraphine",
+      "champions": [
+        "Zoe",
+        "Seraphine"
+      ],
+      "refs": [
+        "Zoe:E",
+        "Zoe:Q",
+        "Seraphine:R",
+        "Seraphine:Q"
+      ],
+      "why": "Seraphine provides the opening through Encore’s line charm, with High Note for area-damage follow-up. Zoe can place Sleepy Trouble Bubble and prepare a strong Paddle Star hit.",
+      "play": "Land E during the setup, wait for actual sleep and coordinate Q as the planned wake-up hit.",
+      "risk": "Damage can wake the sleeping target early. Continued allied attacks can spend the sleep before Zoe’s intended Q arrives. Encore can miss, and the charm moves enemies toward Seraphine. Recheck the target position before aiming.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 3
     }
   ],
   "abilities": {
@@ -7095,7 +12441,8 @@ const teamSynergyResearch = {
       "slot": "W",
       "name": "Allure",
       "description": "Evelynn curses her target, causing her next attack or spell after a delay to charm her target and reduce their magic resist.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Evelynn.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Evelynn.json",
+      "tooltip": "Evelynn marks a champion or monster for 5 seconds. If Evelynn hits the target with an Attack or Ability, she will expunge the mark, refund its cost, and <status>Slow</status> the target by {{ slowamount*100 }}% for {{ slowduration }} seconds.<br /><br />If the mark lasts at least 2.5 seconds, expunging it has extra effects:<li>Against champions: <status>Charms</status> them for {{ charmduration }} second(s) and removes <scaleMR>{{ mrshred*100 }}% Magic Resist</scaleMR> for {{ shredduration }} seconds.<li>Against monsters: <status>Charms</status> them for {{ monstercharm }} seconds and deals <magicDamage>{{ monsterdamagetotaltooltip }} magic damage</magicDamage>.{{ spellmodifierdescriptionappend }}"
     },
     "Ezreal:Q": {
       "champion": "Ezreal",
@@ -7258,7 +12605,8 @@ const teamSynergyResearch = {
       "slot": "Q",
       "name": "Cultivation of Spirit",
       "description": "Yunara gains Attack Speed, bonus damage On-Hit, and her Attacks spread to nearby enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yunara.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yunara.json",
+      "tooltip": "<spellPassive>Passive</spellPassive>: Yunara deal <magicDamage>{{ calc_passive_damage }} magic damage</magicDamage> <OnHit>%i:OnHit% On-Hit</OnHit> and attacking grants <evolve>{{ resource_nonchampion }} Unleash</evolve> (<evolve>{{ resource_champion }} Unleash</evolve> for champions).<br /><br /><spellPassive>Active</spellPassive>: Yunara consumes <evolve>{{ resource_max }} Unleash</evolve> and for {{ buff_duration }} seconds gains <attackSpeed>{{ calc_attack_speed }} Attack Speed</attackSpeed> and deals an additional <magicDamage>{{ calc_damage }} magic damage</magicDamage> <OnHit>%i:OnHit% On-Hit</OnHit>. During this time, her Attacks spread to nearby enemies dealing them <physicalDamage>{{ calc_damage_spread }} physical damage</physicalDamage>.<br /><br /><keywordMajor>Transcendent State</keywordMajor>: This Ability is instantly activated for {{ spell.yunarar:buff_duration }} seconds.{{ spellmodifierdescriptionappend }}"
     },
     "Locke:P": {
       "champion": "Locke",
@@ -7599,7 +12947,8 @@ const teamSynergyResearch = {
       "slot": "E",
       "name": "Event Horizon",
       "description": "Veigar twists the edges of space, creating a cage that Stuns enemies that pass through.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Veigar.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Veigar.json",
+      "tooltip": "Veigar twists the edges of space, creating a cage that <status>Stuns</status> enemies that pass through for {{ stunduration }} seconds. The cage lasts for 3 seconds.{{ spellmodifierdescriptionappend }}"
     },
     "Veigar:W": {
       "champion": "Veigar",
@@ -7669,7 +13018,8 @@ const teamSynergyResearch = {
       "slot": "R",
       "name": "Infinite Duress",
       "description": "Warwick leaps in a direction (scaling with his bonus Move Speed), suppressing the first champion he collides with for 1.5 seconds.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Warwick.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Warwick.json",
+      "tooltip": "Warwick leaps a huge distance that scales with his <speed>Move Speed</speed>, <status>Suppressing</status> the first champion he collides with while he channels for {{ rduration }} seconds. He attacks that champion 3 times over the duration, dealing <magicDamage>{{ damagecumulative }} magic damage</magicDamage>. Warwick <healing>heals for 100% of all damage dealt</healing> during the channel.{{ spellmodifierdescriptionappend }}"
     },
     "Xayah:W": {
       "champion": "Xayah",
@@ -8227,6 +13577,1056 @@ const teamSynergyResearch = {
       "name": "Ionian Fervor",
       "description": "When Irelia strikes enemies with spells she gains stacking bonus Attack Speed. At maximum stacks she also gains bonus damage on hit.",
       "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Irelia.json"
+    },
+    "Aatrox:Q": {
+      "champion": "Aatrox",
+      "slot": "Q",
+      "name": "The Darkin Blade",
+      "description": "Aatrox slams his greatsword down, dealing physical damage. He can swing three times, each with a different area of effect.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Aatrox.json",
+      "tooltip": "Aatrox slams his greatsword, dealing <physicalDamage>{{ qdamage }} physical damage</physicalDamage>. If they are hit on the edge, they are briefly <status>Knocked Up</status> and they take <physicalDamage>{{ qedgedamage }}</physicalDamage> instead. This Ability can be <recast>Recast</recast> twice, each one changing shape and dealing 25% more damage than the previous one.{{ spellmodifierdescriptionappend }}"
+    },
+    "Seraphine:Q": {
+      "champion": "Seraphine",
+      "slot": "Q",
+      "name": "High Note",
+      "description": "Seraphine deals damage in an area.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Seraphine.json"
+    },
+    "Ahri:Q": {
+      "champion": "Ahri",
+      "slot": "Q",
+      "name": "Orb of Deception",
+      "description": "Ahri sends out and pulls back her orb, dealing magic damage on the way out and true damage on the way back. ",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ahri.json"
+    },
+    "Akali:P": {
+      "champion": "Akali",
+      "slot": "P",
+      "name": "Assassin's Mark",
+      "description": "Dealing spell damage to a champion creates a ring of energy around them. Exiting that ring empowers Akali's next Attack with bonus range and damage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Akali.json"
+    },
+    "Akshan:Q": {
+      "champion": "Akshan",
+      "slot": "Q",
+      "name": "Avengerang",
+      "description": "Akshan throws a boomerang that deals damage going out and coming back, extending its range each time it hits an enemy.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Akshan.json"
+    },
+    "Gragas:Q": {
+      "champion": "Gragas",
+      "slot": "Q",
+      "name": "Barrel Roll",
+      "description": "Gragas rolls his cask to a location, which can be activated to explode or will explode on its own after 4 seconds. The potency of the explosion increases over time. Enemies struck by the blast have their Move Speed slowed.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gragas.json"
+    },
+    "Alistar:E": {
+      "champion": "Alistar",
+      "slot": "E",
+      "name": "Trample",
+      "description": "Alistar tramples nearby enemy units, ignoring unit collision and gaining stacks if he damages an enemy champion. At full stacks Alistar's next basic attack against an enemy champion deals additional magic damage and stuns them.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Alistar.json"
+    },
+    "Ambessa:Q": {
+      "champion": "Ambessa",
+      "slot": "Q",
+      "name": "Cunning Sweep / Sundering Slam",
+      "description": "Ambessa sweeps her twin drakehounds in a semicircle in front of her, dealing bonus damage to enemies hit by the blades. Striking an enemy will transform the next cast of this ability for a short period of time, causing her to slam her twin drakehounds down in a line in front of her, dealing bonus damage to the first enemy hit.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ambessa.json"
+    },
+    "Aurelion Sol:Q": {
+      "champion": "Aurelion Sol",
+      "slot": "Q",
+      "name": "Breath of Light",
+      "description": "Aurelion Sol channels his dragon breath for a few seconds, damaging the first enemy hit and splashing reduced damage onto nearby enemies. Each second the breath is channeled directly at an enemy will deal bonus damage, which is improved by the amount of Stardust that's been collected. This ability collects Stardust if the target is a champion.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/AurelionSol.json"
+    },
+    "Aurora:Q": {
+      "champion": "Aurora",
+      "slot": "Q",
+      "name": "Twofold Hex",
+      "description": "Aurora sends out a missile that curses any enemies it hits. She can then recast the ability to draw active curses back toward herself, damaging foes who are hit along the way.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Aurora.json"
+    },
+    "Aurora:E": {
+      "champion": "Aurora",
+      "slot": "E",
+      "name": "The Weirding",
+      "description": "Aurora converges the realms, sending out a blast of spirit magic that damages and slows enemies before Aurora hops backward to safety.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Aurora.json"
+    },
+    "Azir:Q": {
+      "champion": "Azir",
+      "slot": "Q",
+      "name": "Conquering Sands",
+      "description": "Azir sends all Sand Soldiers towards a location. Sand Soldiers deal magic damage to enemies they pass through and apply a slow for 1 second.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Azir.json"
+    },
+    "Azir:W": {
+      "champion": "Azir",
+      "slot": "W",
+      "name": "Arise!",
+      "description": "Azir summons a Sand Soldier to attack nearby targets for him, replacing his basic attack against targets within the soldier's range. Their attacks deal magic damage to enemies in a line.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Azir.json"
+    },
+    "Bard:Q": {
+      "champion": "Bard",
+      "slot": "Q",
+      "name": "Cosmic Binding",
+      "description": "Bard fires a missile which will slow the first enemy struck, and continue onward. If it strikes a wall, it will stun the initial target; if it strikes another enemy, it will stun them both.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Bard.json"
+    },
+    "Bel'Veth:Q": {
+      "champion": "Bel'Veth",
+      "slot": "Q",
+      "name": "Void Surge",
+      "description": "Bel'Veth dashes in a chosen direction and damages all enemies she passes through.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Belveth.json"
+    },
+    "Bel'Veth:E": {
+      "champion": "Bel'Veth",
+      "slot": "E",
+      "name": "Royal Maelstrom",
+      "description": "Bel'Veth roots herself in place, channeling a storm of slashes around her that targets the lowest-health enemy and grants her lifesteal and damage reduction.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Belveth.json",
+      "tooltip": "Bel'Veth channels and slashes around herself, gaining {{ drpercent*100 }}% Damage Reduction, {{ totallifesteal }} Life Steal, and Attacking {{ f2.0 }} times over {{ totalduration }} seconds with the number of Attacks increasing based on her <attackSpeed>Attack Speed</attackSpeed>. Each Attack strikes the lowest-health enemy, dealing <physicalDamage>{{ damageperstrike }}</physicalDamage> to <physicalDamage>{{ maxdamageperstriketooltip }} physical damage</physicalDamage> based on the target's missing Health.<br /><br />Using another Ability or <recast>Recasting</recast> ends this Ability early.<br />{{ spellmodifierdescriptionappend }}"
+    },
+    "Brand:Q": {
+      "champion": "Brand",
+      "slot": "Q",
+      "name": "Sear",
+      "description": "Brand launches a ball of fire forward that deals magic damage. If the target is ablaze, Sear will stun the target.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Brand.json",
+      "tooltip": "Brand launches a fireball that deals <magicDamage>{{ totaldamage }} magic damage</magicDamage> to the first enemy hit.<br /><br />If the target is <keywordMajor>Ablaze</keywordMajor>, they will be <status>Stunned</status> for {{ stunduration }} seconds.{{ spellmodifierdescriptionappend }}"
+    },
+    "Camille:Q": {
+      "champion": "Camille",
+      "slot": "Q",
+      "name": "Precision Protocol",
+      "description": "Camille's next attack deals bonus damage and grants bonus Move Speed. This spell can be recast for a short period of time, doing significantly increased bonus damage if Camille delays a period of time between the two attacks.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Camille.json",
+      "tooltip": "Camille's next Attack deals an additional <physicalDamage>{{ bonusdamage }} physical damage</physicalDamage> and grants her <speed>{{ msbonus*100 }}% Move Speed</speed> for {{ msduration }} second. This ability can be <recast>Recast</recast> in the next {{ qtotalrecasttime }} seconds.<br /><br />If the <recast>Recast</recast> Attack hits at least {{ qrampuptime }} seconds after the first, the bonus damage is increased to <physicalDamage>{{ empoweredbonusdamage }}</physicalDamage> and {{ damageconversionpercentage }} of the Attack's damage is converted into <trueDamage>true damage</trueDamage>.<br /><br /><rules>This Ability triggers spell effects upon dealing damage.</rules>{{ spellmodifierdescriptionappend }}"
+    },
+    "Cho'Gath:W": {
+      "champion": "Cho'Gath",
+      "slot": "W",
+      "name": "Feral Scream",
+      "description": "Cho'Gath unleashes a terrible scream at enemies in a cone, dealing magic damage and Silencing enemies for a few seconds.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Chogath.json"
+    },
+    "Corki:Q": {
+      "champion": "Corki",
+      "slot": "Q",
+      "name": "Phosphorus Bomb",
+      "description": "Corki fires a flash bomb at a target location, dealing magic damage to enemies in the area. This attack additionally reveals units in the area for a duration.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Corki.json"
+    },
+    "Darius:W": {
+      "champion": "Darius",
+      "slot": "W",
+      "name": "Crippling Strike",
+      "description": "Darius's next attack strikes an enemy's crucial artery. As they bleed out, their Move Speed is slowed.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Darius.json"
+    },
+    "Diana:Q": {
+      "champion": "Diana",
+      "slot": "Q",
+      "name": "Crescent Strike",
+      "description": "Unleashes a bolt of lunar energy in an arc dealing magic damage.<br><br>Afflicts enemies struck with Moonlight, revealing them if they are not stealthed for 3 seconds.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Diana.json"
+    },
+    "Dr. Mundo:E": {
+      "champion": "Dr. Mundo",
+      "slot": "E",
+      "name": "Blunt Force Trauma",
+      "description": "Passive - Dr. Mundo gains bonus Attack Damage, increasing based on his max Health.<br><br>Active - Dr. Mundo slams his “medical” bag into an enemy, dealing additional damage based on his missing Health. If the enemy dies they are swatted away, dealing damage to enemies they pass through.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/DrMundo.json"
+    },
+    "Draven:W": {
+      "champion": "Draven",
+      "slot": "W",
+      "name": "Blood Rush",
+      "description": "Draven gains increased Move Speed and Attack Speed. The Move Speed bonus decreases rapidly over its duration. Catching a Spinning Axe will refresh the cooldown of Blood Rush.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Draven.json"
+    },
+    "Ekko:Q": {
+      "champion": "Ekko",
+      "slot": "Q",
+      "name": "Timewinder",
+      "description": "Ekko throws a temporal grenade that expands into a time-distortion field upon hitting an enemy champion, slowing and damaging anyone caught inside. After a delay, the grenade rewinds back to Ekko, dealing damage on its return.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ekko.json"
+    },
+    "Elise:Q": {
+      "champion": "Elise",
+      "slot": "Q",
+      "name": "Neurotoxin / Venomous Bite",
+      "description": "Human Form: Deals damage based upon how high the target's Health is.<br><br>Spider Form: Lunges at an enemy and deals damage based upon how low their Health is.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Elise.json"
+    },
+    "Evelynn:Q": {
+      "champion": "Evelynn",
+      "slot": "Q",
+      "name": "Hate Spike",
+      "description": "Evelynn strikes out with her Lasher, dealing damage to the first unit hit. Then, Evelynn can shoot a line of spikes at nearby foes a few times.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Evelynn.json"
+    },
+    "Ezreal:W": {
+      "champion": "Ezreal",
+      "slot": "W",
+      "name": "Essence Flux",
+      "description": "Ezreal fires an orb that sticks to the first champion or objective hit. If Ezreal hits an enemy with the orb, it detonates and deals damage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ezreal.json"
+    },
+    "Fiddlesticks:W": {
+      "champion": "Fiddlesticks",
+      "slot": "W",
+      "name": "Bountiful Harvest",
+      "description": "Fiddlesticks drains health from nearby enemies, dealing bonus execute damage at the end of the duration.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fiddlesticks.json"
+    },
+    "Fiddlesticks:Q": {
+      "champion": "Fiddlesticks",
+      "slot": "Q",
+      "name": "Terrify",
+      "description": "Fiddlesticks damaging enemies with spells while unseen or targeting an enemy with Terrify's activation strikes a target unit with fear, causing it to flee in terror for a duration.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fiddlesticks.json"
+    },
+    "Fizz:R": {
+      "champion": "Fizz",
+      "slot": "R",
+      "name": "Chum the Waters",
+      "description": "Fizz tosses a fish in a direction that attaches to any champion that touches it, slowing the target. After a short delay, a shark erupts from the ground, knocking up the target and knocking any nearby enemies aside. All enemies hit are dealt magic damage and slowed.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fizz.json"
+    },
+    "Fizz:E": {
+      "champion": "Fizz",
+      "slot": "E",
+      "name": "Playful / Trickster",
+      "description": "Fizz hops into the air, landing gracefully upon his spear and becoming untargetable. From this position, Fizz can either slam the ground or choose to jump again before smashing back down.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fizz.json"
+    },
+    "Galio:E": {
+      "champion": "Galio",
+      "slot": "E",
+      "name": "Justice Punch",
+      "description": "Galio will briefly step back and charge, knocking up the first enemy champion he encounters.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Galio.json"
+    },
+    "Galio:Q": {
+      "champion": "Galio",
+      "slot": "Q",
+      "name": "Winds of War",
+      "description": "Galio fires two windblasts that converge into a large tornado that deals damage over time.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Galio.json"
+    },
+    "Gangplank:E": {
+      "champion": "Gangplank",
+      "slot": "E",
+      "name": "Powder Keg",
+      "description": "Gangplank uncovers a powder keg at target location. If he attacks it, it explodes, spreading the attack's damage to enemies in the area, slowing them.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gangplank.json"
+    },
+    "Gnar:P": {
+      "champion": "Gnar",
+      "slot": "P",
+      "name": "Rage Gene",
+      "description": "While in combat Gnar generates Rage. At maximum Rage his next ability will transform him into Mega Gnar, granting increased survivability and access to new spells.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gnar.json"
+    },
+    "Gnar:W": {
+      "champion": "Gnar",
+      "slot": "W",
+      "name": "Hyper / Wallop",
+      "description": "Gnar's attacks and spells hype him up, dealing bonus damage and granting him Move Speed.<br><br>Mega Gnar is too enraged to be hyper and instead can rear up on his hind legs and smash down on the area in front of him, stunning enemies in an area.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gnar.json"
+    },
+    "Graves:P": {
+      "champion": "Graves",
+      "slot": "P",
+      "name": "New Destiny",
+      "description": "Graves' shotgun has some unique properties. He must reload when he runs out of ammo. Attacks fire 4 bullets, which cannot pass through units. Non-champions struck by multiple bullets are knocked back.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Graves.json"
+    },
+    "Gwen:E": {
+      "champion": "Gwen",
+      "slot": "E",
+      "name": "Skip 'n Slash",
+      "description": "Gwen dashes a short distance then gains Attack Speed, attack range, and magic damage <OnHit>On-Hit</OnHit> for a few seconds. If she hits an enemy during that time, this Ability's cooldown is partially refunded. ",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gwen.json"
+    },
+    "Hecarim:Q": {
+      "champion": "Hecarim",
+      "slot": "Q",
+      "name": "Rampage",
+      "description": "Hecarim cleaves nearby enemies dealing physical damage. If Hecarim damages at least one enemy, he increases the damage and lowers the cooldown of subsequent Rampages.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Hecarim.json"
+    },
+    "Hwei:P": {
+      "champion": "Hwei",
+      "slot": "P",
+      "name": "Signature of the Visionary",
+      "description": "Hwei primes enemy champions he damages with his abilities for his signature finishing touch.<br><br>Hitting an enemy with a second damaging spell completes his signature, leaving it beneath them. The signature detonates after a short delay, dealing magic damage to all enemies in range.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Hwei.json"
+    },
+    "Illaoi:E": {
+      "champion": "Illaoi",
+      "slot": "E",
+      "name": "Test of Spirit",
+      "description": "Illaoi rips the spirit from a foe's body, forcing it to stand before her. Spirits echo a percentage of the damage they take to the original target. If killed, or if the target gets too far from the spirit, the target will become a <font color='#669900'>Vessel</font> and begin spawning Tentacles.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Illaoi.json"
+    },
+    "Irelia:E": {
+      "champion": "Irelia",
+      "slot": "E",
+      "name": "Flawless Duet",
+      "description": "Irelia sends out two blades which converge on each other. Enemies caught in between are damaged, stunned and Marked.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Irelia.json"
+    },
+    "K'Sante:Q": {
+      "champion": "K'Sante",
+      "slot": "Q",
+      "name": "Ntofo Strikes",
+      "description": "K'Sante strikes, damaging and slowing enemies in a short line.<br><br>On hit, grants a stack of Ntofo Strikes. At 2 stacks, K'Sante fires a shockwave that pulls enemies in.<br><br>When All Out, cooldown is reduced.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/KSante.json"
+    },
+    "K'Sante:W": {
+      "champion": "K'Sante",
+      "slot": "W",
+      "name": "Path Maker",
+      "description": "K'Sante charges up, taking reduced damage, then dashes, knocking back and stunning enemies.<br><br>When All Out, deals increased damage and no longer knocks back or stuns.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/KSante.json"
+    },
+    "Karthus:Q": {
+      "champion": "Karthus",
+      "slot": "Q",
+      "name": "Lay Waste",
+      "description": "Karthus unleashes a delayed blast at a location, dealing damage to nearby enemies. Deals increased damage to isolated enemies. ",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Karthus.json"
+    },
+    "Karthus:E": {
+      "champion": "Karthus",
+      "slot": "E",
+      "name": "Defile",
+      "description": "Karthus passively steals energy from his victims, gaining Mana on each kill. Alternatively, Karthus can surround himself in the souls of his prey, dealing damage to nearby enemies, but quickly draining his own Mana.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Karthus.json"
+    },
+    "Kassadin:E": {
+      "champion": "Kassadin",
+      "slot": "E",
+      "name": "Force Pulse",
+      "description": "Kassadin draws energy from spells cast in his vicinity. Upon charging up, Kassadin can use Force Pulse to damage and slow enemies in a cone in front of him.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kassadin.json"
+    },
+    "Katarina:Q": {
+      "champion": "Katarina",
+      "slot": "Q",
+      "name": "Bouncing Blade",
+      "description": "Katarina throws a <font color='#FFF673'>Dagger</font> at the target that then bounces to nearby enemies before ricocheting onto the ground.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Katarina.json"
+    },
+    "Katarina:E": {
+      "champion": "Katarina",
+      "slot": "E",
+      "name": "Shunpo",
+      "description": "Katarina blinks to the target, striking it if its an enemy, or striking the nearest enemy otherwise.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Katarina.json"
+    },
+    "Kayle:P": {
+      "champion": "Kayle",
+      "slot": "P",
+      "name": "Divine Ascent",
+      "description": "Kayle's attacks are empowered by the heavens as she levels up and spends skill points. Her wings are lit aflame as she progressively gains Attack Speed, Move Speed, Attack Range, and waves of fire on her attacks.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kayle.json"
+    },
+    "Kayn:Q": {
+      "champion": "Kayn",
+      "slot": "Q",
+      "name": "Reaping Slash",
+      "description": "Kayn dashes, then slashes. Both deal damage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kayn.json"
+    },
+    "Kayn:W": {
+      "champion": "Kayn",
+      "slot": "W",
+      "name": "Blade's Reach",
+      "description": "Kayn damages and slows targets in a line.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kayn.json"
+    },
+    "Kha'Zix:Q": {
+      "champion": "Kha'Zix",
+      "slot": "Q",
+      "name": "Taste Their Fear",
+      "description": "Deals physical damage to the target. Damage increased on <font color='#FFF673'>Isolated</font> targets. If he chooses to <font color='#00DD33'>Evolve Reaper Claws</font>, this refunds a percent of it's cooldown against <font color='#FFF673'>Isolated</font> targets. Kha'Zix also gains increased range on his basic attacks and Taste Their Fear.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Khazix.json",
+      "tooltip": "Kha'Zix slashes a nearby enemy, dealing <physicalDamage>{{ spell.khazixq:basedamage }} physical damage</physicalDamage>. This deals <physicalDamage>{{ spell.khazixq:isodamage }} damage</physicalDamage> instead to enemies <keywordMajor>Isolated</keywordMajor> from their allies. {{ spellmodifierdescriptionappend }}"
+    },
+    "Kha'Zix:W": {
+      "champion": "Kha'Zix",
+      "slot": "W",
+      "name": "Void Spike",
+      "description": "Kha'Zix fires exploding spikes that deal physical damage to enemies hit. Kha'Zix is healed if he is also within the explosion radius. If he chooses to <font color='#00DD33'>Evolve Spike Racks</font>, Void Spike now fires three spikes in a cone, slow enemies hit, and reveals enemy champions hit for 2 seconds. <font color='#FFF673'>Isolated</font> targets are slowed for extra.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Khazix.json"
+    },
+    "Kindred:Q": {
+      "champion": "Kindred",
+      "slot": "Q",
+      "name": "Dance of Arrows",
+      "description": "Kindred tumbles and shoots up to three arrows at nearby targets.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kindred.json"
+    },
+    "Kled:P": {
+      "champion": "Kled",
+      "slot": "P",
+      "name": "Skaarl, the Cowardly Lizard",
+      "description": "Kled rides his trusty steed, Skaarl, who takes damage for him. When Skaarl's health depletes, Kled dismounts.<br><br>While dismounted, Kled's abilities change and he deals less damage to champions. Kled can restore Skaarl's courage by fighting enemies. At maximum courage, Kled remounts with a portion of Skaarl's health.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kled.json"
+    },
+    "Kled:Q": {
+      "champion": "Kled",
+      "slot": "Q",
+      "name": "Bear Trap on a Rope",
+      "description": "Kled throws a bear trap that damages and hooks an enemy champion. If shackled for a short duration, the target takes additional physical damage and is yanked toward Kled.<br><br>When dismounted, this ability is replaced by Pocket Pistol, a ranged gun blast that knocks back Kled and restores courage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kled.json"
+    },
+    "Kled:W": {
+      "champion": "Kled",
+      "slot": "W",
+      "name": "Violent Tendencies",
+      "description": "Kled gains massive attack speed for four attacks. The fourth attack deals more damage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kled.json"
+    },
+    "LeBlanc:Q": {
+      "champion": "LeBlanc",
+      "slot": "Q",
+      "name": "Sigil of Malice",
+      "description": "LeBlanc projects a sigil, dealing damage and marking the target for 3.5 seconds. Damaging the marked target with an ability detonates the sigil, dealing additional damage. If either part kills the target, Leblanc refunds the Mana cost and part of this spell's remaining Cooldown.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Leblanc.json"
+    },
+    "Lee Sin:W": {
+      "champion": "Lee Sin",
+      "slot": "W",
+      "name": "Safeguard / Iron Will",
+      "description": "Safeguard: Lee Sin rushes to target ally, shielding himself from damage. If the ally is a champion, they are also shielded. After using Safeguard, Lee Sin can cast Iron Will.<br>Iron Will: Lee Sin's intense training allows him to thrive in battle. Lee Sin gains Omnivamp.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/LeeSin.json"
+    },
+    "Leona:P": {
+      "champion": "Leona",
+      "slot": "P",
+      "name": "Sunlight",
+      "description": "Damaging spells afflict enemies with Sunlight for 1.5 seconds. When allied Champions deal damage to those targets, they consume the Sunlight to deal additional magic damage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Leona.json"
+    },
+    "Lillia:W": {
+      "champion": "Lillia",
+      "slot": "W",
+      "name": "Watch Out! Eep!",
+      "description": "Lillia deals damage in a nearby area, dealing heavy damage in the center.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lillia.json"
+    },
+    "Lillia:Q": {
+      "champion": "Lillia",
+      "slot": "Q",
+      "name": "Blooming Blows",
+      "description": "Passively, Lillia gains stacking Move Speed when hitting enemies with spells. She can activate this to deal magic damage to nearby enemies, dealing extra true damage on the edge.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lillia.json"
+    },
+    "Lux:R": {
+      "champion": "Lux",
+      "slot": "R",
+      "name": "Final Spark",
+      "description": "After gathering energy, Lux fires a beam of light that deals damage to all targets in the area. In addition, triggers Lux's passive ability and refreshes the Illumination debuff duration.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lux.json"
+    },
+    "Mel:Q": {
+      "champion": "Mel",
+      "slot": "Q",
+      "name": "Radiant Barrage",
+      "description": "Mel unleashes a volley of projectiles that deal magic damage. Hitting an enemy champion reduces this ability's cooldown.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Mel.json"
+    },
+    "Mel:W": {
+      "champion": "Mel",
+      "slot": "W",
+      "name": "Rebuttal",
+      "description": "Mel unleashes a refraction nova that destroys enemy projectiles it collides with, retaliating with magic missiles.<br><br>The nova also shields and grants move speed to Mel and her allies.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Mel.json"
+    },
+    "Mordekaiser:E": {
+      "champion": "Mordekaiser",
+      "slot": "E",
+      "name": "Death's Grasp",
+      "description": "Mordekaiser pulls all enemies in an area.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Mordekaiser.json"
+    },
+    "Morgana:W": {
+      "champion": "Morgana",
+      "slot": "W",
+      "name": "Tormented Shadow",
+      "description": "Morgana casts a cursed shadow on an area, damaging enemies who dare stand in her dark circle. They receive magic damage over time, which increases the lower health they are.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Morgana.json"
+    },
+    "Naafiri:Q": {
+      "champion": "Naafiri",
+      "slot": "Q",
+      "name": "Darkin Daggers",
+      "description": "Naafiri hurls up to two daggers, each inflicting bleed, or each inflicting bonus damage if the target is already bleeding.<br><br>Packmates leap to attack the first champion or monster hit by this skill.<br>",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Naafiri.json"
+    },
+    "Neeko:Q": {
+      "champion": "Neeko",
+      "slot": "Q",
+      "name": "Blooming Burst",
+      "description": "Neeko throws a seed dealing magic damage. The seed blooms again on hitting champions or killing units.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Neeko.json"
+    },
+    "Nilah:Q": {
+      "champion": "Nilah",
+      "slot": "Q",
+      "name": "Formless Blade",
+      "description": "With a snap of her whip-blade, Nilah damages any enemies she hits in a straight line in her chosen direction. This action extends her attack range for a short duration.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nilah.json"
+    },
+    "Nilah:E": {
+      "champion": "Nilah",
+      "slot": "E",
+      "name": "Slipstream",
+      "description": "Nilah enthusiastically dashes toward her target, dealing damage to any enemies she passes through on the way.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nilah.json"
+    },
+    "Nocturne:E": {
+      "champion": "Nocturne",
+      "slot": "E",
+      "name": "Unspeakable Horror",
+      "description": "Nocturne plants a nightmare into his target's mind, dealing damage each second and applying fear to the target if they do not get out of range by the end of the duration.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nocturne.json"
+    },
+    "Nocturne:Q": {
+      "champion": "Nocturne",
+      "slot": "Q",
+      "name": "Duskbringer",
+      "description": "Nocturne throws a shadow blade that deals damage, leaves a Dusk Trail, and causes champions to leave a Dusk Trail. While on the trail, Nocturne can move through units and has increased Move Speed and Attack Damage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nocturne.json"
+    },
+    "Nunu & Willump:E": {
+      "champion": "Nunu & Willump",
+      "slot": "E",
+      "name": "Snowball Barrage",
+      "description": "Nunu throws multiple snowballs that damage enemies.  When he's finished, Willump roots any champions or large monsters that were hit by a snowball.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nunu.json"
+    },
+    "Olaf:Q": {
+      "champion": "Olaf",
+      "slot": "Q",
+      "name": "Undertow",
+      "description": "Olaf throws an axe into the ground at a target location, dealing damage to enemies it passes through and reducing their Armor and Move Speed. If Olaf picks up the axe, the ability's cooldown is reset.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Olaf.json"
+    },
+    "Ornn:Q": {
+      "champion": "Ornn",
+      "slot": "Q",
+      "name": "Volcanic Rupture",
+      "description": "Ornn slams the ground, sending out a fissure dealing damage and slowing enemies hit. After a small delay, a magma pillar forms at the end location.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ornn.json"
+    },
+    "Pantheon:Q": {
+      "champion": "Pantheon",
+      "slot": "Q",
+      "name": "Comet Spear",
+      "description": "Pantheon either thrusts his spear or throws his spear in the chosen direction.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Pantheon.json"
+    },
+    "Poppy:Q": {
+      "champion": "Poppy",
+      "slot": "Q",
+      "name": "Hammer Shock",
+      "description": "Poppy swings her hammer, dealing damage and creating a zone that will slow enemies and explode after a delay.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Poppy.json"
+    },
+    "Pyke:Q": {
+      "champion": "Pyke",
+      "slot": "Q",
+      "name": "Bone Skewer",
+      "description": "Pyke either stabs an enemy in front of him or pulls an enemy towards him.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Pyke.json"
+    },
+    "Qiyana:Q": {
+      "champion": "Qiyana",
+      "slot": "Q",
+      "name": "Elemental Wrath / Edge of Ixtal",
+      "description": "Qiyana swings her weapon, dealing damage with a bonus effect based on her element.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Qiyana.json"
+    },
+    "Qiyana:E": {
+      "champion": "Qiyana",
+      "slot": "E",
+      "name": "Audacity",
+      "description": "Qiyana dashes to an enemy, damaging them.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Qiyana.json"
+    },
+    "Quinn:Q": {
+      "champion": "Quinn",
+      "slot": "Q",
+      "name": "Blinding Assault",
+      "description": "Quinn calls Valor to mark an enemy and hinder its vision before damaging all enemies in the immediate area.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Quinn.json"
+    },
+    "Rakan:Q": {
+      "champion": "Rakan",
+      "slot": "Q",
+      "name": "Gleaming Quill",
+      "description": "Flings a magical feather that deals magic damage. Striking a champion or epic monster enables Rakan to heal his allies.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rakan.json"
+    },
+    "Rek'Sai:Q": {
+      "champion": "Rek'Sai",
+      "slot": "Q",
+      "name": "Queen's Wrath / Prey Seeker",
+      "description": "Rek'Sai's next 3 basic attacks deal bonus Physical Damage to nearby enemies.<br><br>While Burrowed, Rek'Sai launches a burst of void-charged earth that damages and reveals enemies hit.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/RekSai.json"
+    },
+    "Renata Glasc:Q": {
+      "champion": "Renata Glasc",
+      "slot": "Q",
+      "name": "Handshake",
+      "description": "Renata sends out a missile rooting the first enemy hit, and can recast the ability to throw the unit in a direction.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Renata.json"
+    },
+    "Renata Glasc:E": {
+      "champion": "Renata Glasc",
+      "slot": "E",
+      "name": "Loyalty Program",
+      "description": "Renata sends out a pair of chemtech missiles, shielding allies and damaging and slowing enemies hit.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Renata.json"
+    },
+    "Rengar:Q": {
+      "champion": "Rengar",
+      "slot": "Q",
+      "name": "Savagery",
+      "description": "Rengar's next Attack brutally stabs his target for bonus damage.<br><br>Ferocity effect: deals increased damage and grants Attack Speed.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rengar.json"
+    },
+    "Rengar:E": {
+      "champion": "Rengar",
+      "slot": "E",
+      "name": "Bola Strike",
+      "description": "Rengar throws a bola, slowing the first target hit for a short duration.<br><br>Ferocity effect: roots the target.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rengar.json"
+    },
+    "Rengar:W": {
+      "champion": "Rengar",
+      "slot": "W",
+      "name": "Battle Roar",
+      "description": "Rengar lets out a battle roar, damaging enemies and healing for some of the recent damage he has taken.<br><br>Ferocity effect: additionally breaks crowd control effects.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rengar.json"
+    },
+    "Riven:W": {
+      "champion": "Riven",
+      "slot": "W",
+      "name": "Ki Burst",
+      "description": "Riven emits a Ki Burst, damaging and stunning nearby enemies.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Riven.json"
+    },
+    "Ryze:Q": {
+      "champion": "Ryze",
+      "slot": "Q",
+      "name": "Overload",
+      "description": "Passively, Ryze's other basic abilities reset the cooldown of Overload and charge a rune. When Ryze casts Overload with 2 runes charged, he gains a brief burst of Move Speed.<br><br>On cast, Ryze throws a charge of pure energy in a line, dealing damage to the first enemy struck. If the target has Flux on it, Overload deals extra damage and bounces to nearby enemies with Flux.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ryze.json"
+    },
+    "Sett:W": {
+      "champion": "Sett",
+      "slot": "W",
+      "name": "Haymaker",
+      "description": "Sett passively stores damage he takes as Grit. On cast, Sett expends all stored Grit to gain a shield and punch an area, dealing true damage in the center and physical damage on the sides.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sett.json",
+      "tooltip": "<spellPassive>Passive:</spellPassive> Sett stores {{ damagestored*100 }}% of damage taken as <keywordMajor>Grit</keywordMajor>, up to <keywordMajor>{{ maxgrit }}</keywordMajor>. <keywordMajor>Grit</keywordMajor> decays quickly {{ adrenalinestoragewindow }} seconds after the damage was taken.<br /><br /><spellActive>Active:</spellActive> Sett consumes all <keywordMajor>Grit</keywordMajor>, gaining a <shield>{{ shieldconversion*100 }}% Grit consumed Shield</shield> decaying over {{ shieldmaxduration }} seconds. Sett then delivers a massive punch, dealing <trueDamage>{{ damagecalc }} plus {{ damageconversion }} Grit consumed true damage</trueDamage> to enemies in the center (max <trueDamage>{{ f1 }} damage</trueDamage>). Enemies not in the center instead take <physicalDamage>physical damage</physicalDamage>.{{ spellmodifierdescriptionappend }}"
+    },
+    "Shaco:E": {
+      "champion": "Shaco",
+      "slot": "E",
+      "name": "Two-Shiv Poison",
+      "description": "Shaco's Shivs passively poison targets on hit, slowing their Move Speed. He can throw his Shivs to deal damage and poison the target. The thrown Shiv deals bonus damage if the target is below 30% health.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shaco.json"
+    },
+    "Shen:Q": {
+      "champion": "Shen",
+      "slot": "Q",
+      "name": "Twilight Assault",
+      "description": "Shen recalls his spirit blade to attack with it, dealing damage based on the target's max health. The attacks are greatly empowered if it collides with an enemy champion, and all collided enemies are slowed while running away from Shen.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shen.json"
+    },
+    "Shyvana:E": {
+      "champion": "Shyvana",
+      "slot": "E",
+      "name": "Molten Burst",
+      "description": "Shyvana launches a fireball that explodes upon striking a large target and slows them. In Dragon Form, it passes through and explodes upon striking large enemies, leaving behind a trail of fire.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shyvana.json"
+    },
+    "Shyvana:Q": {
+      "champion": "Shyvana",
+      "slot": "Q",
+      "name": "Emberstrike",
+      "description": "Shyvana's next attack strikes both the target and the surrounding area. This Ability can be recast. While in Dragon Form, it gains an additional recast, dealing massive damage to a single target.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shyvana.json"
+    },
+    "Singed:E": {
+      "champion": "Singed",
+      "slot": "E",
+      "name": "Fling",
+      "description": "Damages target enemy unit and flings them into the air behind Singed. If the target Singed flings lands in his Mega Adhesive, they are also rooted.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Singed.json"
+    },
+    "Sion:W": {
+      "champion": "Sion",
+      "slot": "W",
+      "name": "Soul Furnace",
+      "description": "Sion shields himself and can reactivate after 3 seconds to deal Magic Damage to enemies nearby. When Sion kills enemies, he passively gains maximum Health.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sion.json"
+    },
+    "Sivir:Q": {
+      "champion": "Sivir",
+      "slot": "Q",
+      "name": "Boomerang Blade",
+      "description": "Sivir hurls her crossblade like a boomerang, dealing damage each way.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sivir.json"
+    },
+    "Skarner:Q": {
+      "champion": "Skarner",
+      "slot": "Q",
+      "name": "Shattered Earth / Upheaval",
+      "description": "Skarner rips a boulder from the earth that empowers his attacks and can be thrown as a powerful projectile.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Skarner.json"
+    },
+    "Skarner:E": {
+      "champion": "Skarner",
+      "slot": "E",
+      "name": "Ixtal's Impact",
+      "description": "Skarner charges forward and passes through terrain. If he collides with a champion or large monster, he'll slam them into the next wall he hits to damage and stun them.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Skarner.json"
+    },
+    "Smolder:W": {
+      "champion": "Smolder",
+      "slot": "W",
+      "name": "Achooo!",
+      "description": "Smolder lets out an adorable flaming sneeze that explodes when hitting enemy champions.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Smolder.json"
+    },
+    "Smolder:P": {
+      "champion": "Smolder",
+      "slot": "P",
+      "name": "Dragon Practice",
+      "description": "Hitting champions with Abilities and killing enemies with Super Scorcher Breath grants a stack of Dragon Practice. Stacks increase the damage of Smolders basic Abilities.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Smolder.json"
+    },
+    "Sona:Q": {
+      "champion": "Sona",
+      "slot": "Q",
+      "name": "Hymn of Valor",
+      "description": "Sona plays the Hymn of Valor, sends out bolts of sound, dealing magic damage to two nearby enemies, prioritizing champions and monsters. Sona gains a temporary aura that grants allies tagged by the zone bonus damage on their next attack against enemies.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sona.json"
+    },
+    "Soraka:Q": {
+      "champion": "Soraka",
+      "slot": "Q",
+      "name": "Starcall",
+      "description": "A star falls from the sky at the target location dealing magic damage and slowing enemies. If an enemy champion is hit by Starcall, Soraka recovers Health.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Soraka.json"
+    },
+    "Soraka:E": {
+      "champion": "Soraka",
+      "slot": "E",
+      "name": "Equinox",
+      "description": "Creates a zone at a location that silences all enemies inside. When the zone expires, all enemies still inside are rooted.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Soraka.json"
+    },
+    "Swain:E": {
+      "champion": "Swain",
+      "slot": "E",
+      "name": "Nevermove",
+      "description": "Swain launches a wave of demonic power forward. It then returns to Swain and roots enemies it hits. Swain can then choose to pull all rooted champions closer. This ability has a shorter cooldown during Demonic Ascension.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Swain.json"
+    },
+    "Swain:Q": {
+      "champion": "Swain",
+      "slot": "Q",
+      "name": "Death's Hand",
+      "description": "Swain unleashes several bolts of eldritch power that pierce through enemies. Enemies hit take more damage for each bolt they are struck by.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Swain.json"
+    },
+    "Sylas:E": {
+      "champion": "Sylas",
+      "slot": "E",
+      "name": "Abscond / Abduct",
+      "description": "Sylas dashes to a location. Sylas can recast the ability to throw his chains out, pulling himself to an enemy he hits.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sylas.json"
+    },
+    "Sylas:Q": {
+      "champion": "Sylas",
+      "slot": "Q",
+      "name": "Chain Lash",
+      "description": "Sylas lashes his chains out, intersecting at his targeted location dealing damage to and slowing enemies. <br><br>After a delay, magical energy explodes from the intersection point dealing damage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sylas.json"
+    },
+    "Tahm Kench:Q": {
+      "champion": "Tahm Kench",
+      "slot": "Q",
+      "name": "Tongue Lash",
+      "description": "Tahm Kench lashes out with his tongue, damaging and slowing the first unit hit and healing himself if he strikes an enemy champion.<br><br>Applies a stack of  <spellName>An Acquired Taste</spellName> to enemy champions. If the champion already has 3 stacks of <spellName>An Acquired Taste</spellName>, they are stunned and the stacks are consumed.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/TahmKench.json"
+    },
+    "Tahm Kench:W": {
+      "champion": "Tahm Kench",
+      "slot": "W",
+      "name": "Abyssal Dive",
+      "description": "Dive down and then re-appear at target location, damaging and knocking up all enemies in an area.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/TahmKench.json"
+    },
+    "Talon:W": {
+      "champion": "Talon",
+      "slot": "W",
+      "name": "Rake",
+      "description": "Talon sends out a volley of daggers that then return back to him, dealing physical damage every time it passes through an enemy. The returning blades deal bonus damage and slow units hit.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Talon.json"
+    },
+    "Talon:R": {
+      "champion": "Talon",
+      "slot": "R",
+      "name": "Shadow Assault",
+      "description": "Talon disperses a ring of blades and becomes Invisible while gaining additional Move Speed. When Talon emerges from Invisibility, the blades converge on his location. Each time the blades move, Shadow Assault deals physical damage to enemies hit by at least one blade.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Talon.json"
+    },
+    "Teemo:Q": {
+      "champion": "Teemo",
+      "slot": "Q",
+      "name": "Blinding Dart",
+      "description": "Obscures an enemy's vision with a powerful venom, dealing damage to the target unit and blinding it for the duration.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Teemo.json"
+    },
+    "Teemo:R": {
+      "champion": "Teemo",
+      "slot": "R",
+      "name": "Noxious Trap",
+      "description": "Teemo throws an explosive poisonous trap using one of the mushrooms stored in his pack. If an enemy steps on the trap, it will release a poisonous cloud, slowing enemies and damaging them over time. If Teemo throws a mushroom onto another mushroom it will bounce, gaining additional range.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Teemo.json",
+      "tooltip": "Teemo tosses a mushroom trap that detonates when stepped on. The traps <status>Slow</status> by {{ slowamount }}% and deal <magicDamage>{{ totaldamage }} magic damage</magicDamage> over {{ debuffduration }} seconds. Enemies are revealed for the same duration.<br /><br />Traps last {{ mushroomduration }} minutes and are stealthed. A mushroom tossed onto another mushroom bounces before landing at its position. This Ability has {{ maxammo }} charges ({{ ammorechargetime }} second refresh).<br />{{ spellmodifierdescriptionappend }}"
+    },
+    "Thresh:Q": {
+      "champion": "Thresh",
+      "slot": "Q",
+      "name": "Death Sentence",
+      "description": "Thresh binds an enemy in chains and pulls them toward him. Activating this ability a second time pulls Thresh to the enemy.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Thresh.json"
+    },
+    "Trundle:Q": {
+      "champion": "Trundle",
+      "slot": "Q",
+      "name": "Chomp",
+      "description": "Trundle bites his opponent, dealing damage, briefly slowing and sapping some of their Attack Damage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Trundle.json"
+    },
+    "Tryndamere:Q": {
+      "champion": "Tryndamere",
+      "slot": "Q",
+      "name": "Bloodlust",
+      "description": "Tryndamere thrives on the thrills of combat, increasing his Attack Damage as he is more and more wounded. He can cast Bloodlust to consume his Fury and heal himself.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Tryndamere.json"
+    },
+    "Twisted Fate:Q": {
+      "champion": "Twisted Fate",
+      "slot": "Q",
+      "name": "Wild Cards",
+      "description": "Twisted Fate throws three cards, dealing damage to each enemy unit they pass through.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/TwistedFate.json"
+    },
+    "Twitch:E": {
+      "champion": "Twitch",
+      "slot": "E",
+      "name": "Contaminate",
+      "description": "Twitch wreaks further havoc on poisoned enemies with a blast of his vile diseases.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Twitch.json"
+    },
+    "Udyr:Q": {
+      "champion": "Udyr",
+      "slot": "Q",
+      "name": "Wilding Claw",
+      "description": "Udyr gains attack speed and his next two attacks deal bonus physical damage. Recast: Gain even more attack speed, and the next two attacks call lightning to strike the target.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Udyr.json"
+    },
+    "Urgot:Q": {
+      "champion": "Urgot",
+      "slot": "Q",
+      "name": "Corrosive Charge",
+      "description": "Fires an explosive charge at the target location, dealing physical damage and slowing enemies caught in the explosion.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Urgot.json"
+    },
+    "Varus:Q": {
+      "champion": "Varus",
+      "slot": "Q",
+      "name": "Piercing Arrow",
+      "description": "Varus readies and then fires a powerful shot that gains extra range and damage the longer he spends preparing to fire.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Varus.json"
+    },
+    "Vayne:Q": {
+      "champion": "Vayne",
+      "slot": "Q",
+      "name": "Tumble",
+      "description": "Vayne tumbles, maneuvering to carefully place her next shot. Her next attack deals bonus damage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vayne.json"
+    },
+    "Vel'Koz:Q": {
+      "champion": "Vel'Koz",
+      "slot": "Q",
+      "name": "Plasma Fission",
+      "description": "Vel'Koz shoots a bolt of plasma that splits in two on reactivation or upon hitting an enemy. The bolt slows and damages on hit.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Velkoz.json"
+    },
+    "Vex:E": {
+      "champion": "Vex",
+      "slot": "E",
+      "name": "Looming Darkness",
+      "description": "Summon a damaging and slowing zone that applies Gloom to enemies.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vex.json"
+    },
+    "Volibear:E": {
+      "champion": "Volibear",
+      "slot": "E",
+      "name": "Sky Splitter",
+      "description": "Volibear summons a lightning bolt at a location, dealing damage and Slowing enemies while granting Volibear a Shield if he's inside the blast radius.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Volibear.json"
+    },
+    "Warwick:Q": {
+      "champion": "Warwick",
+      "slot": "Q",
+      "name": "Jaws of the Beast",
+      "description": "Warwick lunges forward and bites his target, dealing damage based on their maximum health and healing for damage dealt.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Warwick.json"
+    },
+    "Xayah:Q": {
+      "champion": "Xayah",
+      "slot": "Q",
+      "name": "Double Daggers",
+      "description": "Xayah throws two damaging daggers that also drop Feathers she can recall.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Xayah.json"
+    },
+    "Xin Zhao:W": {
+      "champion": "Xin Zhao",
+      "slot": "W",
+      "name": "Wind Becomes Lightning",
+      "description": "Xin Zhao slashes in front of himself with his spear, then thrusts it forward, slowing affected enemies and marking them as Challenged.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/XinZhao.json"
+    },
+    "Yone:R": {
+      "champion": "Yone",
+      "slot": "R",
+      "name": "Fate Sealed",
+      "description": "Yone blinks behind the last champion in a line with a slash so powerful it pulls all enemies hit towards him.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yone.json"
+    },
+    "Yorick:E": {
+      "champion": "Yorick",
+      "slot": "E",
+      "name": "Mourning Mist",
+      "description": "Yorick throws a globule of Black Mist that reduces armor, damages, slows and marks enemies. Summoned units gain move speed when moving towards marked targets. ",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yorick.json"
+    },
+    "Yorick:P": {
+      "champion": "Yorick",
+      "slot": "P",
+      "name": "Shepherd of Souls",
+      "description": "<font color='#FF9900'>The Cursed Horde:</font> Yorick can summon Mist Walkers to swarm and attack nearby enemies.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yorick.json"
+    },
+    "Yuumi:Q": {
+      "champion": "Yuumi",
+      "slot": "Q",
+      "name": "Prowling Projectile",
+      "description": "Yuumi fires a missile, dealing damage and slowing first target hit. It deals bonus damage and an enchanced slow if it takes at least 1.35 seconds to get to its target. While on her Best Friend, the slow is always enhanced and grants bonus On-Hit damage to her ally.<br><br>While Attached, the missile can be controlled with your cursor for a brief period.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yuumi.json"
+    },
+    "Yuumi:R": {
+      "champion": "Yuumi",
+      "slot": "R",
+      "name": "Final Chapter",
+      "description": "Yuumi channels five waves that damage enemies and heal allies. Yuumi can move, attach, and cast Zoomies! while channeling. While on her Best Friend, this spell also follows her mouse.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yuumi.json"
+    },
+    "Zaahen:W": {
+      "champion": "Zaahen",
+      "slot": "W",
+      "name": "Dreaded Return",
+      "description": "Zaahen stabs in a direction, damaging enemies hit, then pulls them toward him.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zaahen.json"
+    },
+    "Zac:Q": {
+      "champion": "Zac",
+      "slot": "Q",
+      "name": "Stretching Strikes",
+      "description": "Zac stretches an arm, grabbing an enemy. Attacking a different enemy will cause him to throw both targets towards each other.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zac.json"
+    },
+    "Zed:Q": {
+      "champion": "Zed",
+      "slot": "Q",
+      "name": "Razor Shuriken",
+      "description": "Zed and his shadows throw their shurikens.<br><br>Each shuriken deals damage to every enemy hit.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zed.json"
+    },
+    "Zed:W": {
+      "champion": "Zed",
+      "slot": "W",
+      "name": "Living Shadow",
+      "description": "<font color='#FF9900'>Passive:</font> Zed gains energy whenever he and his shadows strike an enemy with the same ability. Energy can only be gained once per cast ability.<br><br><font color='#FF9900'>Active:</font> Zed's shadow dashes forward, remaining in place for a few seconds. Reactivating Living Shadow will cause Zed to switch positions with this shadow.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zed.json"
+    },
+    "Zed:E": {
+      "champion": "Zed",
+      "slot": "E",
+      "name": "Shadow Slash",
+      "description": "Zed and his Shadows slash, dealing damage to nearby enemies. Enemies hit by a Shadow's slash are slowed.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zed.json"
+    },
+    "Zeri:E": {
+      "champion": "Zeri",
+      "slot": "E",
+      "name": "Spark Surge",
+      "description": "Zeri dashes a short distance and energizes Burst Fire to pierce through enemies. She will vault and grind over any terrain she touches.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zeri.json"
+    },
+    "Ziggs:Q": {
+      "champion": "Ziggs",
+      "slot": "Q",
+      "name": "Bouncing Bomb",
+      "description": "Ziggs throws a bouncing bomb that deals magic damage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ziggs.json"
+    },
+    "Ziggs:W": {
+      "champion": "Ziggs",
+      "slot": "W",
+      "name": "Satchel Charge",
+      "description": "Ziggs flings an explosive charge that detonates after a delay, or when this ability is activated again. The explosion deals magic damage to enemies, knocking them away. Ziggs is also knocked away, but takes no damage. <br><br>Ziggs can use the Satchel to hexplode vulnerable enemy turrets.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ziggs.json"
+    },
+    "Zilean:Q": {
+      "champion": "Zilean",
+      "slot": "Q",
+      "name": "Time Bomb",
+      "description": "Tosses a bomb to target area that sticks to units that come near it (prioritizes Champions). It detonates after 3 seconds, dealing area of effect damage. If a Time Bomb is detonated early by another Time Bomb, it also stuns enemies.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zilean.json"
+    },
+    "Zilean:W": {
+      "champion": "Zilean",
+      "slot": "W",
+      "name": "Rewind",
+      "description": "Zilean can prepare himself for future confrontations, reducing the cooldowns of his other basic abilities.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zilean.json"
+    },
+    "Zoe:Q": {
+      "champion": "Zoe",
+      "slot": "Q",
+      "name": "Paddle Star!",
+      "description": "Zoe fires a missile that she can redirect in flight. Deals more damage the longer it flies in a straight line.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zoe.json"
     }
   },
   "retrievedAt": "2026-12-01T10:53:25.261Z"

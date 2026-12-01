@@ -18,6 +18,8 @@ async function run() {
   const coverage = api.getTeamSynergyCoverage();
   assert.equal(coverage.championsCovered,coverage.championsTotal,'Champion coverage gap');
   assert.equal(coverage.rolesCovered,coverage.rolesTotal,'Supported role coverage gap');
+  assert.equal(coverage.allRolesChampionsCovered,coverage.championsTotal,'Champion missing a target role');
+  assert.equal(coverage.targetRolesCovered,coverage.targetRolesTotal,'Champion-to-role coverage gap');
   assert.equal(coverage.pairs,source.rules.length,'Unusable pairing');
   const result = {...coverage, patch:source.patch,reviewed:source.date,abilities:Object.keys(source.abilities).length,liveChecked:false};
   if (process.argv.includes('--live')) {
@@ -55,19 +57,19 @@ async function run() {
   }
   if (process.argv.includes('--write-audit')) {
     const lines = ['# Team synergy coverage audit','',`Reviewed ${source.date}, Riot Data Dragon ${source.patch}.`,
-      '',`${coverage.championsCovered}/${coverage.championsTotal} champions and ${coverage.rolesCovered}/${coverage.rolesTotal} supported champion-role combinations have at least one usable partner in another role. ${coverage.pairs} reviewed pairs; ${result.abilities} referenced abilities.`,
-      '', 'Counts show distinct usable partners who can occupy a different native role from the anchor. Up to three examples are listed per anchor role. This does not guarantee choices for every open role or establish measured win-rate superiority.',
-      '', '| Champion | Supported role → partner count and examples |','|---|---|'];
+      '',`${coverage.allRolesChampionsCovered}/${coverage.championsTotal} champions have at least one usable reviewed partner in each of the five target roles. ${coverage.targetRolesCovered}/${coverage.targetRolesTotal} champion-to-role cells are covered. ${coverage.pairs} reviewed pairs and ${result.abilities} referenced abilities.`,
+      '', 'Each cell counts distinct native-role partners and shows up to three examples. Use that cell when the anchor occupies another slot. An outgoing replacement cannot qualify its own replacement. Selected champions and changed evidence can reduce the available options. These tactical plans do not establish measured pair win rates.',
+      '', '| Champion (supported roles) | Top partners | Jungle partners | Mid partners | ADC partners | Support partners |','|---|---|---|---|---|---|'];
     for (const champion of [...api.champions].sort((a,b)=>a.name.localeCompare(b.name))) {
-      const options = champion.roles.map(role=>{
+      const options = api.roles.map(role=>{
         const partnerNames = new Set(source.rules.filter(rule=>rule.champions.includes(champion.name) && api.inspectSynergyRule(rule).usable)
           .map(rule=>rule.champions.find(name=>name!==champion.name)));
         const partners = [...partnerNames].map(api.getChampion)
-          .filter(partner=>partner.roles.some(partnerRole=>partnerRole!==role)).sort((a,b)=>a.name.localeCompare(b.name));
-        const examples = partners.slice(0,3).map(partner=>`${partner.name} (${partner.roles.find(partnerRole=>partnerRole!==role)})`);
-        return `${role} → ${partners.length} partners: ${examples.join(', ')}`;
+          .filter(partner=>partner.roles.includes(role)).sort((a,b)=>a.name.localeCompare(b.name));
+        const examples = partners.slice(0,3).map(partner=>partner.name);
+        return `${partners.length}: ${examples.join(', ')}`;
       });
-      lines.push(`| ${champion.name} | ${options.join('; ')} |`);
+      lines.push(`| ${champion.name} (${champion.roles.join('/')}) | ${options.join(' | ')} |`);
     }
     fs.writeFileSync(path.join(root,'docs/TEAM_SYNERGY_COVERAGE.md'),lines.join('\n')+'\n');
   }

@@ -240,7 +240,7 @@ function loadPremadeComp(id, variantId) {
   roles.forEach((role) => {
     roleState[role] = getChampion(picks[role]) ? picks[role] : null;
   });
-  if (recommendRole) recommendRole.value = "Top";
+  if (recommendRole) recommendRole.value = "All";
   switchView("builderView");
   renderAll();
   setSaveStatus(`${variant?.name || comp.name} loaded.`);

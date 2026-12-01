@@ -21,7 +21,7 @@ Draft Lantern brings champion exploration, five-role team building, researched s
 - **Tier List** as the first tab, with All, Top, Jungle, Mid, ADC, and Support filters and labeled off-role picks. Its S–D tiers estimate champion and role fit.
 - **Champion Explorer** with seven broad class filters and eleven playstyle subtypes, including Juggernaut, Diver, Enchanter, Catcher, Vanguard, Warden, Assassin, Skirmisher / Duelist, Burst Mage, Battlemage and Artillery Mage. Marksman and Specialist are standalone types. A class guide explains the labels and links the sources.
 - **Team Builder** for five-role drafts, team balance, composition risks, game plans, and next-pick ideas. Select your champions, choose a comp style, and use **Build squad** to fill the remaining roles from adapted comp templates and usable reviewed pairs.
-- **Team synergy suggestions** with three researched options by default, then six or all qualifying partners. The library has 311 reviewed pairs, including 116 additions reviewed against Riot Data Dragon 16.23.1 on 2026-12-01. Each plan links its component abilities, execution and limits. Its pair research is tactical analysis, not measured duo win rates.
+- **Team synergy suggestions** grouped across all five roles by default, with three options per role, then six or all qualifying partners. The library has 565 reviewed pairs and covers all 865 champion-to-target-role connections for the 173-champion roster. Each plan links its component abilities, execution and limits. Its pair research is tactical analysis, not measured duo win rates.
 - **Matchup research** with up to six stat-supported picks when the evidence qualifies. Lanes with fewer qualifying picks show a shorter list. Conditional ability interactions appear separately and do not fill the outcome-based shortlist.
 - **Short matchup explanations** show why an ability helps, how to use it, and one watch-out. Expand the full plan, evidence, or rune panel for the complete research.
 - **Matchup rune plans** for researched directed pairings, including rune choices, reasoning, and validation against the loaded rune catalogue. These are authored tactical plans, not statistically proven optimal pages.
@@ -74,7 +74,7 @@ To validate synergy source text and regenerate the partner coverage report:
 node scripts/check-team-synergy.cjs --live --write-audit
 ```
 
-See [the synergy research standard](docs/TEAM_SYNERGY_RESEARCH.md) and [the December source review](docs/research/synergies-2026-12-01.md) for the reviewed additions and their ability references.
+See [the synergy research standard](docs/TEAM_SYNERGY_RESEARCH.md), [the five-role coverage matrix](docs/TEAM_SYNERGY_COVERAGE.md) and [the all-lane source review](docs/research/synergy-all-roles-2026-12-01.md) for the reviewed plans and their ability references.
 
 To check matchup coverage against the current Riot roster and rune catalogue:
 
