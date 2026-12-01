@@ -116,9 +116,12 @@ dated sources, multi-partner ranking, replacements and expansion resets,
 alongside existing matchup/rune regression tests. Live source comparison
 checks all 455 reviewed ability records against Data Dragon 16.23.1.
 
-`tests/draft-planner.test.cjs` checks the Locke-in-Mid example, all twelve comp
+`tests/draft-planner.test.cjs` checks the Locke-in-Mid example, all 24 comp
 styles with multiple locked champions, native-role eligibility, distinct picks,
 source drift, stale actions and loading a squad while preserving its core.
+`tests/premade-comps.test.cjs` validates all base teams, 96 variations and
+120 role swaps against the native-role roster, verifies full-team loading,
+and checks that invalid actions preserve the existing draft and locked core.
 
 Run `node scripts/check-team-synergy.cjs --live --write-audit` to check source
 names, descriptions and required tooltips against official data, verify role

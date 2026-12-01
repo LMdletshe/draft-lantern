@@ -25,7 +25,7 @@ Draft Lantern brings champion exploration, five-role team building, researched s
 - **Matchup research** with up to six stat-supported picks when the evidence qualifies. Lanes with fewer qualifying picks show a shorter list. Conditional ability interactions appear separately and do not fill the outcome-based shortlist.
 - **Short matchup explanations** show why an ability helps, how to use it, and one watch-out. Expand the full plan, evidence, or rune panel for the complete research.
 - **Matchup rune plans** for researched directed pairings, including rune choices, reasoning, and validation against the loaded rune catalogue. These are authored tactical plans, not statistically proven optimal pages.
-- **Premade compositions** with team styles, variations, swaps, and early-, mid-, and late-game plans.
+- **Premade compositions** with 24 templates, 96 named variations and 120 role swaps across 96 champions. Each template offers four variations, one explained swap for each role, and early-, mid-, and late-game plans. Load a base team, variation or single-role swap directly into the builder.
 - **Draft Room** for comparing two teams, their win conditions, strengths, risks, and game stages.
 - **Saved drafts and share links** stored through the browser.
 - **Learning guides** for roles, team concepts, and general play patterns.
@@ -35,6 +35,8 @@ Draft Lantern brings champion exploration, five-role team building, researched s
 Draft Lantern combines Riot’s public Data Dragon roster and champion ability descriptions with authored champion profiles, reviewed ability interactions, team-role rules, and dated game-outcome research.
 
 Squad building preserves locked champions and adapts the selected Premade Comps style, its variations, and role swaps. It weighs reviewed ability links alongside the template's role needs and modeled team balance. Each squad shows its reviewed connections and labels other contributions as template roles. Loading a squad fills the open roles while keeping the original core locked. Individual next-pick suggestions continue to require a usable reviewed pairing.
+
+The [premade composition guide](docs/PREMADE_COMPOSITIONS.md) lists the styles, alternatives and validation rules. Templates are curated tactical plans with explicit trade-offs. Their labels and modeled scores do not establish measured team win rates.
 
 Champion class filters combine Riot's broad tags with published playstyle terminology and reviewed assignments for all 173 champions. Fighter / Bruiser and Skirmisher / Duelist retain familiar names. Champions can appear in several groups. The refined hierarchy is a browsing aid with its own source guide, rather than a live official Riot class registry. See [champion classes](docs/champion-classes.md) for the taxonomy and review method. The damage-mix model treats Locke as mixed damage to account for Silver Stake's magic on-hit damage alongside his attacks.
 

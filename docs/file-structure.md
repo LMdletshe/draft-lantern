@@ -104,6 +104,7 @@ Do not convert files to ES modules unless the deployment model is changed delibe
 - Tier List is the default first view. Keep its role filters independent of Team Builder and Champion Explorer filters. Selecting a tier entry opens the Champions view.
 - Class hierarchy, explicit playstyle assignments, aliases and review sources live in `src/data/app-config.js`. Shared class resolution and search text live in `src/core/utils.js`. Parent/type controls, the source guide and profiles belong in `src/features/matchups.js`.
 - Full-squad generation belongs in `src/features/favorite-builder.js`. Reuse the actual Premade Comps rosters and variants, preserve locked roles, avoid duplicate champions, and disclose template roles alongside usable reviewed pairings.
+- The premade catalogue belongs in `src/data/compositions.js`: 24 templates, four named variations per template and one explained swap per role. Loading is owned by `src/features/premade-comps.js`; resolve and validate the full lineup before changing draft state. Keep trade-offs in the catalogue and test native roles, unique champions and invalid actions in `tests/premade-comps.test.cjs`. See `docs/PREMADE_COMPOSITIONS.md` for the library contract.
 - Put static guide content in `src/guides`; each guide should render only its own role or topic.
 - Keep general UI styles in `src/styles/styles.css`; feature-specific styles belong in their matching stylesheet.
 - Keep responsive overrides in `src/styles/responsive.css` unless they only affect one isolated feature.

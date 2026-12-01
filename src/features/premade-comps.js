@@ -6,6 +6,32 @@ function getPremadeVariants(comp) {
   return premadeCompVariants[comp.id] || [];
 }
 
+// Resolve a complete lineup before changing the draft or its locked core.
+function getPremadeLineup(comp, variantId, swapIndex) {
+  if (!comp || (variantId !== undefined && swapIndex !== undefined)) return null;
+  let picks = { ...comp.picks };
+  let name = comp.name;
+
+  if (variantId !== undefined) {
+    const variant = getPremadeVariants(comp).find(item => item.id === variantId);
+    if (!variant) return null;
+    picks = { ...variant.picks };
+    name = variant.name;
+  }
+  if (swapIndex !== undefined) {
+    if (!/^(0|[1-9]\d*)$/.test(String(swapIndex))) return null;
+    const swap = comp.alternatives[Number(swapIndex)];
+    if (!swap || !roles.includes(swap.role) || picks[swap.role] !== swap.from || swap.from === swap.to) return null;
+    picks[swap.role] = swap.to;
+    name = `${comp.name} · ${swap.to} ${swap.role}`;
+  }
+
+  const lineup = roles.map(role => getChampion(picks[role]));
+  if (lineup.some((champion, index) => !champion || !champion.roles.includes(roles[index])) ||
+      new Set(lineup.map(champion => champion.name)).size !== roles.length) return null;
+  return { picks, name };
+}
+
 function getPremadeOfferItems(comp, team) {
   const scores = calculateScores(team);
   const strongestScores = scoreKeys
@@ -76,6 +102,7 @@ function renderPremadeComps() {
         </div>
         <p>${escapeHtml(comp.summary)}</p>
         <small>${escapeHtml(comp.bestWhen || "Best when the team can play around this comp's main identity.")}</small>
+        <small class="premade-options-count">${getPremadeVariants(comp).length} variations · ${comp.alternatives.length} role swaps</small>
         <div class="premade-mini-roster">
           ${roles.map((role) => {
             const champion = getChampion(comp.picks[role]);
@@ -212,11 +239,14 @@ function renderPremadeComps() {
     <div class="premade-footer-grid">
       <section>
         <h3>Flexible swaps</h3>
+        <p class="premade-swap-hint">Change one role in the base lineup. Each swap loads a full team.</p>
         <div class="premade-swaps">
-          ${comp.alternatives.map((swap) => `
+          ${comp.alternatives.map((swap, index) => `
             <div>
               <span>${escapeHtml(swap.role)}</span>
               <strong>${escapeHtml(swap.from)} to ${escapeHtml(swap.to)}</strong>
+              <p>${escapeHtml(swap.why)}</p>
+              <button class="text-button" type="button" data-load-premade="${escapeHtml(comp.id)}" data-load-swap="${index}" aria-label="Use ${escapeHtml(swap.to)} in ${escapeHtml(swap.role)} for ${escapeHtml(comp.name)}">Use swap</button>
             </div>
           `).join("")}
         </div>
@@ -229,19 +259,17 @@ function renderPremadeComps() {
   `;
 }
 
-function loadPremadeComp(id, variantId) {
+function loadPremadeComp(id, variantId, swapIndex) {
   const comp = premadeComps.find((item) => item.id === id);
-  if (!comp) return;
-
-  const variant = getPremadeVariants(comp).find((item) => item.id === variantId);
-  const picks = variant?.picks || comp.picks;
+  const lineup = getPremadeLineup(comp, variantId, swapIndex);
+  if (!lineup) return;
 
   clearFavoriteCore();
   roles.forEach((role) => {
-    roleState[role] = getChampion(picks[role]) ? picks[role] : null;
+    roleState[role] = lineup.picks[role];
   });
   if (recommendRole) recommendRole.value = "All";
   switchView("builderView");
   renderAll();
-  setSaveStatus(`${variant?.name || comp.name} loaded.`);
+  setSaveStatus(`${lineup.name} loaded.`);
 }
