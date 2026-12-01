@@ -1,8 +1,31 @@
 function renderExplorerClassTabs() {
-  const filters = ["All", ...championClasses.filter(className => champions.some(champion => getChampionClasses(champion).includes(className)))];
-  explorerClassTabs.innerHTML = filters.map(className =>
-    `<button type="button" class="filter-tab ${activeExplorerClass === className ? "is-active" : ""}" data-champion-class="${className}" aria-pressed="${activeExplorerClass === className}">${className}</button>`
+  const groups = ["All", ...championClasses];
+  explorerClassTabs.innerHTML = groups.map(className =>
+    `<button type="button" class="filter-tab ${activeExplorerClass === className ? "is-active" : ""}" data-champion-class="${className}" aria-pressed="${activeExplorerClass === className}">${escapeHtml(championClassDefinitions[className]?.label || "All")}</button>`
   ).join("");
+  const types = Object.keys(championTypeDefinitions).filter(type => activeExplorerClass === "All" || championTypeDefinitions[type].parent === activeExplorerClass);
+  explorerTypeFilters.hidden = !types.length;
+  explorerTypeTabs.innerHTML = ["All", ...types].map(type =>
+    `<button type="button" class="filter-tab ${activeExplorerSubclass === type ? "is-active" : ""}" data-champion-type="${type}" aria-pressed="${activeExplorerSubclass === type}">${escapeHtml(championTypeDefinitions[type]?.label || "All types")}</button>`
+  ).join("");
+  explorerClassDescription.textContent = championTypeDefinitions[activeExplorerSubclass]?.description
+    || championClassDefinitions[activeExplorerClass]?.description || "Choose a class or playstyle type. Champions can appear in several groups.";
+  explorerClassGuide.innerHTML = '<p>Riot provides broad class tags. These extra playstyle types use published class terminology and reviewed champion kits. Builds and forms can affect how a champion plays.</p>'
+    + '<dl class="class-guide-list">' + Object.values({...championClassDefinitions,...championTypeDefinitions}).map(type =>
+      `<div><dt>${escapeHtml(type.label)}</dt><dd>${escapeHtml(type.description)}</dd></div>`
+    ).join('') + '</dl><p>' + championClassReview.sources.map(source =>
+      `<a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.title)}</a>`
+    ).join(' · ') + '</p>';
+}
+
+function setExplorerClassFilters(className, type = "All") {
+  activeExplorerClass = className;
+  activeExplorerSubclass = type;
+  explorerSearch.value = "";
+  if (!championMatchesClassFilters(getChampion(activeExplorerChampion))) {
+    activeExplorerChampion = champions.find(champion => championMatchesClassFilters(champion))?.name || "";
+  }
+  renderChampionExplorer();
 }
 
 function optionList(items, selected) {
@@ -212,7 +235,7 @@ function renderExplorerSearchResults() {
   const query = explorerSearch.value.trim().toLowerCase();
 
   const matches = champions
-    .filter((champion) => (activeExplorerClass === "All" || getChampionClasses(champion).includes(activeExplorerClass))
+    .filter((champion) => championMatchesClassFilters(champion)
       && (!query || championMatchesQuery(champion, query)))
     .sort((a, b) => {
       const aStarts = a.name.toLowerCase().startsWith(query) ? 0 : 1;
@@ -224,7 +247,7 @@ function renderExplorerSearchResults() {
     ? matches.map((champion) => `
         <button type="button" class="${activeExplorerChampion === champion.name ? "is-selected" : ""}" data-explorer-champion="${escapeHtml(champion.name)}" aria-pressed="${activeExplorerChampion === champion.name}">
           ${getChampionIconMarkup(champion, "small")}
-          <span><strong>${escapeHtml(champion.name)}</strong><small>${escapeHtml(getChampionClasses(champion).join(" / "))} &middot; ${escapeHtml(champion.roles.join(" / "))}</small></span>
+          <span><strong>${escapeHtml(champion.name)}</strong><small>${escapeHtml(getChampionTypes(champion).join(" / ") || getChampionClasses(champion).filter(name => championClasses.includes(name)).join(" / "))} &middot; ${escapeHtml(champion.roles.join(" / "))}</small></span>
         </button>
       `).join("")
     : `<p class="empty-state">No champions match these filters.</p>`;
@@ -282,7 +305,8 @@ function renderChampionExplorer() {
     </div>
 
     <div class="explorer-profile-facts">
-      <div><span>Classes</span><strong>${escapeHtml(getChampionClasses(champion).join(" / "))}</strong></div>
+      <div><span>Classes</span><strong>${escapeHtml(getChampionClasses(champion).filter(name => championClasses.includes(name)).map(name => championClassDefinitions[name].label).join(" / "))}</strong></div>
+      <div><span>Playstyle types</span><strong>${escapeHtml(getChampionTypes(champion).map(type => championTypeDefinitions[type]?.label || type).join(" / "))}</strong></div>
       <div><span>Patch tier model</span><strong>${escapeHtml(tierEval.tier.label)} as ${escapeHtml(evalRole)} (${tierEval.score}/100)</strong></div>
       <div><span>Role fit</span><strong>${escapeHtml(tierEval.roleFit.label)}${tierEval.roleFit.offRole ? ` for ${escapeHtml(evalRole)}` : ""}</strong></div>
       <div><span>Power curve</span><strong>${escapeHtml(champion.profile?.powerCurve || "Most reliable in the mid game")}</strong></div>

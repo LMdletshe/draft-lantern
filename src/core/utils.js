@@ -1,10 +1,19 @@
+function getChampionTypes(champion) {
+  if (!champion) return [];
+  return Object.entries(championClassAssignments).filter(([, names]) => names.includes(champion.name)).map(([type]) => type);
+}
+
 function getChampionClasses(champion) {
   if (!champion) return [];
   const classes = (champion.official?.tags || []).map(tag => riotClassLabels[tag]).filter(Boolean);
-  for (const [className, names] of Object.entries(championClassRefinements)) {
-    if (names.includes(champion.name)) classes.push(className);
-  }
-  return classes.length ? uniqueList(classes) : ["Specialist"];
+  for (const type of getChampionTypes(champion)) classes.push(type, championTypeDefinitions[type]?.parent);
+  const labels = uniqueList(classes);
+  return labels.length ? uniqueList([...labels, ...labels.flatMap(label => championClassAliases[label] || [])]) : ["Specialist"];
+}
+
+function championMatchesClassFilters(champion, className = activeExplorerClass, type = activeExplorerSubclass) {
+  const classes = getChampionClasses(champion);
+  return (className === "All" || classes.includes(className)) && (type === "All" || classes.includes(type));
 }
 
 function escapeHtml(value) {

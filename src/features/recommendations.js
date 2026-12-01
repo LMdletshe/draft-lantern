@@ -123,8 +123,16 @@ function getRecommendationsForTeam(team, role, excludedNames = new Set(), option
     .slice(0, limit);
 }
 
-let synergySuggestionsExpanded = false;
+let synergySuggestionLimit = 3;
+let synergySuggestionsAvailable = 0;
 let synergySuggestionContext = "";
+
+function expandSynergySuggestions() {
+  if (synergySuggestionLimit < 6) synergySuggestionLimit = 6;
+  else if (synergySuggestionLimit < synergySuggestionsAvailable) synergySuggestionLimit = synergySuggestionsAvailable;
+  else synergySuggestionLimit = 3;
+  renderRecommendations();
+}
 
 function renderRecommendations() {
   if (!recommendRole) return;
@@ -137,18 +145,20 @@ function renderRecommendations() {
   const team = roles.filter((slot) => slot !== role && roleState[slot])
     .map((slot) => getChampion(roleState[slot])).filter(Boolean);
   const goalId = recommendGoal?.value || "balanced";
-  const context = JSON.stringify([role, goalId, roles.map((slot) => roleState[slot])]);
-  if (context !== synergySuggestionContext) synergySuggestionsExpanded = false;
+  const context = JSON.stringify([role, goalId, roles.map((slot) => roleState[slot]), riotData.status, riotData.version, riotData.detailedChampions]);
+  if (context !== synergySuggestionContext) synergySuggestionLimit = 3;
   synergySuggestionContext = context;
   const qualified = getResearchedTeamRecommendations(team, role, {
     goalId, excludedNames: new Set(selectedChampions().map((champion) => champion.name))
   });
-  const picks = qualified.slice(0, synergySuggestionsExpanded ? 6 : 3);
+  synergySuggestionsAvailable = qualified.length;
+  const picks = qualified.slice(0, synergySuggestionLimit);
   const coverage = getTeamSynergyCoverage();
   teamSynergyCoverage.textContent = `Reviewed partners for ${coverage.championsCovered}/${coverage.championsTotal} champions and ${coverage.rolesCovered}/${coverage.rolesTotal} supported champion roles · ${coverage.pairs} usable pairs. This does not cover every possible pair or guarantee a pick for every open role.`;
   recommendMore.hidden = qualified.length <= 3;
-  recommendMore.setAttribute("aria-expanded", String(synergySuggestionsExpanded));
-  recommendMore.textContent = synergySuggestionsExpanded ? "Show top three picks" : "Show up to six picks";
+  recommendMore.setAttribute("aria-expanded", String(synergySuggestionLimit > 3));
+  recommendMore.textContent = synergySuggestionLimit < 6 ? "Show up to six reviewed picks"
+    : synergySuggestionLimit < qualified.length ? `Show all ${qualified.length} reviewed picks` : "Show top three picks";
   recommendationStatus.textContent = !team.length
     ? "Add a champion in another role first to find researched partners."
     : !qualified.length

@@ -19,9 +19,9 @@ Draft Lantern brings champion exploration, five-role team building, researched s
 ## What the app includes
 
 - **Tier List** as the first tab, with All, Top, Jungle, Mid, ADC, and Support filters and labeled off-role picks. Its S–D tiers estimate champion and role fit.
-- **Champion Explorer** with roster search and class filters for tanks, duelists, bruisers, mages, marksmen, assassins, enchanters, and utility champions. Champions can have several classes.
+- **Champion Explorer** with seven broad class filters and eleven playstyle subtypes, including Juggernaut, Diver, Enchanter, Catcher, Vanguard, Warden, Assassin, Skirmisher / Duelist, Burst Mage, Battlemage and Artillery Mage. Marksman and Specialist are standalone types. A class guide explains the labels and links the sources.
 - **Team Builder** for five-role drafts, team balance, composition risks, game plans, and next-pick ideas. Select your champions, choose a comp style, and use **Build squad** to fill the remaining roles from adapted comp templates and usable reviewed pairs.
-- **Team synergy suggestions** with three researched options by default and an option to expand to six when enough reviewed pairings qualify. The library describes ability interactions and limitations. Its pair research is tactical analysis, not measured duo win rates.
+- **Team synergy suggestions** with three researched options by default, then six or all qualifying partners. The library has 311 reviewed pairs, including 116 additions reviewed against Riot Data Dragon 16.23.1 on 2026-12-01. Each plan links its component abilities, execution and limits. Its pair research is tactical analysis, not measured duo win rates.
 - **Matchup research** with up to six stat-supported picks when the evidence qualifies. Lanes with fewer qualifying picks show a shorter list. Conditional ability interactions appear separately and do not fill the outcome-based shortlist.
 - **Short matchup explanations** show why an ability helps, how to use it, and one watch-out. Expand the full plan, evidence, or rune panel for the complete research.
 - **Matchup rune plans** for researched directed pairings, including rune choices, reasoning, and validation against the loaded rune catalogue. These are authored tactical plans, not statistically proven optimal pages.
@@ -36,7 +36,7 @@ Draft Lantern combines Riot’s public Data Dragon roster and champion ability d
 
 Squad building preserves locked champions and adapts the selected Premade Comps style, its variations, and role swaps. It weighs reviewed ability links alongside the template's role needs and modeled team balance. Each squad shows its reviewed connections and labels other contributions as template roles. Loading a squad fills the open roles while keeping the original core locked. Individual next-pick suggestions continue to require a usable reviewed pairing.
 
-Champion class filters map Riot's broad classes into familiar labels, including Fighter as Bruiser. Authored Duelist and Enchanter refinements allow more specific browsing. These labels can overlap. The damage-mix model treats Locke as mixed damage to account for Silver Stake's magic on-hit damage alongside his attacks.
+Champion class filters combine Riot's broad tags with published playstyle terminology and reviewed assignments for all 173 champions. Fighter / Bruiser and Skirmisher / Duelist retain familiar names. Champions can appear in several groups. The refined hierarchy is a browsing aid with its own source guide, rather than a live official Riot class registry. See [champion classes](docs/champion-classes.md) for the taxonomy and review method. The damage-mix model treats Locke as mixed damage to account for Silver Stake's magic on-hit damage alongside his attacks.
 
 Matchup recommendations depend on the available outcome evidence. The published all-ranks snapshot dated 2026-11-05 contains 23 qualifying pairings across 21 of 263 supported enemy lanes. A pairing must pass sample, patch, effect, and evidence checks to appear in the stat-supported shortlist. This is a limited snapshot of game-result associations. It does not establish that a pick is a hard counter or predict an individual lane result.
 
@@ -67,6 +67,14 @@ This generates the site in `dist/`. For local recommendation checks:
 ```bash
 node --test tests/*.test.cjs
 ```
+
+To validate synergy source text and regenerate the partner coverage report:
+
+```bash
+node scripts/check-team-synergy.cjs --live --write-audit
+```
+
+See [the synergy research standard](docs/TEAM_SYNERGY_RESEARCH.md) and [the December source review](docs/research/synergies-2026-12-01.md) for the reviewed additions and their ability references.
 
 To check matchup coverage against the current Riot roster and rune catalogue:
 

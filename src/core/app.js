@@ -61,10 +61,7 @@ recommendGoal.addEventListener("change", () => {
   renderRecommendations();
   renderDraftWarnings();
 });
-recommendMore.addEventListener("click", () => {
-  synergySuggestionsExpanded = !synergySuggestionsExpanded;
-  renderRecommendations();
-});
+recommendMore.addEventListener("click", expandSynergySuggestions);
 allowOffRolePicks.addEventListener("change", renderAll);
 
 favoriteRole.addEventListener("change", populateFavoriteControls);
@@ -124,8 +121,9 @@ explorerSearch.addEventListener("input", renderExplorerSearchResults);
 explorerSearch.addEventListener("keydown", (event) => {
   if (event.key !== "Enter") return;
   const query = explorerSearch.value.trim().toLowerCase();
-  const exact = champions.find((champion) => champion.name.toLowerCase() === query);
-  const firstMatch = exact || champions.find((champion) => champion.name.toLowerCase().startsWith(query));
+  const available = champions.filter(champion => championMatchesClassFilters(champion));
+  const exact = available.find(champion => champion.name.toLowerCase() === query);
+  const firstMatch = exact || available.find(champion => champion.name.toLowerCase().startsWith(query));
   if (firstMatch) selectExplorerChampion(firstMatch.name);
 });
 explorerRole.addEventListener("change", renderChampionExplorer);
@@ -138,12 +136,11 @@ tierRoleTabs.addEventListener("click", event => {
 });
 explorerClassTabs.addEventListener("click", event => {
   const button = event.target.closest("[data-champion-class]");
-  if (!button) return;
-  activeExplorerClass = button.dataset.championClass;
-  explorerSearch.value = "";
-  const first = champions.find(champion => activeExplorerClass === "All" || getChampionClasses(champion).includes(activeExplorerClass));
-  if (first && !getChampionClasses(getChampion(activeExplorerChampion)).includes(activeExplorerClass) && activeExplorerClass !== "All") activeExplorerChampion = first.name;
-  renderChampionExplorer();
+  if (button) setExplorerClassFilters(button.dataset.championClass);
+});
+explorerTypeTabs.addEventListener("click", event => {
+  const button = event.target.closest("[data-champion-type]");
+  if (button) setExplorerClassFilters(activeExplorerClass, button.dataset.championType);
 });
 favoriteStyle.addEventListener("change", () => {
   const style = squadStyleProfiles[favoriteStyle.value];
@@ -161,6 +158,7 @@ tierList.addEventListener("click", (event) => {
   const button = event.target.closest("[data-tier-champion]");
   if (!button) return;
   activeExplorerClass = "All";
+  activeExplorerSubclass = "All";
   selectExplorerChampion(button.dataset.tierChampion);
   switchView("championExplorerView");
 });

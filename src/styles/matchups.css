@@ -940,8 +940,60 @@
 }
 
 
-#explorerClassTabs {
+.class-filter-section {
+  display: grid;
+  gap: 8px;
   margin-top: 16px;
+}
+
+.class-filter-section[hidden] {
+  display: none;
+}
+
+.class-guide {
+  margin: 12px 0 20px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0 14px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.class-guide > summary {
+  padding: 14px 0;
+  cursor: pointer;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.class-guide > summary:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.class-guide p, .class-guide dd {
+  color: var(--muted);
+}
+
+.class-guide a {
+  color: var(--blue);
+  text-underline-offset: 3px;
+}
+
+.class-guide-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+  gap: 14px 20px;
+  margin: 18px 0;
+}
+
+.class-guide-list dt {
+  font-weight: 700;
+}
+
+.class-guide-list dd {
+  margin: 4px 0 0;
 }
 
 .explorer-search-results {

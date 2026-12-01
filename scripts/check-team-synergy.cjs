@@ -56,14 +56,16 @@ async function run() {
   if (process.argv.includes('--write-audit')) {
     const lines = ['# Team synergy coverage audit','',`Reviewed ${source.date}, Riot Data Dragon ${source.patch}.`,
       '',`${coverage.championsCovered}/${coverage.championsTotal} champions and ${coverage.rolesCovered}/${coverage.rolesTotal} supported champion-role combinations have at least one usable partner in another role. ${coverage.pairs} reviewed pairs; ${result.abilities} referenced abilities.`,
-      '', 'This is coverage of researched tactical options, not every possible pair, three picks in every open role, or measured win-rate superiority. An entry below names a partner and their compatible native role for each supported role of the anchor champion.',
-      '', '| Champion | Supported role → example partner (different role) |','|---|---|'];
+      '', 'Counts show distinct usable partners who can occupy a different native role from the anchor. Up to three examples are listed per anchor role. This does not guarantee choices for every open role or establish measured win-rate superiority.',
+      '', '| Champion | Supported role → partner count and examples |','|---|---|'];
     for (const champion of [...api.champions].sort((a,b)=>a.name.localeCompare(b.name))) {
       const options = champion.roles.map(role=>{
-        const rule = source.rules.find(rule=>rule.champions.includes(champion.name) && api.inspectSynergyRule(rule).usable
-          && api.getChampion(rule.champions.find(name=>name!==champion.name)).roles.some(partnerRole=>partnerRole!==role));
-        const partner = api.getChampion(rule.champions.find(name=>name!==champion.name));
-        return `${role} → ${partner.name} (${partner.roles.find(partnerRole=>partnerRole!==role)})`;
+        const partnerNames = new Set(source.rules.filter(rule=>rule.champions.includes(champion.name) && api.inspectSynergyRule(rule).usable)
+          .map(rule=>rule.champions.find(name=>name!==champion.name)));
+        const partners = [...partnerNames].map(api.getChampion)
+          .filter(partner=>partner.roles.some(partnerRole=>partnerRole!==role)).sort((a,b)=>a.name.localeCompare(b.name));
+        const examples = partners.slice(0,3).map(partner=>`${partner.name} (${partner.roles.find(partnerRole=>partnerRole!==role)})`);
+        return `${role} → ${partners.length} partners: ${examples.join(', ')}`;
       });
       lines.push(`| ${champion.name} | ${options.join('; ')} |`);
     }

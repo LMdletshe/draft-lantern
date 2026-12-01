@@ -1,183 +1,183 @@
 # Team synergy coverage audit
 
-Reviewed 2026-10-24, Riot Data Dragon 16.21.1.
+Reviewed 2026-12-01, Riot Data Dragon 16.23.1.
 
-173/173 champions and 263/263 supported champion-role combinations have at least one usable partner in another role. 195 reviewed pairs; 239 referenced abilities.
+173/173 champions and 263/263 supported champion-role combinations have at least one usable partner in another role. 311 reviewed pairs; 306 referenced abilities.
 
-This is coverage of researched tactical options, not every possible pair, three picks in every open role, or measured win-rate superiority. An entry below names a partner and their compatible native role for each supported role of the anchor champion.
+Counts show distinct usable partners who can occupy a different native role from the anchor. Up to three examples are listed per anchor role. This does not guarantee choices for every open role or establish measured win-rate superiority.
 
-| Champion | Supported role → example partner (different role) |
+| Champion | Supported role → partner count and examples |
 |---|---|
-| Aatrox | Top → Ivern (Jungle) |
-| Ahri | Mid → Elise (Jungle) |
-| Akali | Mid → Galio (Support); Top → Galio (Mid) |
-| Akshan | Mid → Pantheon (Top); Top → Pantheon (Support) |
-| Alistar | Support → Yasuo (Mid) |
-| Ambessa | Top → Orianna (Mid) |
-| Amumu | Jungle → Miss Fortune (ADC); Support → Miss Fortune (ADC) |
-| Anivia | Mid → Poppy (Top) |
-| Annie | Mid → Miss Fortune (ADC); Support → Miss Fortune (ADC) |
-| Aphelios | ADC → Thresh (Support) |
-| Ashe | ADC → Xerath (Support); Support → Miss Fortune (ADC) |
-| Aurelion Sol | Mid → Jarvan IV (Jungle) |
-| Aurora | Mid → Rumble (Top); Top → Rumble (Mid) |
-| Azir | Mid → Yasuo (Top) |
-| Bard | Support → Caitlyn (ADC) |
-| Bel'Veth | Jungle → Yasuo (Mid) |
-| Blitzcrank | Support → Kai'Sa (ADC) |
-| Brand | Support → Jarvan IV (Jungle); Mid → Jarvan IV (Jungle); Jungle → Jarvan IV (Top) |
-| Braum | Support → Yasuo (Mid) |
-| Briar | Jungle → Orianna (Mid) |
-| Caitlyn | ADC → Lux (Support) |
-| Camille | Top → Sejuani (Jungle); Support → Sejuani (Jungle) |
-| Cassiopeia | Mid → Singed (Top); Top → Teemo (Support) |
-| Cho'Gath | Top → Kai'Sa (ADC); Mid → Kai'Sa (ADC) |
-| Corki | Mid → Leona (Support); ADC → Leona (Support) |
-| Darius | Top → Sejuani (Jungle) |
-| Diana | Jungle → Orianna (Mid); Mid → Amumu (Jungle) |
-| Dr. Mundo | Top → Sivir (ADC) |
-| Draven | ADC → Nami (Support) |
-| Ekko | Jungle → Lissandra (Mid); Mid → Nautilus (Support) |
-| Elise | Jungle → Ahri (Mid) |
-| Evelynn | Jungle → Morgana (Support) |
-| Ezreal | ADC → Karma (Support) |
-| Fiddlesticks | Jungle → Amumu (Support); Support → Amumu (Jungle) |
-| Fiora | Top → Taric (Support) |
-| Fizz | Mid → Galio (Support) |
-| Galio | Mid → Camille (Top); Support → Camille (Top) |
-| Gangplank | Top → Jarvan IV (Jungle) |
-| Garen | Top → Sivir (ADC) |
-| Gnar | Top → Kai'Sa (ADC) |
-| Gragas | Top → Yasuo (Mid); Jungle → Yasuo (Mid); Support → Yasuo (Mid) |
-| Graves | Jungle → Twisted Fate (Mid) |
-| Gwen | Top → Taric (Support); Jungle → Taric (Support) |
-| Hecarim | Jungle → Zilean (Support) |
-| Heimerdinger | Mid → Maokai (Support); Support → Maokai (Jungle); Top → Maokai (Support) |
-| Hwei | Mid → Jarvan IV (Jungle); Support → Jarvan IV (Jungle) |
-| Illaoi | Top → Jarvan IV (Jungle) |
-| Irelia | Top → Sejuani (Jungle); Mid → Sejuani (Jungle) |
-| Ivern | Jungle → Aatrox (Top) |
-| Janna | Support → Jinx (ADC) |
-| Jarvan IV | Jungle → Yasuo (Mid); Top → Yasuo (Mid) |
-| Jax | Top → Sejuani (Jungle); Jungle → Sejuani (Top) |
-| Jayce | Top → Karma (Support); Mid → Karma (Support) |
-| Jhin | ADC → Ashe (Support) |
-| Jinx | ADC → Lulu (Support) |
-| K'Sante | Top → Kai'Sa (ADC) |
-| Kai'Sa | ADC → Blitzcrank (Support) |
-| Kalista | ADC → Nautilus (Support) |
-| Karma | Support → Ezreal (ADC); Mid → Ezreal (ADC) |
-| Karthus | Jungle → Amumu (Support); Mid → Amumu (Jungle) |
-| Kassadin | Mid → Maokai (Support) |
-| Katarina | Mid → Amumu (Jungle) |
-| Kayle | Top → Lulu (Support); Mid → Lulu (Support) |
-| Kayn | Jungle → Orianna (Mid) |
-| Kennen | Top → Jarvan IV (Jungle); Mid → Jarvan IV (Jungle) |
-| Kha'Zix | Jungle → Zilean (Support) |
-| Kindred | Jungle → Taric (Support) |
-| Kled | Top → Galio (Mid) |
-| Kog'Maw | ADC → Lulu (Support) |
-| LeBlanc | Mid → Lee Sin (Jungle) |
-| Lee Sin | Jungle → Yasuo (Mid) |
-| Leona | Support → Miss Fortune (ADC) |
-| Lillia | Jungle → Orianna (Mid); Top → Orianna (Mid) |
-| Lissandra | Mid → Ekko (Jungle) |
-| Locke | Mid → Lulu (Support); Jungle → Lulu (Support) |
-| Lucian | ADC → Nami (Support); Mid → Nami (Support) |
-| Lulu | Support → Jinx (ADC) |
-| Lux | Support → Caitlyn (ADC); Mid → Caitlyn (ADC) |
-| Malphite | Top → Yasuo (Mid); Support → Yasuo (Mid) |
-| Malzahar | Mid → Nidalee (Jungle) |
-| Maokai | Support → Kai'Sa (ADC); Jungle → Kai'Sa (ADC); Top → Kai'Sa (ADC) |
-| Master Yi | Jungle → Taric (Support) |
-| Mel | Mid → Nidalee (Jungle); Support → Nidalee (Jungle) |
-| Milio | Support → Jinx (ADC) |
-| Miss Fortune | ADC → Amumu (Jungle) |
-| Mordekaiser | Top → Jarvan IV (Jungle); Jungle → Jarvan IV (Top) |
-| Morgana | Support → Caitlyn (ADC); Mid → Caitlyn (ADC); Jungle → Caitlyn (ADC) |
-| Naafiri | Mid → Shen (Top) |
-| Nami | Support → Yasuo (Mid) |
-| Nasus | Top → Sivir (ADC) |
-| Nautilus | Support → Yasuo (Mid); Jungle → Yasuo (Mid) |
-| Neeko | Mid → Yasuo (Top); Support → Yasuo (Mid) |
-| Nidalee | Jungle → Malzahar (Mid) |
-| Nilah | ADC → Nami (Support) |
-| Nocturne | Jungle → Orianna (Mid) |
-| Nunu & Willump | Jungle → Anivia (Mid) |
-| Olaf | Top → Karma (Support); Jungle → Karma (Support) |
-| Orianna | Mid → Malphite (Top) |
-| Ornn | Top → Yasuo (Mid) |
-| Pantheon | Top → Kai'Sa (ADC); Support → Kai'Sa (ADC); Mid → Kai'Sa (ADC) |
-| Poppy | Top → Anivia (Mid); Jungle → Anivia (Mid); Support → Anivia (Mid) |
-| Pyke | Support → Zilean (Mid) |
-| Qiyana | Mid → Jarvan IV (Jungle); Jungle → Jarvan IV (Top) |
-| Quinn | Top → Twisted Fate (Mid) |
-| Rakan | Support → Yasuo (Mid) |
-| Rammus | Jungle → Kai'Sa (ADC) |
-| Rek'Sai | Jungle → Yasuo (Mid) |
-| Rell | Support → Yasuo (Mid); Jungle → Yasuo (Mid) |
-| Renata Glasc | Support → Jinx (ADC) |
-| Renekton | Top → Sejuani (Jungle) |
-| Rengar | Jungle → Shen (Top); Top → Shen (Support) |
-| Riven | Top → Taric (Support) |
-| Rumble | Top → Jarvan IV (Jungle); Mid → Jarvan IV (Jungle) |
-| Ryze | Mid → Vi (Jungle); Top → Vi (Jungle) |
-| Samira | ADC → Alistar (Support) |
-| Sejuani | Jungle → Darius (Top); Top → Jax (Jungle) |
-| Senna | Support → Tahm Kench (Top); ADC → Tahm Kench (Support) |
-| Seraphine | Support → Miss Fortune (ADC); Mid → Miss Fortune (ADC); ADC → Ashe (Support) |
-| Sett | Top → Kai'Sa (ADC); Support → Kai'Sa (ADC) |
-| Shaco | Jungle → Lux (Support); Support → Lux (Mid) |
-| Shen | Top → Camille (Support); Support → Camille (Top) |
-| Shyvana | Jungle → Orianna (Mid); Top → Orianna (Mid) |
-| Singed | Top → Cassiopeia (Mid) |
-| Sion | Top → Yasuo (Mid) |
-| Sivir | ADC → Dr. Mundo (Top) |
-| Skarner | Jungle → Kai'Sa (ADC); Top → Kai'Sa (ADC) |
-| Smolder | ADC → Nami (Support); Mid → Nami (Support) |
-| Sona | Support → Miss Fortune (ADC) |
-| Soraka | Support → Nilah (ADC) |
-| Swain | Support → Jarvan IV (Jungle); Mid → Jarvan IV (Jungle) |
-| Sylas | Mid → Sejuani (Jungle); Top → Sejuani (Jungle) |
-| Syndra | Mid → Elise (Jungle) |
-| Tahm Kench | Support → Senna (ADC); Top → Senna (Support) |
-| Taliyah | Mid → Pantheon (Top); Jungle → Pantheon (Top) |
-| Talon | Mid → Shen (Top); Jungle → Shen (Top) |
-| Taric | Support → Nilah (ADC) |
-| Teemo | Top → Cassiopeia (Mid); Support → Cassiopeia (Mid) |
-| Thresh | Support → Jinx (ADC) |
-| Tristana | ADC → Braum (Support); Mid → Braum (Support) |
-| Trundle | Top → Poppy (Jungle); Jungle → Poppy (Top) |
-| Tryndamere | Top → Sejuani (Jungle) |
-| Twisted Fate | Mid → Graves (Jungle); Top → Graves (Jungle) |
-| Twitch | ADC → Lulu (Support); Support → Nidalee (Jungle) |
-| Udyr | Jungle → Zilean (Support); Top → Zilean (Support) |
-| Urgot | Top → Kai'Sa (ADC) |
-| Varus | ADC → Ashe (Support) |
-| Vayne | ADC → Lulu (Support); Top → Lulu (Support) |
-| Veigar | Mid → Blitzcrank (Support); Support → Caitlyn (ADC) |
-| Vel'Koz | Support → Morgana (Mid); Mid → Morgana (Support) |
-| Vex | Mid → Leona (Support) |
-| Vi | Jungle → Yasuo (Mid) |
-| Viego | Jungle → Lissandra (Mid) |
-| Viktor | Mid → Jarvan IV (Jungle) |
-| Vladimir | Mid → Karthus (Jungle); Top → Karthus (Jungle) |
-| Volibear | Top → Kai'Sa (ADC); Jungle → Kai'Sa (ADC) |
-| Warwick | Jungle → Zilean (Support); Top → Zilean (Support) |
-| Wukong | Top → Yasuo (Mid); Jungle → Yasuo (Mid) |
-| Xayah | ADC → Rakan (Support) |
-| Xerath | Support → Ashe (ADC); Mid → Ashe (ADC) |
-| Xin Zhao | Jungle → Yasuo (Mid) |
-| Yasuo | Mid → Malphite (Top); Top → Malphite (Support); ADC → Malphite (Top) |
-| Yone | Mid → Sejuani (Jungle); Top → Sejuani (Jungle) |
-| Yorick | Top → Taliyah (Mid) |
-| Yunara | ADC → Lulu (Support) |
-| Yuumi | Support → Sivir (ADC) |
-| Zaahen | Top → Yasuo (Mid); Jungle → Yasuo (Mid) |
-| Zac | Jungle → Yasuo (Mid); Top → Yasuo (Mid); Support → Yasuo (Mid) |
-| Zed | Mid → Shen (Top) |
-| Zeri | ADC → Lulu (Support) |
-| Ziggs | ADC → Leona (Support); Mid → Leona (Support) |
-| Zilean | Support → Hecarim (Jungle); Mid → Hecarim (Jungle) |
-| Zoe | Mid → Nidalee (Jungle) |
-| Zyra | Support → Jhin (ADC) |
+| Aatrox | Top → 1 partners: Ivern (Jungle) |
+| Ahri | Mid → 1 partners: Elise (Jungle) |
+| Akali | Mid → 1 partners: Galio (Support); Top → 1 partners: Galio (Mid) |
+| Akshan | Mid → 1 partners: Pantheon (Top); Top → 1 partners: Pantheon (Support) |
+| Alistar | Support → 5 partners: Kai'Sa (ADC), Kalista (ADC), Orianna (Mid) |
+| Ambessa | Top → 2 partners: Orianna (Mid), Sejuani (Jungle) |
+| Amumu | Jungle → 15 partners: Anivia (Mid), Brand (Support), Cassiopeia (Mid); Support → 14 partners: Anivia (Mid), Brand (Mid), Cassiopeia (Mid) |
+| Anivia | Mid → 3 partners: Amumu (Jungle), Nunu & Willump (Jungle), Poppy (Top) |
+| Annie | Mid → 1 partners: Miss Fortune (ADC); Support → 1 partners: Miss Fortune (ADC) |
+| Aphelios | ADC → 4 partners: Braum (Support), Lulu (Support), Milio (Support) |
+| Ashe | ADC → 4 partners: Lulu (Support), Milio (Support), Seraphine (Support); Support → 6 partners: Jhin (ADC), Kai'Sa (ADC), Miss Fortune (ADC) |
+| Aurelion Sol | Mid → 1 partners: Jarvan IV (Jungle) |
+| Aurora | Mid → 1 partners: Rumble (Top); Top → 1 partners: Rumble (Mid) |
+| Azir | Mid → 1 partners: Yasuo (Top) |
+| Bard | Support → 1 partners: Caitlyn (ADC) |
+| Bel'Veth | Jungle → 1 partners: Yasuo (Mid) |
+| Blitzcrank | Support → 2 partners: Kai'Sa (ADC), Veigar (Mid) |
+| Brand | Support → 2 partners: Amumu (Jungle), Jarvan IV (Jungle); Mid → 2 partners: Amumu (Jungle), Jarvan IV (Jungle); Jungle → 2 partners: Amumu (Support), Jarvan IV (Top) |
+| Braum | Support → 8 partners: Aphelios (ADC), Jinx (ADC), Kalista (ADC) |
+| Briar | Jungle → 2 partners: Orianna (Mid), Shen (Top) |
+| Caitlyn | ADC → 9 partners: Bard (Support), Leona (Support), Lux (Support) |
+| Camille | Top → 4 partners: Galio (Mid), Orianna (Mid), Sejuani (Jungle); Support → 4 partners: Galio (Mid), Orianna (Mid), Sejuani (Jungle) |
+| Cassiopeia | Mid → 3 partners: Amumu (Jungle), Singed (Top), Teemo (Top); Top → 2 partners: Amumu (Jungle), Teemo (Support) |
+| Cho'Gath | Top → 2 partners: Kai'Sa (ADC), Yasuo (Mid); Mid → 2 partners: Kai'Sa (ADC), Yasuo (Top) |
+| Corki | Mid → 1 partners: Leona (Support); ADC → 1 partners: Leona (Support) |
+| Darius | Top → 4 partners: Ivern (Jungle), Renata Glasc (Support), Sejuani (Jungle) |
+| Diana | Jungle → 4 partners: Amumu (Support), Galio (Mid), Orianna (Mid); Mid → 3 partners: Amumu (Jungle), Galio (Support), Vladimir (Top) |
+| Dr. Mundo | Top → 1 partners: Sivir (ADC) |
+| Draven | ADC → 2 partners: Milio (Support), Nami (Support) |
+| Ekko | Jungle → 2 partners: Lissandra (Mid), Nautilus (Support); Mid → 1 partners: Nautilus (Support) |
+| Elise | Jungle → 2 partners: Ahri (Mid), Syndra (Mid) |
+| Evelynn | Jungle → 1 partners: Morgana (Support) |
+| Ezreal | ADC → 1 partners: Karma (Support) |
+| Fiddlesticks | Jungle → 1 partners: Amumu (Support); Support → 1 partners: Amumu (Jungle) |
+| Fiora | Top → 2 partners: Ivern (Jungle), Taric (Support) |
+| Fizz | Mid → 1 partners: Galio (Support) |
+| Galio | Mid → 11 partners: Akali (Top), Camille (Top), Diana (Jungle); Support → 11 partners: Akali (Mid), Camille (Top), Diana (Jungle) |
+| Gangplank | Top → 1 partners: Jarvan IV (Jungle) |
+| Garen | Top → 4 partners: Ivern (Jungle), Orianna (Mid), Sivir (ADC) |
+| Gnar | Top → 1 partners: Kai'Sa (ADC) |
+| Gragas | Top → 1 partners: Yasuo (Mid); Jungle → 1 partners: Yasuo (Mid); Support → 1 partners: Yasuo (Mid) |
+| Graves | Jungle → 1 partners: Twisted Fate (Mid) |
+| Gwen | Top → 1 partners: Taric (Support); Jungle → 1 partners: Taric (Support) |
+| Hecarim | Jungle → 2 partners: Orianna (Mid), Zilean (Support) |
+| Heimerdinger | Mid → 2 partners: Maokai (Support), Zyra (Support); Support → 1 partners: Maokai (Jungle); Top → 2 partners: Maokai (Support), Zyra (Support) |
+| Hwei | Mid → 1 partners: Jarvan IV (Jungle); Support → 1 partners: Jarvan IV (Jungle) |
+| Illaoi | Top → 1 partners: Jarvan IV (Jungle) |
+| Irelia | Top → 2 partners: Nami (Support), Sejuani (Jungle); Mid → 2 partners: Nami (Support), Sejuani (Jungle) |
+| Ivern | Jungle → 9 partners: Aatrox (Top), Darius (Top), Fiora (Top) |
+| Janna | Support → 4 partners: Jinx (ADC), Locke (Mid), Lucian (ADC) |
+| Jarvan IV | Jungle → 17 partners: Aurelion Sol (Mid), Brand (Support), Galio (Mid); Top → 15 partners: Aurelion Sol (Mid), Brand (Support), Galio (Mid) |
+| Jax | Top → 2 partners: Lulu (Support), Sejuani (Jungle); Jungle → 2 partners: Lulu (Support), Sejuani (Top) |
+| Jayce | Top → 1 partners: Karma (Support); Mid → 1 partners: Karma (Support) |
+| Jhin | ADC → 7 partners: Ashe (Support), Lux (Support), Morgana (Support) |
+| Jinx | ADC → 13 partners: Braum (Support), Ivern (Jungle), Janna (Support) |
+| K'Sante | Top → 1 partners: Kai'Sa (ADC) |
+| Kai'Sa | ADC → 20 partners: Alistar (Support), Amumu (Jungle), Ashe (Support) |
+| Kalista | ADC → 6 partners: Alistar (Support), Braum (Support), Leona (Support) |
+| Karma | Support → 5 partners: Ezreal (ADC), Jayce (Top), Lucian (ADC); Mid → 5 partners: Ezreal (ADC), Jayce (Top), Lucian (ADC) |
+| Karthus | Jungle → 2 partners: Amumu (Support), Vladimir (Mid); Mid → 2 partners: Amumu (Jungle), Vladimir (Top) |
+| Kassadin | Mid → 2 partners: Maokai (Support), Nautilus (Support) |
+| Katarina | Mid → 1 partners: Amumu (Jungle) |
+| Kayle | Top → 1 partners: Lulu (Support); Mid → 1 partners: Lulu (Support) |
+| Kayn | Jungle → 1 partners: Orianna (Mid) |
+| Kennen | Top → 3 partners: Jarvan IV (Jungle), Miss Fortune (ADC), Vladimir (Mid); Mid → 3 partners: Jarvan IV (Jungle), Miss Fortune (ADC), Vladimir (Top) |
+| Kha'Zix | Jungle → 1 partners: Zilean (Support) |
+| Kindred | Jungle → 2 partners: Lulu (Support), Taric (Support) |
+| Kled | Top → 1 partners: Galio (Mid) |
+| Kog'Maw | ADC → 2 partners: Lulu (Support), Milio (Support) |
+| LeBlanc | Mid → 1 partners: Lee Sin (Jungle) |
+| Lee Sin | Jungle → 2 partners: LeBlanc (Mid), Yasuo (Mid) |
+| Leona | Support → 12 partners: Caitlyn (ADC), Corki (Mid), Jinx (ADC) |
+| Lillia | Jungle → 1 partners: Orianna (Mid); Top → 1 partners: Orianna (Mid) |
+| Lissandra | Mid → 3 partners: Ekko (Jungle), Miss Fortune (ADC), Viego (Jungle) |
+| Locke | Mid → 16 partners: Braum (Support), Galio (Support), Ivern (Jungle); Jungle → 15 partners: Braum (Support), Galio (Mid), Janna (Support) |
+| Lucian | ADC → 8 partners: Janna (Support), Karma (Support), Leona (Support); Mid → 8 partners: Janna (Support), Karma (Support), Leona (Support) |
+| Lulu | Support → 16 partners: Aphelios (ADC), Ashe (ADC), Jax (Top) |
+| Lux | Support → 4 partners: Caitlyn (ADC), Jhin (ADC), Seraphine (Mid); Mid → 4 partners: Caitlyn (ADC), Jhin (ADC), Seraphine (Support) |
+| Malphite | Top → 4 partners: Galio (Mid), Miss Fortune (ADC), Orianna (Mid); Support → 4 partners: Galio (Mid), Miss Fortune (ADC), Orianna (Mid) |
+| Malzahar | Mid → 2 partners: Amumu (Jungle), Nidalee (Jungle) |
+| Maokai | Support → 4 partners: Heimerdinger (Mid), Kai'Sa (ADC), Kassadin (Mid); Jungle → 4 partners: Heimerdinger (Mid), Kai'Sa (ADC), Kassadin (Mid); Top → 4 partners: Heimerdinger (Mid), Kai'Sa (ADC), Kassadin (Mid) |
+| Master Yi | Jungle → 3 partners: Sejuani (Top), Shen (Top), Taric (Support) |
+| Mel | Mid → 1 partners: Nidalee (Jungle); Support → 1 partners: Nidalee (Jungle) |
+| Milio | Support → 12 partners: Aphelios (ADC), Ashe (ADC), Caitlyn (ADC) |
+| Miss Fortune | ADC → 16 partners: Amumu (Jungle), Annie (Mid), Ashe (Support) |
+| Mordekaiser | Top → 1 partners: Jarvan IV (Jungle); Jungle → 1 partners: Jarvan IV (Top) |
+| Morgana | Support → 4 partners: Caitlyn (ADC), Evelynn (Jungle), Jhin (ADC); Mid → 4 partners: Caitlyn (ADC), Evelynn (Jungle), Jhin (ADC); Jungle → 3 partners: Caitlyn (ADC), Jhin (ADC), Vel'Koz (Support) |
+| Naafiri | Mid → 1 partners: Shen (Top) |
+| Nami | Support → 10 partners: Draven (ADC), Irelia (Top), Jhin (ADC) |
+| Nasus | Top → 3 partners: Ivern (Jungle), Sivir (ADC), Zilean (Support) |
+| Nautilus | Support → 11 partners: Caitlyn (ADC), Ekko (Jungle), Jhin (ADC); Jungle → 11 partners: Caitlyn (ADC), Ekko (Mid), Jhin (ADC) |
+| Neeko | Mid → 3 partners: Caitlyn (ADC), Miss Fortune (ADC), Yasuo (Top); Support → 3 partners: Caitlyn (ADC), Miss Fortune (ADC), Yasuo (Mid) |
+| Nidalee | Jungle → 4 partners: Malzahar (Mid), Mel (Mid), Twitch (ADC) |
+| Nilah | ADC → 4 partners: Nami (Support), Sona (Support), Soraka (Support) |
+| Nocturne | Jungle → 3 partners: Galio (Mid), Orianna (Mid), Shen (Top) |
+| Nunu & Willump | Jungle → 1 partners: Anivia (Mid) |
+| Olaf | Top → 3 partners: Karma (Support), Sejuani (Jungle), Shen (Support); Jungle → 3 partners: Karma (Support), Sejuani (Top), Shen (Top) |
+| Orianna | Mid → 23 partners: Alistar (Support), Ambessa (Top), Amumu (Jungle) |
+| Ornn | Top → 1 partners: Yasuo (Mid) |
+| Pantheon | Top → 4 partners: Akshan (Mid), Kai'Sa (ADC), Orianna (Mid); Support → 4 partners: Akshan (Mid), Kai'Sa (ADC), Orianna (Mid); Mid → 3 partners: Akshan (Top), Kai'Sa (ADC), Taliyah (Jungle) |
+| Poppy | Top → 2 partners: Anivia (Mid), Trundle (Jungle); Jungle → 2 partners: Anivia (Mid), Trundle (Top); Support → 2 partners: Anivia (Mid), Trundle (Top) |
+| Pyke | Support → 1 partners: Zilean (Mid) |
+| Qiyana | Mid → 1 partners: Jarvan IV (Jungle); Jungle → 1 partners: Jarvan IV (Top) |
+| Quinn | Top → 1 partners: Twisted Fate (Mid) |
+| Rakan | Support → 6 partners: Galio (Mid), Jinx (ADC), Kai'Sa (ADC) |
+| Rammus | Jungle → 2 partners: Kai'Sa (ADC), Orianna (Mid) |
+| Rek'Sai | Jungle → 1 partners: Yasuo (Mid) |
+| Rell | Support → 6 partners: Kai'Sa (ADC), Kalista (ADC), Lucian (ADC); Jungle → 6 partners: Kai'Sa (ADC), Kalista (ADC), Lucian (ADC) |
+| Renata Glasc | Support → 3 partners: Darius (Top), Jinx (ADC), Locke (Mid) |
+| Renekton | Top → 2 partners: Orianna (Mid), Sejuani (Jungle) |
+| Rengar | Jungle → 1 partners: Shen (Top); Top → 2 partners: Ivern (Jungle), Shen (Support) |
+| Riven | Top → 1 partners: Taric (Support) |
+| Rumble | Top → 5 partners: Amumu (Jungle), Aurora (Mid), Jarvan IV (Jungle); Mid → 5 partners: Amumu (Jungle), Aurora (Top), Jarvan IV (Jungle) |
+| Ryze | Mid → 1 partners: Vi (Jungle); Top → 1 partners: Vi (Jungle) |
+| Samira | ADC → 6 partners: Alistar (Support), Amumu (Jungle), Leona (Support) |
+| Sejuani | Jungle → 14 partners: Ambessa (Top), Camille (Top), Darius (Top); Top → 12 partners: Camille (Support), Irelia (Mid), Jax (Jungle) |
+| Senna | Support → 1 partners: Tahm Kench (Top); ADC → 1 partners: Tahm Kench (Support) |
+| Seraphine | Support → 6 partners: Ashe (ADC), Caitlyn (ADC), Ivern (Jungle); Mid → 9 partners: Ashe (ADC), Caitlyn (ADC), Ivern (Jungle); ADC → 7 partners: Ashe (Support), Ivern (Jungle), Janna (Support) |
+| Sett | Top → 1 partners: Kai'Sa (ADC); Support → 1 partners: Kai'Sa (ADC) |
+| Shaco | Jungle → 1 partners: Lux (Support); Support → 1 partners: Lux (Mid) |
+| Shen | Top → 12 partners: Briar (Jungle), Camille (Support), Jarvan IV (Jungle); Support → 13 partners: Briar (Jungle), Camille (Top), Jarvan IV (Jungle) |
+| Shyvana | Jungle → 1 partners: Orianna (Mid); Top → 1 partners: Orianna (Mid) |
+| Singed | Top → 1 partners: Cassiopeia (Mid) |
+| Sion | Top → 1 partners: Yasuo (Mid) |
+| Sivir | ADC → 5 partners: Dr. Mundo (Top), Garen (Top), Milio (Support) |
+| Skarner | Jungle → 1 partners: Kai'Sa (ADC); Top → 1 partners: Kai'Sa (ADC) |
+| Smolder | ADC → 1 partners: Nami (Support); Mid → 1 partners: Nami (Support) |
+| Sona | Support → 4 partners: Jinx (ADC), Lucian (ADC), Miss Fortune (ADC) |
+| Soraka | Support → 1 partners: Nilah (ADC) |
+| Swain | Support → 1 partners: Jarvan IV (Jungle); Mid → 1 partners: Jarvan IV (Jungle) |
+| Sylas | Mid → 1 partners: Sejuani (Jungle); Top → 1 partners: Sejuani (Jungle) |
+| Syndra | Mid → 1 partners: Elise (Jungle) |
+| Tahm Kench | Support → 1 partners: Senna (ADC); Top → 1 partners: Senna (Support) |
+| Taliyah | Mid → 2 partners: Pantheon (Top), Yorick (Top); Jungle → 2 partners: Pantheon (Top), Yorick (Top) |
+| Talon | Mid → 1 partners: Shen (Top); Jungle → 1 partners: Shen (Top) |
+| Taric | Support → 9 partners: Fiora (Top), Gwen (Top), Jinx (ADC) |
+| Teemo | Top → 1 partners: Cassiopeia (Mid); Support → 1 partners: Cassiopeia (Mid) |
+| Thresh | Support → 2 partners: Aphelios (ADC), Jinx (ADC) |
+| Tristana | ADC → 2 partners: Braum (Support), Lulu (Support); Mid → 2 partners: Braum (Support), Lulu (Support) |
+| Trundle | Top → 1 partners: Poppy (Jungle); Jungle → 1 partners: Poppy (Top) |
+| Tryndamere | Top → 2 partners: Sejuani (Jungle), Shen (Support) |
+| Twisted Fate | Mid → 2 partners: Graves (Jungle), Quinn (Top); Top → 1 partners: Graves (Jungle) |
+| Twitch | ADC → 3 partners: Lulu (Support), Milio (Support), Nidalee (Jungle); Support → 1 partners: Nidalee (Jungle) |
+| Udyr | Jungle → 1 partners: Zilean (Support); Top → 1 partners: Zilean (Support) |
+| Urgot | Top → 1 partners: Kai'Sa (ADC) |
+| Varus | ADC → 2 partners: Ashe (Support), Milio (Support) |
+| Vayne | ADC → 3 partners: Braum (Support), Lulu (Support), Milio (Support); Top → 3 partners: Braum (Support), Lulu (Support), Milio (Support) |
+| Veigar | Mid → 2 partners: Blitzcrank (Support), Caitlyn (ADC); Support → 1 partners: Caitlyn (ADC) |
+| Vel'Koz | Support → 1 partners: Morgana (Mid); Mid → 1 partners: Morgana (Support) |
+| Vex | Mid → 1 partners: Leona (Support) |
+| Vi | Jungle → 6 partners: Galio (Mid), Kai'Sa (ADC), Orianna (Mid) |
+| Viego | Jungle → 2 partners: Lissandra (Mid), Sejuani (Top) |
+| Viktor | Mid → 2 partners: Amumu (Jungle), Jarvan IV (Jungle) |
+| Vladimir | Mid → 5 partners: Diana (Jungle), Karthus (Jungle), Kennen (Top); Top → 5 partners: Diana (Jungle), Karthus (Jungle), Kennen (Mid) |
+| Volibear | Top → 1 partners: Kai'Sa (ADC); Jungle → 1 partners: Kai'Sa (ADC) |
+| Warwick | Jungle → 1 partners: Zilean (Support); Top → 1 partners: Zilean (Support) |
+| Wukong | Top → 3 partners: Galio (Mid), Orianna (Mid), Yasuo (Mid); Jungle → 3 partners: Galio (Mid), Orianna (Mid), Yasuo (Mid) |
+| Xayah | ADC → 1 partners: Rakan (Support) |
+| Xerath | Support → 2 partners: Ashe (ADC), Jhin (ADC); Mid → 2 partners: Ashe (ADC), Jhin (ADC) |
+| Xin Zhao | Jungle → 2 partners: Orianna (Mid), Yasuo (Mid) |
+| Yasuo | Mid → 22 partners: Alistar (Support), Bel'Veth (Jungle), Braum (Support); Top → 21 partners: Alistar (Support), Azir (Mid), Bel'Veth (Jungle); ADC → 23 partners: Alistar (Support), Azir (Mid), Bel'Veth (Jungle) |
+| Yone | Mid → 1 partners: Sejuani (Jungle); Top → 1 partners: Sejuani (Jungle) |
+| Yorick | Top → 1 partners: Taliyah (Mid) |
+| Yunara | ADC → 2 partners: Braum (Support), Lulu (Support) |
+| Yuumi | Support → 1 partners: Sivir (ADC) |
+| Zaahen | Top → 2 partners: Sejuani (Jungle), Yasuo (Mid); Jungle → 2 partners: Sejuani (Top), Yasuo (Mid) |
+| Zac | Jungle → 2 partners: Orianna (Mid), Yasuo (Mid); Top → 2 partners: Orianna (Mid), Yasuo (Mid); Support → 2 partners: Orianna (Mid), Yasuo (Mid) |
+| Zed | Mid → 1 partners: Shen (Top) |
+| Zeri | ADC → 1 partners: Lulu (Support) |
+| Ziggs | ADC → 1 partners: Leona (Support); Mid → 1 partners: Leona (Support) |
+| Zilean | Support → 8 partners: Darius (Top), Garen (Top), Hecarim (Jungle); Mid → 9 partners: Darius (Top), Garen (Top), Hecarim (Jungle) |
+| Zoe | Mid → 1 partners: Nidalee (Jungle) |
+| Zyra | Support → 4 partners: Amumu (Jungle), Heimerdinger (Mid), Jhin (ADC) |

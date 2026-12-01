@@ -46,7 +46,8 @@ function getResearchedTeamRecommendations(team, role, options = {}) {
 }
 
 function getTeamSynergyShortlist(team, role, options = {}) {
-  const limit = Number(options.limit) >= 6 ? 6 : 3;
+  const requested = Number(options.limit);
+  const limit = Number.isFinite(requested) ? Math.max(3, Math.floor(requested)) : 3;
   return getResearchedTeamRecommendations(team, role, options).slice(0, limit);
 }
 

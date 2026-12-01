@@ -1,14 +1,16 @@
 # Team Builder synergy research
 
-Reviewed 2026-10-24 against live Riot Data Dragon **16.21.1**: **195 champion
-pairs, all 173 champions, 239 referenced abilities**. All **263 supported
+Reviewed 2026-12-01 against live Riot Data Dragon **16.23.1**: **311 champion
+pairs, all 173 champions, 306 referenced abilities**. All **263 supported
 champion-role combinations** have a usable partner in another role. Full records and official
 source URLs live in `src/data/team-synergies.js`.
 
 ## Shortlist contract
 
-- Show up to three picks initially; a button expands to at most six. The
-  button appears only when more than three distinct candidates qualify.
+- Show up to three picks initially. The button expands to six, then all
+  qualifying reviewed candidates, then collapses to three. It appears only
+  when more than three distinct candidates qualify. Draft, role, goal and
+  loaded-source changes reset the list to three.
 - A candidate must have a supported native role and at least one reviewed
   interaction with a selected teammate who will remain in the draft.
 - Exclude already selected champions. For a replacement, remove the outgoing
@@ -19,7 +21,8 @@ source URLs live in `src/data/team-synergies.js`.
   the affected plan. Missing live data is labeled a dated reference, never a
   verified current kit. Selected tooltips are retained when their short
   descriptions omit the required mechanic, such as Sejuani's allied melee
-  stacking, Xayah's Rakan buff or Seraphine's upgraded control on slowed enemies.
+  stacking, Xayah's Rakan buff, Kai'Sa's Plasma requirement, Samira's Style
+  requirement or Seraphine's upgraded control on slowed enemies.
 
 ## Research standard and ranking
 
@@ -53,6 +56,16 @@ not covered, and not every open role has three or six suitable choices.
 Some combinations can have no eligible suggestion. Do not add a pair merely
 to meet a quota; review its actual mechanics first.
 
+The December review adds 116 explicit plans across 78 champions, including
+more partners around Locke, current Lucian passive triggers, Kai'Sa Plasma
+follow-up, area-damage setup, protected attack windows, Seraphine pre-shield
+healing and additional melee Frost partners. All 239 previous ability records
+matched the current sources. The expansion introduces 67 additional ability
+records. See [the source review](research/synergies-2026-12-01.md) for the
+addition inventory and condition checks. For example, Jinx has 12 qualifying
+Support options and Locke has 13 in the reviewed roster; other combinations
+can still have few or no candidates in a requested role.
+
 The next-pick strip uses this research gate. Full squads adapt the selected
 Premade Comps template, its named variations and role swaps around the locked
 champions. Squad search considers all remaining role orders, retains a bounded
@@ -73,11 +86,11 @@ broad draft warnings and the templates retain their modeled/curated scope.
 
 ## Validation
 
-`node --test tests/*.test.cjs` checks research structure, caps and deduplication,
+`node --test tests/*.test.cjs` checks research structure, browsing limits and deduplication,
 no-filler behavior, selected/excluded picks, goal changes, changed mechanics,
 dated sources, multi-partner ranking, replacements and expansion resets,
 alongside existing matchup/rune regression tests. Live source comparison
-confirmed all 239 reviewed ability records against Data Dragon 16.21.1.
+checks all 306 reviewed ability records against Data Dragon 16.23.1.
 
 `tests/draft-planner.test.cjs` checks the Locke-in-Mid example, all twelve comp
 styles with multiple locked champions, native-role eligibility, distinct picks,

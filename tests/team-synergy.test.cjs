@@ -16,35 +16,41 @@ function setup() {
 }
 
 test('every pair has distinct real champions, reviewed ability sources, a plan and limits', () => {
-  const api = setup(); const ids = new Set();
+  const api = setup(); const ids = new Set(); const pairs = new Set();
   for (const rule of api.teamSynergyResearch.rules) {
     assert.ok(!ids.has(rule.id)); ids.add(rule.id);
+    const pair = [...rule.champions].sort().join('|');
+    assert.ok(!pairs.has(pair), pair); pairs.add(pair);
     assert.equal(new Set(rule.champions).size,2);
     rule.champions.forEach(name => assert.ok(api.getChampion(name),name));
     assert.ok(rule.why && rule.play && rule.risk && rule.goals.length);
     assert.ok(rule.refs.length >= 2);
     for (const name of rule.champions) assert.ok(rule.refs.some(ref=>api.teamSynergyResearch.abilities[ref]?.champion===name));
-    for (const ref of rule.refs) assert.match(api.teamSynergyResearch.abilities[ref].source,/^https:\/\/ddragon\.leagueoflegends\.com\/cdn\/16\.21\.1\/data\/en_US\/champion\//);
+    for (const ref of rule.refs) assert.ok(api.teamSynergyResearch.abilities[ref].source.startsWith(
+      `https://ddragon.leagueoflegends.com/cdn/${api.teamSynergyResearch.patch}/data/en_US/champion/`));
     assert.equal(api.inspectSynergyRule(rule).usable,true,rule.id);
   }
 });
 
-test('Jinx gets three by default and at most six distinct native support picks', () => {
+test('Jinx starts with three native support picks and can browse every reviewed option', () => {
   const api = setup(); const team = [api.getChampion('Jinx')];
   assert.equal(api.getTeamSynergyShortlist(team,'Support').length,3);
+  const available = api.getResearchedTeamRecommendations(team,'Support').length;
+  assert.ok(available > 6);
   for (const limit of [6,12,100]) {
     const picks = api.getTeamSynergyShortlist(team,'Support',{limit});
-    assert.equal(picks.length,6);
-    assert.equal(new Set(picks.map(p=>p.candidate.name)).size,6);
+    assert.equal(picks.length,Math.min(limit,available));
+    assert.equal(new Set(picks.map(p=>p.candidate.name)).size,picks.length);
     picks.forEach(p=>assert.ok(p.candidate.roles.includes('Support') && p.links.length));
   }
 });
 
 test('sparse, unknown and empty teams never get generic filler', () => {
   const api = setup();
-  const sparse = api.getTeamSynergyShortlist([api.getChampion('Lucian')],'Support',{limit:6});
-  assert.equal(sparse.length,1); assert.equal(sparse[0].candidate.name,'Nami');
-  assert.equal(api.getTeamSynergyShortlist([api.getChampion('Garen')],'Support').length,0);
+  const sparse = api.getTeamSynergyShortlist([api.getChampion('Akali')],'Support',{limit:100});
+  assert.equal(sparse.length,1);
+  assert.ok(sparse[0].links.every(link=>link.rule.champions.includes('Akali')));
+  assert.equal(api.getTeamSynergyShortlist([{name:'Unreviewed future champion'}],'Support').length,0);
   assert.equal(api.getTeamSynergyShortlist([],'Support').length,0);
 });
 
@@ -77,9 +83,9 @@ test('mechanics sourced from tooltips also require review when the tooltip chang
 
 test('offline sources are dated and missing live kits cannot be called checked', () => {
   const api = setup(); const rule = api.teamSynergyResearch.rules.find(r=>r.id==='lulu-jinx');
-  let link = api.getTeamSynergyShortlist([api.getChampion('Jinx')],'Support',{limit:6}).find(p=>p.candidate.name==='Lulu').links[0];
+  let link = api.getResearchedTeamRecommendations([api.getChampion('Jinx')],'Support').find(p=>p.candidate.name==='Lulu').links[0];
   assert.match(api.renderSynergyEvidence(link),/Dated ability reference/);
-  vm.runInContext("riotData.status='ready'; riotData.version='16.21.1'; getChampion('Lulu').official.spells=[]",api.context);
+  vm.runInContext("riotData.status='ready'; riotData.version=teamSynergyResearch.patch; getChampion('Lulu').official.spells=[]",api.context);
   assert.equal(api.inspectSynergyRule(rule).status,'reviewed-snapshot');
 });
 
@@ -99,15 +105,26 @@ test('replacing a role discards outgoing synergy and changing draft resets expan
     var recommendMore={hidden:false,setAttribute(){},textContent:''};
     var recommendationStatus={textContent:''}, teamSynergyCoverage={textContent:''}, recommendations={innerHTML:''};
     roleState.ADC='Jinx'; renderRecommendations();
-    synergySuggestionsExpanded=true; renderRecommendations();
+    expandSynergySuggestions();
   `,api.context);
   assert.equal(vm.runInContext("(recommendations.innerHTML.match(/class=\"recommendation-card\"/g)||[]).length",api.context),6);
-  vm.runInContext("roleState.ADC='Lucian'; renderRecommendations()",api.context);
-  assert.equal(vm.runInContext('synergySuggestionsExpanded',api.context),false);
+  assert.match(vm.runInContext('recommendMore.textContent',api.context),/Show all 12/);
+  vm.runInContext('expandSynergySuggestions()',api.context);
+  assert.equal(vm.runInContext("(recommendations.innerHTML.match(/class=\"recommendation-card\"/g)||[]).length",api.context),12);
+  vm.runInContext('expandSynergySuggestions()',api.context);
+  assert.equal(vm.runInContext('synergySuggestionLimit',api.context),3);
+  vm.runInContext("expandSynergySuggestions(); recommendGoal.value='protect'; renderRecommendations()",api.context);
+  assert.equal(vm.runInContext('synergySuggestionLimit',api.context),3);
+  vm.runInContext("expandSynergySuggestions(); roleState.ADC='Akali'; renderRecommendations()",api.context);
+  assert.equal(vm.runInContext('synergySuggestionLimit',api.context),3);
   assert.match(vm.runInContext('recommendationStatus.textContent',api.context),/Fewer than three/);
   vm.runInContext("roleState.ADC=null; roleState.Top='Garen'; roleState.Mid='Orianna'; recommendRole.value='Mid'; renderRecommendations()",api.context);
+  // Every replacement connection must be to Garen, never outgoing Orianna.
+  assert.match(vm.runInContext('recommendations.innerHTML',api.context),/With Garen/);
+  assert.doesNotMatch(vm.runInContext('recommendations.innerHTML',api.context),/With Orianna|data-recommend="Orianna"/);
+  assert.match(vm.runInContext('recommendationStatus.textContent',api.context),/to replace Orianna/);
+  vm.runInContext("roleState.Top=null; renderRecommendations()",api.context);
   assert.equal(vm.runInContext('recommendations.innerHTML',api.context),'');
-  assert.match(vm.runInContext('recommendationStatus.textContent',api.context),/No reviewed Mid/);
 });
 
 test('every champion and every supported role has a playable researched partner', () => {
@@ -156,4 +173,27 @@ test('full-roster plans preserve important form, timing and damage limitations',
   assert.match(find('mordekaiser-jarvaniv').risk,/Realm of Death separates/);
   assert.ok(api.teamSynergyResearch.abilities['Karma:Q'].tooltip);
   assert.ok(api.teamSynergyResearch.abilities['Xayah:W'].tooltip);
+});
+
+test('expanded Locke, Lucian and control follow-ups keep their actual mechanic conditions', () => {
+  const api = setup(); const find=id=>api.teamSynergyResearch.rules.find(r=>r.id===id);
+  const supports = api.getResearchedTeamRecommendations([api.getChampion('Locke')],'Support');
+  for (const name of ['Braum','Leona','Nami','Janna','Taric']) assert.ok(supports.some(p=>p.candidate.name===name),name);
+  assert.ok(api.getResearchedTeamRecommendations([api.getChampion('Locke')],'Jungle').some(p=>p.candidate.name==='Sejuani'));
+  assert.ok(find('lucian-milio').refs.includes('Lucian:P'));
+  assert.match(api.teamSynergyResearch.abilities['Lucian:P'].description,/healed or shielded/);
+  assert.match(find('seraphine-lux').play,/before pressing Surround Sound/);
+  assert.match(find('samira-taric').risk,/Invulnerability does not stop enemy crowd control/);
+  assert.match(api.teamSynergyResearch.abilities["Kai'Sa:R"].tooltip,/Plasma/);
+  assert.match(api.teamSynergyResearch.abilities['Samira:R'].tooltip,/rating is S/);
+  assert.match(api.teamSynergyResearch.abilities['Sejuani:E'].tooltip,/melee/i);
+});
+
+test('changed conditional control suppresses new plans that require its tooltip', () => {
+  const api = setup(); const find=id=>api.teamSynergyResearch.rules.find(r=>r.id===id);
+  const rule = find('seraphine-nami');
+  assert.equal(api.inspectSynergyRule(rule).usable,true);
+  vm.runInContext("getChampion('Seraphine').official.spells[2].tooltip='Changed slow, root and stun conditions'",api.context);
+  assert.equal(api.inspectSynergyRule(rule).usable,false);
+  assert.ok(!api.getResearchedTeamRecommendations([api.getChampion('Seraphine')],'Support').some(p=>p.links.some(link=>link.rule.id===rule.id)));
 });

@@ -10,7 +10,7 @@ api/
   riot-player.js          # Optional server-side Riot API proxy, not exposed in the current UI
 src/
   data/
-    app-config.js          # Roles, scoring keys, trait groups, role overrides, recommendation config
+    app-config.js          # Roles, scoring keys, trait groups, class hierarchy, assignments and review sources
     champions.js           # Hand-curated champion starter pool
     roster-snapshot.js      # Complete reviewed Riot roster/kit fallback for offline startup
     compositions.js        # Pair synergies, comp templates, variations and squad style profiles
@@ -23,13 +23,14 @@ src/
   core/
     state.js               # Mutable app state
     dom.js                 # Shared DOM references
-    utils.js               # Escaping, champion hydration, Data Dragon roster/kit loading, profile helpers
+    utils.js               # Escaping, class resolution/search, champion hydration and Data Dragon loading
     app.js                 # Bootstrap, view switching, event listeners, initial render calls
   features/
     team-builder.js        # Champion grid, draft slots, role selection, reset/select/clear actions
     draft-analysis.js      # Team scores, warnings, comp identity, game plan rendering
-    recommendations.js     # Next-pick scoring and recommendation rendering
+    recommendations.js     # Next-pick scoring, reviewed partner browsing and recommendation rendering
     favorite-builder.js    # Locked-core controls and template-based squad search
+    team-synergy.js         # Reviewed-pair eligibility, source drift checks and ability evidence rendering
     premade-comps.js       # Premade comp list/detail rendering and loading
     matchups.js            # Counter finder, champion explorer, champion dialog, general draft scoring
     tier-list.js           # Role tier scoring, role tabs and the standalone Tier List view
@@ -57,10 +58,16 @@ docs/
   file-structure.md
   counter-research.md       # Evidence boundaries, coverage, and manual review workflow
   counter-coverage.md       # Generated audit table for every supported champion-role pair
+  champion-classes.md       # Class hierarchy, aliases, sources and assignment review rules
+  TEAM_SYNERGY_RESEARCH.md  # Pair research standard and recommendation eligibility
+  TEAM_SYNERGY_COVERAGE.md  # Generated partner counts and examples by champion role
 scripts/
   check-counter-coverage.cjs # Offline/live coverage audit; never rewrites evidence
+  check-team-synergy.cjs    # Offline/live source checks and per-role partner coverage
 tests/
   runes.test.cjs            # Directed pairing, role filtering, kit changes, rune legality/effects, offline cases
+  team-synergy.test.cjs     # Pair integrity, conditional mechanics, browsing, drift and no-filler behavior
+  draft-planner.test.cjs    # Tier filters, champion classes, locked cores and template squads
 ```
 
 ## Script order
@@ -69,7 +76,7 @@ tests/
 
 1. `src/data/app-config.js`
 2. `src/data/champions.js` and `roster-snapshot.js`
-3. `src/data/compositions.js`
+3. `src/data/compositions.js` and `team-synergies.js`
 4. `src/data/runes.js`, `counter-matchups.js`, `counter-roster.js`, `counter-options.js`, and `ability-evidence.js`
 5. `src/core/state.js`, `dom.js`, and `utils.js`
 6. Feature modules, with `counter-evidence.js` before `runes.js` and `matchups.js`, and `tier-list.js` before `matchups.js`
@@ -94,7 +101,7 @@ Do not convert files to ES modules unless the deployment model is changed delibe
   `src/features/counter-evidence.js` for the same directed pairing and role.
 - Keep `src/core/app.js` small. It should wire events, switch views, and start the app.
 - Tier List is the default first view. Keep its role filters independent of Team Builder and Champion Explorer filters. Selecting a tier entry opens the Champions view.
-- Class labels and authored refinements live in `src/data/app-config.js`. Shared class resolution and search text live in `src/core/utils.js`.
+- Class hierarchy, explicit playstyle assignments, aliases and review sources live in `src/data/app-config.js`. Shared class resolution and search text live in `src/core/utils.js`. Parent/type controls, the source guide and profiles belong in `src/features/matchups.js`.
 - Full-squad generation belongs in `src/features/favorite-builder.js`. Reuse the actual Premade Comps rosters and variants, preserve locked roles, avoid duplicate champions, and disclose template roles alongside usable reviewed pairings.
 - Put static guide content in `src/guides`; each guide should render only its own role or topic.
 - Keep general UI styles in `src/styles/styles.css`; feature-specific styles belong in their matching stylesheet.

@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#101419" />
     <title>Draft Lantern</title>
-    <link rel="stylesheet" href="src/styles/styles.css?v=20261201-draft-refresh" />
+    <link rel="stylesheet" href="src/styles/styles.css?v=20261201-research-expansion" />
     <link rel="stylesheet" href="src/styles/premade.css?v=20261003-premade-variants" />
-    <link rel="stylesheet" href="src/styles/tier-list.css?v=20261201-draft-refresh" />
-    <link rel="stylesheet" href="src/styles/matchups.css?v=20261201-draft-refresh" />
+    <link rel="stylesheet" href="src/styles/tier-list.css?v=20261201-research-expansion" />
+    <link rel="stylesheet" href="src/styles/matchups.css?v=20261201-research-expansion" />
     <link rel="stylesheet" href="src/styles/draft-room.css" />
     <link rel="stylesheet" href="src/styles/learn.css" />
-    <link rel="stylesheet" href="src/styles/responsive.css?v=20261201-draft-refresh" />
+    <link rel="stylesheet" href="src/styles/responsive.css?v=20261201-research-expansion" />
   </head>
   <body>
     <main class="app-shell">
@@ -169,11 +169,11 @@
                 </label>
               </div>
             </div>
-            <p class="recommendation-basis">Ability combos with your selected teammates. Choose a role and goal to see up to six reviewed partners.</p>
+            <p class="recommendation-basis">Ability combos with your selected teammates. Choose a role and goal, start with three picks, then browse every qualifying reviewed partner.</p>
             <p id="teamSynergyCoverage" class="recommendation-basis"></p>
             <p id="recommendationStatus" class="recommendation-status" role="status"></p>
             <div id="recommendations" class="recommendation-grid"></div>
-            <button id="recommendMore" class="text-button recommendation-more" type="button" aria-controls="recommendations" aria-expanded="false" hidden>Show up to six picks</button>
+            <button id="recommendMore" class="text-button recommendation-more" type="button" aria-controls="recommendations" aria-expanded="false" hidden>Show up to six reviewed picks</button>
           </section>
 
           <div class="analysis-grid">
@@ -267,7 +267,16 @@
             </label>
           </div>
 
-          <div id="explorerClassTabs" class="filter-tabs" role="group" aria-label="Champion classes"></div>
+          <div class="class-filter-section">
+            <p class="filter-label">Class</p>
+            <div id="explorerClassTabs" class="filter-tabs" role="group" aria-label="Champion classes"></div>
+          </div>
+          <div id="explorerTypeFilters" class="class-filter-section">
+            <p class="filter-label">Playstyle type</p>
+            <div id="explorerTypeTabs" class="filter-tabs" role="group" aria-label="Champion playstyle types"></div>
+          </div>
+          <p id="explorerClassDescription" class="filter-hint"></p>
+          <details class="class-guide"><summary>Class guide and sources</summary><div id="explorerClassGuide"></div></details>
           <div id="explorerSearchResults" class="explorer-search-results"></div>
           <div id="explorerProfile" class="explorer-profile"></div>
           <details class="explorer-counter-disclosure">
@@ -404,35 +413,35 @@
       <div id="championDetails"></div>
     </dialog>
 
-    <script src="src/data/app-config.js?v=20261201-draft-refresh"></script>
+    <script src="src/data/app-config.js?v=20261201-research-expansion"></script>
     <script src="src/data/champions.js"></script>
     <script src="src/data/roster-snapshot.js?v=20261105-qualified-matchups"></script>
-    <script src="src/data/compositions.js?v=20261201-draft-refresh"></script>
+    <script src="src/data/compositions.js?v=20261201-research-expansion"></script>
     <script src="src/data/runes.js?v=20261105-qualified-matchups"></script>
     <script src="src/data/counter-matchups.js?v=20261105-qualified-matchups"></script>
     <script src="src/data/counter-roster.js?v=20261105-qualified-matchups"></script>
     <script src="src/data/counter-options.js?v=20261105-qualified-matchups"></script>
     <script src="src/data/counter-six-options.js?v=20261105-qualified-matchups"></script>
     <script src="src/data/ability-evidence.js?v=20261105-qualified-matchups"></script>
-    <script src="src/data/matchup-outcomes.js?v=20261201-draft-refresh"></script>
-    <script src="src/data/team-synergies.js?v=20261024-full-team-synergy"></script>
-    <script src="src/core/state.js?v=20261201-draft-refresh"></script>
-    <script src="src/core/dom.js?v=20261201-draft-refresh"></script>
-    <script src="src/core/utils.js?v=20261201-draft-refresh"></script>
-    <script src="src/features/team-builder.js?v=20261201-draft-refresh"></script>
+    <script src="src/data/matchup-outcomes.js?v=20261201-research-expansion"></script>
+    <script src="src/data/team-synergies.js?v=20261201-research-expansion"></script>
+    <script src="src/core/state.js?v=20261201-research-expansion"></script>
+    <script src="src/core/dom.js?v=20261201-research-expansion"></script>
+    <script src="src/core/utils.js?v=20261201-research-expansion"></script>
+    <script src="src/features/team-builder.js?v=20261201-research-expansion"></script>
     <script src="src/features/draft-analysis.js"></script>
-    <script src="src/features/team-synergy.js?v=20261024-full-team-synergy"></script>
-    <script src="src/features/recommendations.js?v=20261024-full-team-synergy"></script>
-    <script src="src/features/favorite-builder.js?v=20261201-draft-refresh"></script>
+    <script src="src/features/team-synergy.js?v=20261201-research-expansion"></script>
+    <script src="src/features/recommendations.js?v=20261201-research-expansion"></script>
+    <script src="src/features/favorite-builder.js?v=20261201-research-expansion"></script>
     <script src="src/features/premade-comps.js?v=20261003-premade-variants"></script>
-    <script src="src/features/counter-evidence.js?v=20261201-draft-refresh"></script>
-    <script src="src/features/matchup-outcomes.js?v=20261201-draft-refresh"></script>
+    <script src="src/features/counter-evidence.js?v=20261201-research-expansion"></script>
+    <script src="src/features/matchup-outcomes.js?v=20261201-research-expansion"></script>
     <script src="src/features/runes.js?v=20261105-qualified-matchups"></script>
-    <script src="src/features/tier-list.js?v=20261201-draft-refresh"></script>
-    <script src="src/features/matchups.js?v=20261201-draft-refresh"></script>
+    <script src="src/features/tier-list.js?v=20261201-research-expansion"></script>
+    <script src="src/features/matchups.js?v=20261201-research-expansion"></script>
     <script src="src/features/persistence.js"></script>
     <script src="src/features/draft-room.js"></script>
-    <script src="src/core/app.js?v=20261201-draft-refresh"></script>
+    <script src="src/core/app.js?v=20261201-research-expansion"></script>
     <script src="src/features/learn.js"></script>
     <script src="src/guides/top-lane-theory.js"></script>
     <script src="src/guides/jungle-theory.js"></script>

@@ -1,7 +1,7 @@
 // Reviewed synergy plans; extend only after reading the referenced abilities.
 const teamSynergyResearch = {
-  "patch": "16.21.1",
-  "date": "2026-10-24",
+  "patch": "16.23.1",
+  "date": "2026-12-01",
   "method": "Authored ability-interaction analysis. Official ability descriptions verify the component mechanics; they do not establish pair win rates or an optimal full team.",
   "rules": [
     {
@@ -3692,6 +3692,2378 @@ const teamSynergyResearch = {
         "pick"
       ],
       "priority": 1
+    },
+    {
+      "id": "locke-braum",
+      "champions": [
+        "Locke",
+        "Braum"
+      ],
+      "refs": [
+        "Locke:W",
+        "Locke:Q",
+        "Braum:P",
+        "Braum:Q"
+      ],
+      "why": "After Braum marks a target, Locke can use Soul Ignition to help finish the four Concussive Blows stacks.",
+      "play": "Let Braum land Q or an attack first. Focus that target with Locke’s attacks, then use the stun to land Ritual Nails.",
+      "risk": "The first Braum stack must land. Switching targets, losing attack range or spending too much health on W can break the follow-up.",
+      "goals": [
+        "protect",
+        "early"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "locke-sejuani",
+      "champions": [
+        "Locke",
+        "Sejuani"
+      ],
+      "refs": [
+        "Locke:W",
+        "Locke:P",
+        "Sejuani:E"
+      ],
+      "why": "Locke is a melee attacker, so his attacks can build Sejuani’s Frost. Soul Ignition helps him supply those attacks faster.",
+      "play": "Stay near Sejuani and attack the same champion. Let her cast Permafrost once four Frost stacks are ready.",
+      "risk": "This needs melee attacks, four stacks and Sejuani in cast range. Locke must still manage the health spent during Soul Ignition.",
+      "goals": [
+        "early",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "locke-nautilus",
+      "champions": [
+        "Locke",
+        "Nautilus"
+      ],
+      "refs": [
+        "Locke:Q",
+        "Locke:R",
+        "Nautilus:P",
+        "Nautilus:R"
+      ],
+      "why": "Nautilus can root or knock up a target while Locke aims Ritual Nails and prepares his follow-up damage.",
+      "play": "Use Nautilus’s control first, land the nails during the stop, then attack to consume the marks. Aim Purgatory after the target is weakened.",
+      "risk": "Locke must already be close enough to follow. Nautilus’s control does not make Purgatory an automatic execute.",
+      "goals": [
+        "pick",
+        "early"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "locke-leona",
+      "champions": [
+        "Locke",
+        "Leona"
+      ],
+      "refs": [
+        "Locke:Q",
+        "Locke:R",
+        "Leona:Q",
+        "Leona:E",
+        "Leona:R"
+      ],
+      "why": "Leona’s stuns give Locke a clear window to land his nails before committing his attacks.",
+      "play": "Follow Leona’s E with Q control, place Ritual Nails on the stopped target, and save Purgatory for the finish.",
+      "risk": "Solar Flare’s outer area only slows. A distant or missed engage can leave Locke entering without enough control.",
+      "goals": [
+        "early",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "locke-maokai",
+      "champions": [
+        "Locke",
+        "Maokai"
+      ],
+      "refs": [
+        "Locke:Q",
+        "Locke:E",
+        "Maokai:W",
+        "Maokai:Q"
+      ],
+      "why": "Maokai’s targeted root gives Locke a setup for Ritual Nails and a safer point to approach with Ashen Pursuit.",
+      "play": "Wait for Twisted Advance to root the target, then land the nails and enter. Use Maokai’s knockback to peel after Locke’s hit.",
+      "risk": "Using Bramble Smash too early can move the target out of Locke’s aim. A rooted enemy can still be protected by their team.",
+      "goals": [
+        "pick",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "locke-jarvaniv",
+      "champions": [
+        "Locke",
+        "Jarvan IV"
+      ],
+      "refs": [
+        "Locke:W",
+        "Locke:Q",
+        "Locke:E",
+        "Jarvan IV:E",
+        "Jarvan IV:R"
+      ],
+      "why": "Jarvan’s flag adds allied attack speed, while Cataclysm can keep a target near Locke’s marks and attacks.",
+      "play": "Fight near Demacian Standard. Use Ashen Pursuit to position around the arena, land the nails, and keep attacking the trapped target.",
+      "risk": "Enemies with escapes can leave the arena, and its wall can obstruct allies. Locke should keep an exit available.",
+      "goals": [
+        "early",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "locke-shen",
+      "champions": [
+        "Locke",
+        "Shen"
+      ],
+      "refs": [
+        "Locke:E",
+        "Locke:W",
+        "Shen:R",
+        "Shen:E"
+      ],
+      "why": "Shen can shield Locke’s committed entry and arrive with a taunt to support his attack window.",
+      "play": "Call for Stand United before Locke takes the dangerous entry. Shen should taunt an immediate threat after arriving.",
+      "risk": "Shen’s arrival is delayed and his channel can be interrupted. The shield is not a reason for Locke to ignore his W health cost.",
+      "goals": [
+        "protect",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "locke-galio",
+      "champions": [
+        "Locke",
+        "Galio"
+      ],
+      "refs": [
+        "Locke:E",
+        "Locke:Q",
+        "Galio:R",
+        "Galio:W"
+      ],
+      "why": "Locke can enter as Galio’s landing anchor, and Galio’s knock-up or taunt can set up Locke’s next nail cast.",
+      "play": "Agree on the landing area before Locke commits. Keep enemies in that area until Galio lands, then follow the control with Q.",
+      "risk": "Hero’s Entrance has a delay. Galio’s shield is against magic damage, and enemies can leave the marked area.",
+      "goals": [
+        "teamfight",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "locke-janna",
+      "champions": [
+        "Locke",
+        "Janna"
+      ],
+      "refs": [
+        "Locke:W",
+        "Locke:Q",
+        "Janna:E",
+        "Janna:Q",
+        "Janna:R"
+      ],
+      "why": "Janna can shield Locke, add attack damage and stop a pursuer while he uses his attack-speed window.",
+      "play": "Shield before the committed attacks and hold Howling Gale for the enemy chasing Locke. Use Monsoon to recover when disengaging.",
+      "risk": "Monsoon’s knockback can move enemies out of Locke’s aim. Janna needs safe positioning and casting time to provide the protection.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "locke-nami",
+      "champions": [
+        "Locke",
+        "Nami"
+      ],
+      "refs": [
+        "Locke:Q",
+        "Locke:W",
+        "Nami:E",
+        "Nami:W"
+      ],
+      "why": "Tidecaller’s Blessing adds damage and slows to Locke’s attacks or spells, helping him stay on the target after his nails land.",
+      "play": "Give Locke E just before his committed damage. Follow the slowed target with attacks and use Nami’s heal when the trade turns back.",
+      "risk": "The buff has limited uses and duration. Healing arrives on Nami’s bounce, so Locke should not spend W health expecting an instant rescue.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "locke-milio",
+      "champions": [
+        "Locke",
+        "Milio"
+      ],
+      "refs": [
+        "Locke:W",
+        "Locke:Q",
+        "Milio:W",
+        "Milio:E",
+        "Milio:P"
+      ],
+      "why": "Milio’s shield, healing and Fired Up enchantment support Locke while he commits attacks after marking a target.",
+      "play": "Apply Warm Hugs before Locke enters and keep Cozy Campfire within reach during the extended trade.",
+      "risk": "Locke can leave Milio’s useful range with Ashen Pursuit. Milio’s protection does not remove the need to time Locke’s health-cost window.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "locke-renataglasc",
+      "champions": [
+        "Locke",
+        "Renata Glasc"
+      ],
+      "refs": [
+        "Locke:W",
+        "Locke:P",
+        "Renata Glasc:P",
+        "Renata Glasc:W"
+      ],
+      "why": "Renata can mark a target for Locke to trigger and give him Bailout during his committed attack window.",
+      "play": "Attack Renata’s marked target together. Use Bailout when Locke has real access to a takedown, with W timed around that fight.",
+      "risk": "Bailout’s rescue needs a takedown during its death-delay window. Crowd control, lost contact or an early W can waste the chance.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "locke-ivern",
+      "champions": [
+        "Locke",
+        "Ivern"
+      ],
+      "refs": [
+        "Locke:Q",
+        "Locke:E",
+        "Ivern:Q",
+        "Ivern:E"
+      ],
+      "why": "Ivern’s root sets up Ritual Nails, and Triggerseed shields Locke before slowing enemies near his entry.",
+      "play": "Let Rootcaller connect, then mark and approach the target. Time the shield so its explosion happens while Locke is still close.",
+      "risk": "Dashing away from enemies before Triggerseed bursts wastes its slow. A missed root or an isolated entry leaves the planned follow-up missing.",
+      "goals": [
+        "pick",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "locke-zilean",
+      "champions": [
+        "Locke",
+        "Zilean"
+      ],
+      "refs": [
+        "Locke:E",
+        "Locke:W",
+        "Zilean:E",
+        "Zilean:R"
+      ],
+      "why": "Zilean can speed Locke into attack range and place a timed revive before his most dangerous commitment.",
+      "play": "Use Time Warp to help Locke reach the marked target. Cast Chronoshift before lethal damage if the fight is turning against him.",
+      "risk": "Chronoshift expires if the enemy waits it out. A revive does not solve a surrounded return position or make Locke’s W free to use.",
+      "goals": [
+        "pick",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "lucian-milio",
+      "champions": [
+        "Lucian",
+        "Milio"
+      ],
+      "refs": [
+        "Lucian:P",
+        "Lucian:E",
+        "Milio:W",
+        "Milio:E"
+      ],
+      "why": "Milio’s healing and shields activate Lucian’s bonus-damage attacks, and his range zone helps Lucian deliver them safely.",
+      "play": "Shield Lucian as he steps into a spell-and-double-shot trade. Keep him inside Cozy Campfire when extending the attack window.",
+      "risk": "Lucian can dash out of the range zone. Extra range and passive damage do not protect him after Milio’s defensive charges are spent.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "lucian-lulu",
+      "champions": [
+        "Lucian",
+        "Lulu"
+      ],
+      "refs": [
+        "Lucian:P",
+        "Lulu:E",
+        "Lulu:W"
+      ],
+      "why": "Help, Pix! shields Lucian to activate his bonus-damage attacks, while Whimsy gives attack and movement speed for the trade.",
+      "play": "Apply E just before Lucian’s damaging spell and Lightslinger attacks. Use W offensively only when an enemy diver is not the immediate threat.",
+      "risk": "An allied Whimsy cannot also polymorph an enemy. Lucian still needs a safe way back after dashing forward.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "lucian-janna",
+      "champions": [
+        "Lucian",
+        "Janna"
+      ],
+      "refs": [
+        "Lucian:P",
+        "Lucian:E",
+        "Janna:E",
+        "Janna:Q"
+      ],
+      "why": "Janna’s shield supplies attack damage and activates Lucian’s empowered attacks, with a tornado available to cover his retreat.",
+      "play": "Shield the start of Lucian’s short trade. Keep Howling Gale aimed at the enemy response instead of spending every defensive spell to enter.",
+      "risk": "The shield has to arrive before the damaging attacks. A missed tornado can leave Lucian exposed once his dash is used.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "lucian-karma",
+      "champions": [
+        "Lucian",
+        "Karma"
+      ],
+      "refs": [
+        "Lucian:P",
+        "Lucian:E",
+        "Karma:E"
+      ],
+      "why": "Karma’s shield triggers Lucian’s passive bonus damage and gives movement speed for entering or leaving a short trade.",
+      "play": "Cast Inspire as Lucian reaches trading range, then use his spell-and-attack sequence while the shield and speed are available.",
+      "risk": "The shield and movement window are brief. This does not provide a hard stop against an enemy all-in.",
+      "goals": [
+        "early",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "lucian-sona",
+      "champions": [
+        "Lucian",
+        "Sona"
+      ],
+      "refs": [
+        "Lucian:P",
+        "Sona:W",
+        "Sona:E"
+      ],
+      "why": "Sona’s healing and shield aura can activate Lucian’s bonus-damage attacks, while her speed aura helps him choose trading distance.",
+      "play": "Bring Lucian into Sona’s W aura around the planned trade, then move together with E to avoid an extended return fight.",
+      "risk": "The auras require close spacing, and Sona is vulnerable to being engaged on. Lucian should not outrange her protection.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "lucian-leona",
+      "champions": [
+        "Lucian",
+        "Leona"
+      ],
+      "refs": [
+        "Lucian:P",
+        "Lucian:E",
+        "Leona:E",
+        "Leona:Q"
+      ],
+      "why": "Leona’s immobilizing chain can activate Lucian’s nearby passive bonus damage and hold the target for his double-shot trades.",
+      "play": "Stay near the fight when Leona connects E and Q. Follow the stop with Lucian’s spell-and-attack sequence, then reassess the chase.",
+      "risk": "Lucian must be nearby for the passive condition. Following Leona too far can put both champions into an unsafe extended fight.",
+      "goals": [
+        "early",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "lucian-rell",
+      "champions": [
+        "Lucian",
+        "Rell"
+      ],
+      "refs": [
+        "Lucian:P",
+        "Rell:W",
+        "Rell:Q"
+      ],
+      "why": "Rell’s knock-up and stun give Lucian nearby immobilizes for his passive and a short window to deliver his combo.",
+      "play": "Wait for Crash Down or Shattering Strike to connect, then spend Lucian’s spell and double-shot sequence on the controlled target.",
+      "risk": "Rell’s entry can miss or be interrupted. Lucian should not dash ahead of the control or assume he can safely stay after it ends.",
+      "goals": [
+        "early",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "garen-zilean",
+      "champions": [
+        "Garen",
+        "Zilean"
+      ],
+      "refs": [
+        "Garen:Q",
+        "Garen:E",
+        "Zilean:E",
+        "Zilean:R"
+      ],
+      "why": "Time Warp helps Garen reach silence range, and Chronoshift gives his committed melee entry a timed safety option.",
+      "play": "Speed Garen as he moves in with Q. Use the silence window for Judgment, and place the revive before the enemy’s lethal response.",
+      "risk": "Enemy roots or knock-ups still stop the approach. The revive can expire or return Garen in a dangerous position.",
+      "goals": [
+        "pick",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "garen-ivern",
+      "champions": [
+        "Garen",
+        "Ivern"
+      ],
+      "refs": [
+        "Garen:Q",
+        "Garen:E",
+        "Ivern:Q",
+        "Ivern:E"
+      ],
+      "why": "Ivern’s root offers Garen a gap-closing target, and Triggerseed can burst and slow around him while he spins.",
+      "play": "Follow a landed Rootcaller to the target, then use Q and Judgment. Apply the shield before Garen reaches the enemy group.",
+      "risk": "A missed root leaves Garen’s usual approach problem. The shield explosion needs enemies close to its carrier.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "garen-orianna",
+      "champions": [
+        "Garen",
+        "Orianna"
+      ],
+      "refs": [
+        "Garen:Q",
+        "Garen:E",
+        "Orianna:E",
+        "Orianna:R"
+      ],
+      "why": "Orianna can attach the Ball to Garen before his melee entry, putting Shockwave near enemies he reaches with Q and Judgment.",
+      "play": "Send the Ball before Garen closes. Confirm it remains on him and that enemies are near the Ball before using Shockwave.",
+      "risk": "Garen has a visible running approach. The Ball can return if its carrier travels too far from Orianna, and enemies can spread out.",
+      "goals": [
+        "teamfight",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "darius-ivern",
+      "champions": [
+        "Darius",
+        "Ivern"
+      ],
+      "refs": [
+        "Darius:Q",
+        "Darius:E",
+        "Ivern:Q",
+        "Ivern:E"
+      ],
+      "why": "Rootcaller helps Darius reach a target, and Triggerseed’s slow can keep the enemy near his Decimate blade and follow-up attacks.",
+      "play": "Use Ivern’s root to gain contact. Let Darius set his outer Q distance before spending the shield explosion or Apprehend.",
+      "risk": "Pulling the target too close can produce a Q handle hit. Ivern’s root and shield do not replace Darius’s spacing.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "darius-zilean",
+      "champions": [
+        "Darius",
+        "Zilean"
+      ],
+      "refs": [
+        "Darius:P",
+        "Darius:Q",
+        "Zilean:E",
+        "Zilean:R"
+      ],
+      "why": "Zilean’s speed helps Darius stay close enough to build bleed stacks and reposition for the healing part of Decimate.",
+      "play": "Speed Darius as he gains contact, then let him move for the outer blade. Time Chronoshift before the enemy’s finishing burst.",
+      "risk": "Darius still needs attacks and good blade spacing. A late revive cast or an enemy disengage can end the pressure.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "darius-renataglasc",
+      "champions": [
+        "Darius",
+        "Renata Glasc"
+      ],
+      "refs": [
+        "Darius:P",
+        "Darius:R",
+        "Renata Glasc:W"
+      ],
+      "why": "Bailout’s combat buff supports Darius’s stacking attacks, and a genuine Guillotine takedown can satisfy the rescue condition.",
+      "play": "Use Bailout once Darius can keep attacking a reachable target. Build Hemorrhage before looking for the finishing R.",
+      "risk": "Neither the takedown nor the rescue is guaranteed. Kiting, control or spending R before the target is low can waste the window.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "nasus-zilean",
+      "champions": [
+        "Nasus",
+        "Zilean"
+      ],
+      "refs": [
+        "Nasus:Q",
+        "Nasus:W",
+        "Zilean:E",
+        "Zilean:R"
+      ],
+      "why": "Time Warp adds an approach tool for Nasus, allowing Wither and Siphoning Strike to matter before the enemy leaves his range.",
+      "play": "Speed Nasus toward a reachable target, apply Wither, and keep Zilean close enough to place Chronoshift before lethal damage.",
+      "risk": "This does not provide Nasus with a dash or remove hard control. A revive can leave him surrounded after the enemy backs away.",
+      "goals": [
+        "scaling",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "nasus-ivern",
+      "champions": [
+        "Nasus",
+        "Ivern"
+      ],
+      "refs": [
+        "Nasus:Q",
+        "Nasus:W",
+        "Ivern:Q",
+        "Ivern:E"
+      ],
+      "why": "Ivern’s root gives Nasus a target to approach, with a shield and delayed slow to support his first Siphoning Strikes.",
+      "play": "Use Rootcaller to gain contact and time Triggerseed around the enemy’s return damage. Save Wither for the target Nasus can keep hitting.",
+      "risk": "The root must land and the shield explosion needs proximity. A mobile enemy can still escape after the first control window.",
+      "goals": [
+        "scaling",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kaisa-vi",
+      "champions": [
+        "Kai'Sa",
+        "Vi"
+      ],
+      "refs": [
+        "Kai'Sa:P",
+        "Kai'Sa:R",
+        "Vi:Q",
+        "Vi:R"
+      ],
+      "why": "Vi’s knock-ups apply the allied-control condition for Plasma, giving Kai’Sa a target she can approach with Killer Instinct.",
+      "play": "Wait for Vi to connect control and confirm Plasma is on the target. Choose a landing position that lets Kai’Sa follow without crossing the whole enemy team.",
+      "risk": "Kai’Sa still needs ultimate range and a safe landing. Vi reaching a target does not guarantee that the rest of the team can follow.",
+      "goals": [
+        "pick",
+        "early"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kaisa-amumu",
+      "champions": [
+        "Kai'Sa",
+        "Amumu"
+      ],
+      "refs": [
+        "Kai'Sa:P",
+        "Kai'Sa:R",
+        "Amumu:Q",
+        "Amumu:R"
+      ],
+      "why": "Amumu’s stun can mark a target through allied control, while his area stun gives Kai’Sa a brief follow-up window.",
+      "play": "Let the bandage or ultimate connect, confirm the Plasma target, then use Killer Instinct to a protected side of the fight.",
+      "risk": "A missed bandage or a dive beyond Kai’Sa’s range breaks the setup. She can still be focused after the area stun ends.",
+      "goals": [
+        "teamfight",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kaisa-sejuani",
+      "champions": [
+        "Kai'Sa",
+        "Sejuani"
+      ],
+      "refs": [
+        "Kai'Sa:P",
+        "Kai'Sa:R",
+        "Sejuani:Q",
+        "Sejuani:R"
+      ],
+      "why": "Sejuani’s knock-up or long-range stun can set up Plasma and an ultimate follow-up for Kai’Sa.",
+      "play": "Follow a confirmed Q or R hit. Use Kai’Sa’s shield and landing choice to join from an angle that keeps an escape route.",
+      "risk": "The bola stops on the first champion it hits. A marked frontline target may still be a poor place for Kai’Sa to commit.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kaisa-rell",
+      "champions": [
+        "Kai'Sa",
+        "Rell"
+      ],
+      "refs": [
+        "Kai'Sa:P",
+        "Kai'Sa:R",
+        "Rell:W",
+        "Rell:Q"
+      ],
+      "why": "Rell’s knock-up and stun can add Plasma while holding a target for Kai’Sa’s entry.",
+      "play": "Wait for Rell’s entry to connect, then follow the controlled Plasma target from a safe landing point.",
+      "risk": "Rell can be stopped during her approach. Magnet Storm’s drag alone should not be treated as the same guaranteed setup as her knock-up or stun.",
+      "goals": [
+        "teamfight",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kaisa-alistar",
+      "champions": [
+        "Kai'Sa",
+        "Alistar"
+      ],
+      "refs": [
+        "Kai'Sa:P",
+        "Kai'Sa:R",
+        "Alistar:Q",
+        "Alistar:W"
+      ],
+      "why": "Alistar’s displacement and knock-up can supply Plasma and a short window for Kai’Sa to arrive.",
+      "play": "Confirm Alistar has put the target where Kai’Sa can safely follow before using R. A controlled Q landing is easier to read than an uncontrolled chase.",
+      "risk": "A separate Headbutt can push the enemy away from allies. Kai’Sa must keep her own range and landing safety in mind.",
+      "goals": [
+        "early",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kaisa-rakan",
+      "champions": [
+        "Kai'Sa",
+        "Rakan"
+      ],
+      "refs": [
+        "Kai'Sa:P",
+        "Kai'Sa:R",
+        "Rakan:W",
+        "Rakan:R"
+      ],
+      "why": "Rakan’s knock-up or charm can apply the allied-control setup for Kai’Sa’s Plasma and follow-up dash.",
+      "play": "Follow a confirmed W hit or charm, with Kai’Sa landing beside friendly protection rather than behind every enemy.",
+      "risk": "Rakan’s entry can be interrupted or outrun. His ability to leave the fight does not give Kai’Sa the same escape.",
+      "goals": [
+        "teamfight",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kaisa-ashe",
+      "champions": [
+        "Kai'Sa",
+        "Ashe"
+      ],
+      "refs": [
+        "Kai'Sa:P",
+        "Kai'Sa:R",
+        "Ashe:R"
+      ],
+      "why": "A landed Enchanted Crystal Arrow supplies allied immobilization for Plasma and gives Kai’Sa a clear follow-up target.",
+      "play": "Coordinate the arrow before firing it. Kai’Sa should join only after the hit and only if the marked target is inside her ultimate range.",
+      "risk": "A long arrow can land beyond Kai’Sa’s reach. Arrow impact also does not make an isolated backline landing safe.",
+      "goals": [
+        "pick",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "missfortune-zyra",
+      "champions": [
+        "Miss Fortune",
+        "Zyra"
+      ],
+      "refs": [
+        "Miss Fortune:R",
+        "Zyra:E",
+        "Zyra:R"
+      ],
+      "why": "Zyra’s root and delayed knock-up can keep enemies in Bullet Time’s cone for additional waves.",
+      "play": "Root first, place Stranglethorns around the exit, then channel from an angle that covers the controlled targets.",
+      "risk": "Zyra’s knock-up is delayed and enemies can escape before it happens. Miss Fortune remains vulnerable to interruption while channeling.",
+      "goals": [
+        "teamfight",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "missfortune-lissandra",
+      "champions": [
+        "Miss Fortune",
+        "Lissandra"
+      ],
+      "refs": [
+        "Miss Fortune:R",
+        "Lissandra:W",
+        "Lissandra:R"
+      ],
+      "why": "Lissandra can root enemies or stun one target with an enemy-cast Frozen Tomb, setting up Bullet Time.",
+      "play": "Call whether Lissandra is using R on an enemy. Aim the cone through that target and keep Miss Fortune behind the entry.",
+      "risk": "Self-cast Frozen Tomb protects Lissandra instead of applying the enemy-target stun. Miss Fortune still needs protection during her channel.",
+      "goals": [
+        "teamfight",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "missfortune-kennen",
+      "champions": [
+        "Miss Fortune",
+        "Kennen"
+      ],
+      "refs": [
+        "Miss Fortune:R",
+        "Kennen:P",
+        "Kennen:R"
+      ],
+      "why": "Kennen’s ultimate can build his three-mark stun across a group, giving Bullet Time a window against clustered enemies.",
+      "play": "Let Kennen enter and start applying marks before Miss Fortune commits the cone. Channel from outside the enemy’s immediate engage range.",
+      "risk": "Slicing Maelstrom is not an instant full-team stun. Enemies can leave, interrupt Miss Fortune or attack her from another angle.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "missfortune-rumble",
+      "champions": [
+        "Miss Fortune",
+        "Rumble"
+      ],
+      "refs": [
+        "Miss Fortune:R",
+        "Rumble:R"
+      ],
+      "why": "The Equalizer slows enemies along its burning line, making it harder to leave a Bullet Time cone placed over the same route.",
+      "play": "Place Rumble’s line across a choke or retreat path, then aim Bullet Time along that path from safety.",
+      "risk": "The slow is not a stun. Dashes, another exit or an interrupted channel can defeat the overlap.",
+      "goals": [
+        "teamfight",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "missfortune-jarvaniv",
+      "champions": [
+        "Miss Fortune",
+        "Jarvan IV"
+      ],
+      "refs": [
+        "Miss Fortune:R",
+        "Jarvan IV:R",
+        "Jarvan IV:Q",
+        "Jarvan IV:E"
+      ],
+      "why": "Jarvan can gather a fight inside Cataclysm and use his knock-up to set the opening waves of Bullet Time.",
+      "play": "Agree on the entry, then aim the cone through the arena after Jarvan connects. Keep a clear firing angle outside the wall.",
+      "risk": "The wall can be escaped and does not prevent enemies casting spells. Jarvan should avoid trapping a target where Miss Fortune cannot safely aim.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "vladimir-missfortune",
+      "champions": [
+        "Vladimir",
+        "Miss Fortune"
+      ],
+      "refs": [
+        "Vladimir:R",
+        "Miss Fortune:R"
+      ],
+      "why": "Hemoplague increases damage taken by infected targets, amplifying Bullet Time when Vladimir applies it before the channel.",
+      "play": "Tag the intended group with Hemoplague first, then channel Bullet Time across those infected enemies.",
+      "risk": "The damage window is limited and does not hold enemies in place. A missed mark or interrupted channel removes much of the plan.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "vladimir-kennen",
+      "champions": [
+        "Vladimir",
+        "Kennen"
+      ],
+      "refs": [
+        "Vladimir:R",
+        "Kennen:R",
+        "Kennen:P"
+      ],
+      "why": "Hemoplague can amplify Kennen’s area damage, while Kennen’s accumulated marks can stun enemies during the overlap.",
+      "play": "Apply Hemoplague before Kennen’s main damage window and enter from coordinated angles so targets cannot simply walk away.",
+      "risk": "Kennen needs enough marks for his stun. Both champions can be kept out before their short-range area effects connect.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "vladimir-rumble",
+      "champions": [
+        "Vladimir",
+        "Rumble"
+      ],
+      "refs": [
+        "Vladimir:R",
+        "Rumble:R"
+      ],
+      "why": "Targets infected by Hemoplague take increased damage during an Equalizer burn placed beneath them.",
+      "play": "Apply the infection before the main burn and use the Equalizer line to cover the enemy’s likely exit.",
+      "risk": "Hemoplague provides no hard control. A mobile enemy can leave the burn instead of taking the full damage window.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "vladimir-diana",
+      "champions": [
+        "Vladimir",
+        "Diana"
+      ],
+      "refs": [
+        "Vladimir:R",
+        "Diana:R"
+      ],
+      "why": "Hemoplague can amplify Diana’s delayed Moonfall damage after she pulls enemies into its area.",
+      "play": "Have Vladimir mark the intended group before Moonfall’s damage lands. Coordinate the two entries so neither starts alone.",
+      "risk": "Moonfall needs enemies nearby and its damage is delayed. A separated entry or enemy escape can leave one ultimate with little follow-up.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "amumu-brand",
+      "champions": [
+        "Amumu",
+        "Brand"
+      ],
+      "refs": [
+        "Amumu:P",
+        "Amumu:R",
+        "Brand:P",
+        "Brand:R"
+      ],
+      "why": "Amumu’s Curse adds true damage from incoming magic damage, supporting Brand’s fire damage on cursed targets.",
+      "play": "Apply the Curse before Brand’s main spells and aim the area stun to keep enemies close enough for Brand’s ultimate pressure.",
+      "risk": "The target must be cursed first. Enemies spreading out or keeping Brand away can reduce the damage follow-up.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "amumu-zyra",
+      "champions": [
+        "Amumu",
+        "Zyra"
+      ],
+      "refs": [
+        "Amumu:P",
+        "Amumu:R",
+        "Zyra:E",
+        "Zyra:R"
+      ],
+      "why": "Cursed targets take the extra Curse damage from Zyra’s magic damage, and the two area-control windows can overlap.",
+      "play": "Apply Curse and stun the group, then layer Zyra’s root and Stranglethorns over the escape route.",
+      "risk": "Zyra’s knock-up arrives later. Dumping all control at once can let surviving enemies leave after the first stop.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "amumu-cassiopeia",
+      "champions": [
+        "Amumu",
+        "Cassiopeia"
+      ],
+      "refs": [
+        "Amumu:P",
+        "Amumu:R",
+        "Cassiopeia:Q",
+        "Cassiopeia:E"
+      ],
+      "why": "Amumu’s Curse benefits Cassiopeia’s repeated magic damage, while his stun helps her establish poison for Twin Fang.",
+      "play": "Curse and control the target, land Noxious Blast, then use Twin Fang while poison and safe casting distance remain.",
+      "risk": "Amumu’s Curse is not poison. Cassiopeia still needs her own poison application and enough mana to continue casting.",
+      "goals": [
+        "teamfight",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "amumu-anivia",
+      "champions": [
+        "Amumu",
+        "Anivia"
+      ],
+      "refs": [
+        "Amumu:P",
+        "Amumu:R",
+        "Anivia:R",
+        "Anivia:Q"
+      ],
+      "why": "Amumu’s Curse supports Anivia’s magic damage, and his area stun can keep enemies inside a growing Glacial Storm.",
+      "play": "Place the storm over the engaged targets and use Flash Frost to extend control after the first stun.",
+      "risk": "Anivia’s storm needs time and mana, and she can lose it if forced away. Enemies that leave after the stun avoid the rest of its damage.",
+      "goals": [
+        "teamfight",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "amumu-orianna",
+      "champions": [
+        "Amumu",
+        "Orianna"
+      ],
+      "refs": [
+        "Amumu:P",
+        "Amumu:R",
+        "Orianna:E",
+        "Orianna:R"
+      ],
+      "why": "Orianna can put the Ball on Amumu for his entry, then Shockwave cursed enemies after his first control connects.",
+      "play": "Attach the Ball before Amumu goes in. Confirm it stayed with him, use his stun, then time Shockwave as follow-up.",
+      "risk": "Ball distance and ultimate timing matter. Both ultimates can be wasted on the same brief stop or on a target the team cannot reach.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "amumu-viktor",
+      "champions": [
+        "Amumu",
+        "Viktor"
+      ],
+      "refs": [
+        "Amumu:P",
+        "Amumu:R",
+        "Viktor:E",
+        "Viktor:R"
+      ],
+      "why": "Amumu’s Curse supports Viktor’s magic damage, and the area stun gives Viktor a clear place for his laser and storm.",
+      "play": "Apply the Curse, hold the enemy group with R, and place Viktor’s main damage before they can spread out.",
+      "risk": "Viktor needs casting range and a safe position. The stun window is shorter than an entire extended storm fight.",
+      "goals": [
+        "teamfight",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "amumu-malzahar",
+      "champions": [
+        "Amumu",
+        "Malzahar"
+      ],
+      "refs": [
+        "Amumu:P",
+        "Amumu:R",
+        "Malzahar:E",
+        "Malzahar:R"
+      ],
+      "why": "Amumu’s Curse adds damage from Malzahar’s magic effects, while their two control tools can hold a priority target in sequence.",
+      "play": "Curse the target first. Use Nether Grasp as follow-up when Amumu’s initial control is ending and Malzahar can channel safely.",
+      "risk": "Overlapping all control wastes time. Malzahar can be interrupted while channeling, and Amumu’s Curse must already be on the target.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "amumu-rumble",
+      "champions": [
+        "Amumu",
+        "Rumble"
+      ],
+      "refs": [
+        "Amumu:P",
+        "Amumu:R",
+        "Rumble:Q",
+        "Rumble:R"
+      ],
+      "why": "Cursed enemies take extra damage from Rumble’s magic burn, and Amumu’s area stun helps the burn remain on them.",
+      "play": "Apply Curse before the major burn, place Equalizer along the retreat route, and use the stun during the overlap.",
+      "risk": "Rumble must manage Heat and placement. Targets that escape after the stun can avoid the rest of the burning line.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "caitlyn-leona",
+      "champions": [
+        "Caitlyn",
+        "Leona"
+      ],
+      "refs": [
+        "Caitlyn:W",
+        "Caitlyn:P",
+        "Leona:Q",
+        "Leona:E"
+      ],
+      "why": "Leona’s short control chain gives Caitlyn time to place an arming trap beneath a predictable target.",
+      "play": "Place the trap as Leona’s E or Q connects, then take the trap follow-up attack once it actually triggers.",
+      "risk": "Traps need time to arm. Placing one too late or losing firing range can waste the extension.",
+      "goals": [
+        "early",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "caitlyn-neeko",
+      "champions": [
+        "Caitlyn",
+        "Neeko"
+      ],
+      "refs": [
+        "Caitlyn:W",
+        "Caitlyn:P",
+        "Neeko:E"
+      ],
+      "why": "Neeko’s root can set up a trap and the follow-up Headshot if Caitlyn places it promptly.",
+      "play": "Confirm Tangle-Barbs connects, place W on the rooted target, then reposition to take the trap attack.",
+      "risk": "Neeko’s root duration depends on its path through units. A short root gives much less time for the trap to arm.",
+      "goals": [
+        "early",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "caitlyn-seraphine",
+      "champions": [
+        "Caitlyn",
+        "Seraphine"
+      ],
+      "refs": [
+        "Caitlyn:W",
+        "Caitlyn:P",
+        "Seraphine:E",
+        "Seraphine:R"
+      ],
+      "why": "Seraphine’s charm or a properly upgraded Beat Drop can hold an enemy long enough for Caitlyn’s trap setup.",
+      "play": "Use a confirmed charm, root or stun as the trap cue. Put W under the controlled target and save attack range for the follow-up.",
+      "risk": "An ordinary Beat Drop slow is not the same setup as a root or stun. The trap still has an arming delay.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "jhin-morgana",
+      "champions": [
+        "Jhin",
+        "Morgana"
+      ],
+      "refs": [
+        "Jhin:W",
+        "Jhin:R",
+        "Morgana:Q"
+      ],
+      "why": "Dark Binding gives Jhin a predictable target and damages it for Deadly Flourish’s allied-damage root condition.",
+      "play": "Let Morgana’s binding land, then use W near the end of its control. Fire Curtain Call from a protected line if a chase is safe.",
+      "risk": "Binding can miss or hit another unit. Jhin’s W needs its mark condition, and his ultimate leaves him stationary.",
+      "goals": [
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "jhin-nami",
+      "champions": [
+        "Jhin",
+        "Nami"
+      ],
+      "refs": [
+        "Jhin:W",
+        "Jhin:R",
+        "Nami:Q",
+        "Nami:E"
+      ],
+      "why": "Nami’s attack or spell slow helps Jhin line up shots, while Aqua Prison provides a harder stop for his root follow-up.",
+      "play": "Buff Jhin before his planned hit. Use a bubble hit or a marked, slowed target as the cue for Deadly Flourish.",
+      "risk": "A slow does not itself satisfy every W root condition. Confirm the target is marked, and protect Jhin if he starts his ultimate.",
+      "goals": [
+        "early",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "jhin-xerath",
+      "champions": [
+        "Jhin",
+        "Xerath"
+      ],
+      "refs": [
+        "Jhin:W",
+        "Jhin:R",
+        "Xerath:Q",
+        "Xerath:E"
+      ],
+      "why": "Xerath’s poke can mark an enemy for Jhin’s W root, and a landed stun makes the long-range follow-up easier to aim.",
+      "play": "Use poke to establish the mark, root with Jhin W, then aim the next Xerath spell at the stopped target.",
+      "risk": "Both champions are vulnerable when enemies close the gap. A missed skillshot chain provides no reliable defensive frontline.",
+      "goals": [
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "samira-rell",
+      "champions": [
+        "Samira",
+        "Rell"
+      ],
+      "refs": [
+        "Samira:P",
+        "Samira:R",
+        "Rell:W",
+        "Rell:Q"
+      ],
+      "why": "Rell’s knock-up gives Samira an airborne follow-up opportunity, with another stun available to support her damage sequence.",
+      "play": "Wait for Crash Down to connect, then enter and build Style through Samira’s actual attack-and-spell sequence.",
+      "risk": "Rell’s drag alone is not an airborne setup. Samira still needs enough Style for R and can be stopped after entering.",
+      "goals": [
+        "teamfight",
+        "early"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "samira-leona",
+      "champions": [
+        "Samira",
+        "Leona"
+      ],
+      "refs": [
+        "Samira:P",
+        "Samira:R",
+        "Leona:Q",
+        "Leona:E"
+      ],
+      "why": "Leona’s immobilizes create a follow-up attack window for Samira and help her start a close-range Style sequence.",
+      "play": "Follow a landed E or Q, alternate the required attacks and spells, and use Inferno Trigger only when Style is ready.",
+      "risk": "A stun does not become a knock-up for every part of Samira’s passive. The combo does not grant an instant ultimate or protect its channel.",
+      "goals": [
+        "early",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "samira-nautilus",
+      "champions": [
+        "Samira",
+        "Nautilus"
+      ],
+      "refs": [
+        "Samira:P",
+        "Samira:R",
+        "Nautilus:P",
+        "Nautilus:R"
+      ],
+      "why": "Nautilus’s root and ultimate knock-up provide distinct control windows for Samira’s follow-up and Style-building entry.",
+      "play": "Use the confirmed stop as the entry cue, with Depth Charge’s airborne moment available for Samira’s airborne follow-up.",
+      "risk": "Samira needs resources and Style before R. A target that is controlled far ahead of the team can still lure her into an unsafe fight.",
+      "goals": [
+        "early",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "samira-amumu",
+      "champions": [
+        "Samira",
+        "Amumu"
+      ],
+      "refs": [
+        "Samira:P",
+        "Samira:R",
+        "Amumu:Q",
+        "Amumu:R"
+      ],
+      "why": "Amumu can stop a target or group while Samira moves into range and starts her damage sequence.",
+      "play": "Follow a landed bandage or area stun, build Style normally, and hold Inferno Trigger until the important enemy interruptions are controlled.",
+      "risk": "Amumu’s stun alone is not an airborne extension. Samira’s ultimate can still be interrupted after the short control window ends.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "lulu-aphelios",
+      "champions": [
+        "Lulu",
+        "Aphelios"
+      ],
+      "refs": [
+        "Lulu:W",
+        "Lulu:E",
+        "Lulu:R",
+        "Aphelios:P"
+      ],
+      "why": "Lulu can give Aphelios attack speed, Pix and protection while he uses the weapons currently available to him.",
+      "play": "Buff when Aphelios can safely attack with a useful weapon pair. Keep Wild Growth for the enemy reaching him.",
+      "risk": "Lulu cannot choose or reload Aphelios’s weapons. His ammo, current pair and ability to keep attacking still determine the window.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "lulu-ashe",
+      "champions": [
+        "Lulu",
+        "Ashe"
+      ],
+      "refs": [
+        "Lulu:W",
+        "Lulu:E",
+        "Ashe:P",
+        "Ashe:Q"
+      ],
+      "why": "Lulu’s attack-speed buff supports Ashe’s repeated attacks while Ashe’s own slows help keep the target in reach.",
+      "play": "Use W and E when Ashe has a target she can keep hitting. Save defensive control for the enemy that can actually reach her.",
+      "risk": "The attack-speed window needs safe contact. Using Whimsy on Ashe spends the same spell that could polymorph a diver.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "lulu-kindred",
+      "champions": [
+        "Lulu",
+        "Kindred"
+      ],
+      "refs": [
+        "Lulu:W",
+        "Lulu:E",
+        "Kindred:E"
+      ],
+      "why": "Lulu’s attack-speed and movement buff help Kindred deliver Mounting Dread’s required follow-up attacks.",
+      "play": "Buff after Kindred marks a reachable target with E, then keep them shielded as they complete the next attacks.",
+      "risk": "Mounting Dread still requires attacks on that target. Buffing an isolated Kindred does not give Lulu a safe way to follow them into every fight.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "lulu-kalista",
+      "champions": [
+        "Lulu",
+        "Kalista"
+      ],
+      "refs": [
+        "Lulu:W",
+        "Lulu:E",
+        "Kalista:P",
+        "Kalista:E"
+      ],
+      "why": "Lulu supports Kalista’s repeated attacks with speed and shielding, letting Kalista build Rend spears while choosing her hop path.",
+      "play": "Apply the buffs when Kalista has room to attack and move. Focus one reachable target before the planned Rend.",
+      "risk": "Kalista still needs safe hop spacing and actual spear stacks. Crowd control or a blocked retreat can end the attack window.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "lulu-tristana",
+      "champions": [
+        "Lulu",
+        "Tristana"
+      ],
+      "refs": [
+        "Lulu:W",
+        "Lulu:E",
+        "Tristana:Q",
+        "Tristana:E"
+      ],
+      "why": "Lulu’s attack-speed buff helps Tristana deliver the attacks needed to build an Explosive Charge while she is shielded.",
+      "play": "Coordinate Lulu’s buff with Tristana’s bomb and attack window. Hold protection until Tristana is actually threatened.",
+      "risk": "Tristana has to keep attacking the bomb target. An unsafe jump or a target leaving range can waste the buff and charge.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "milio-caitlyn",
+      "champions": [
+        "Milio",
+        "Caitlyn"
+      ],
+      "refs": [
+        "Milio:W",
+        "Milio:E",
+        "Milio:P",
+        "Caitlyn:P"
+      ],
+      "why": "Cozy Campfire adds range to Caitlyn’s ranged attacks, while Milio’s enchantment and shield support a safe attack window.",
+      "play": "Position the campfire where Caitlyn can attack around a tower or objective. Shield the trade and let her use her available Headshot.",
+      "risk": "The range benefit needs the zone and does not stop a hard dive. Caitlyn still needs a clear firing path and safe spacing.",
+      "goals": [
+        "protect",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "milio-aphelios",
+      "champions": [
+        "Milio",
+        "Aphelios"
+      ],
+      "refs": [
+        "Milio:W",
+        "Milio:E",
+        "Aphelios:P"
+      ],
+      "why": "Milio’s range zone and healing help Aphelios deliver attacks from his current weapon pair with a larger safety margin.",
+      "play": "Place Cozy Campfire around Aphelios’s intended firing position and use E when the enemy reaches for him.",
+      "risk": "The current weapons and ammo still matter. Milio cannot turn every weapon pair into the same long-range or close-range combo.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "milio-ashe",
+      "champions": [
+        "Milio",
+        "Ashe"
+      ],
+      "refs": [
+        "Milio:W",
+        "Milio:E",
+        "Ashe:P",
+        "Ashe:Q"
+      ],
+      "why": "Extra attack range helps Ashe apply her slowing attacks from farther away, with Milio’s protection covering the extended trade.",
+      "play": "Keep Ashe in the campfire while she attacks and slows the advancing target. Use Warm Hugs to help her reposition.",
+      "risk": "The range zone is limited and Ashe still lacks a dash. A committed flank can reach her if both champions spend their defensive spells early.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "milio-draven",
+      "champions": [
+        "Milio",
+        "Draven"
+      ],
+      "refs": [
+        "Milio:W",
+        "Milio:E",
+        "Draven:Q"
+      ],
+      "why": "Milio can extend Draven’s attack range and protect the approach to a safe Spinning Axe trade.",
+      "play": "Place the zone around the space Draven can actually use, and shield when he commits an axe attack.",
+      "risk": "Draven’s axe catch location can pull him away from the zone or into danger. Milio’s buff does not make a bad catch safe.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "milio-varus",
+      "champions": [
+        "Milio",
+        "Varus"
+      ],
+      "refs": [
+        "Milio:W",
+        "Milio:E",
+        "Varus:W"
+      ],
+      "why": "Milio’s range zone helps an attack-focused Varus place Blight stacks from farther away before detonating them with an ability.",
+      "play": "Buff while Varus can attack safely, build the actual Blight stacks, then aim the detonation spell.",
+      "risk": "An artillery-only Varus plan may use few attacks and gain less from this window. The range buff does not apply extra Blight without hits.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "milio-sivir",
+      "champions": [
+        "Milio",
+        "Sivir"
+      ],
+      "refs": [
+        "Milio:W",
+        "Milio:E",
+        "Sivir:W"
+      ],
+      "why": "Milio’s attack-range zone gives short-ranged Sivir more room to start attacks while Ricochet spreads her pressure.",
+      "play": "Hold the zone around Sivir’s firing position during a grouped fight, and use E to cover her move between attacks.",
+      "risk": "Sivir must still attack from inside useful range. Ricochet does not protect either champion from an enemy entering the backline.",
+      "goals": [
+        "protect",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "braum-aphelios",
+      "champions": [
+        "Braum",
+        "Aphelios"
+      ],
+      "refs": [
+        "Braum:P",
+        "Braum:Q",
+        "Aphelios:P"
+      ],
+      "why": "Braum can start Concussive Blows and let Aphelios’s subsequent basic attacks help complete its stun.",
+      "play": "Land Braum’s first stack, then focus that target with Aphelios’s available weapon attacks before the marks expire.",
+      "risk": "Aphelios’s current weapons, ammo and attack access matter. Do not assume every weapon ability supplies every remaining passive stack.",
+      "goals": [
+        "protect",
+        "early"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "braum-kalista",
+      "champions": [
+        "Braum",
+        "Kalista"
+      ],
+      "refs": [
+        "Braum:P",
+        "Braum:Q",
+        "Kalista:P",
+        "Kalista:E"
+      ],
+      "why": "Kalista’s attacking pattern can complete Braum’s marks while her spears prepare a Rend follow-up on the same target.",
+      "play": "Let Braum apply the first mark, then keep Kalista’s attacks on that enemy until the stun or a safe Rend window.",
+      "risk": "Changing targets splits both plans. A slow or crowd control effect that prevents Kalista attacking can stop the chain.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "braum-vayne",
+      "champions": [
+        "Braum",
+        "Vayne"
+      ],
+      "refs": [
+        "Braum:P",
+        "Braum:Q",
+        "Vayne:W"
+      ],
+      "why": "Focusing a Braum-marked target lets Vayne work toward both Concussive Blows and her own three-hit Silver Bolts pattern.",
+      "play": "Use Braum’s first stack as the focus cue. Keep attacking that target from a safe distance and use the stun to maintain contact.",
+      "risk": "Both effects have their own counters and timing. Switching targets or being forced out of attack range prevents the planned sequence.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "braum-yunara",
+      "champions": [
+        "Braum",
+        "Yunara"
+      ],
+      "refs": [
+        "Braum:P",
+        "Braum:Q",
+        "Yunara:Q"
+      ],
+      "why": "Yunara’s attack-speed window helps her supply basic attacks after Braum has applied the first Concussive Blows stack.",
+      "play": "Mark a reachable target with Braum, then activate Cultivation of Spirit when Yunara can keep firing.",
+      "risk": "Do not count spread damage as guaranteed passive stacks on every nearby target. The reliable plan needs direct attacks on the marked champion.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "sejuani-olaf",
+      "champions": [
+        "Sejuani",
+        "Olaf"
+      ],
+      "refs": [
+        "Sejuani:E",
+        "Olaf:P",
+        "Olaf:R"
+      ],
+      "why": "Olaf’s melee attacks can build Frost, with his attack-speed pattern helping Sejuani reach a Permafrost stun.",
+      "play": "Stay near Sejuani and attack one target. Use Ragnarok for the enemy control that would otherwise stop Olaf maintaining contact.",
+      "risk": "Olaf still takes damage during Ragnarok. Frost needs the required melee stacks and Sejuani’s cast range before the target escapes.",
+      "goals": [
+        "early",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "sejuani-masteryi",
+      "champions": [
+        "Sejuani",
+        "Master Yi"
+      ],
+      "refs": [
+        "Sejuani:E",
+        "Master Yi:P",
+        "Master Yi:E",
+        "Master Yi:Q"
+      ],
+      "why": "Master Yi’s melee attack sequence can help build Frost so Sejuani can add a stun during the skirmish.",
+      "play": "Keep both champions near the same target and let Yi’s attacks establish the Frost stacks before Sejuani uses E.",
+      "risk": "Yi cannot supply attacks while traveling through Alpha Strike or while controlled. This setup still needs safe contact and the normal Frost requirements.",
+      "goals": [
+        "early",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "sejuani-viego",
+      "champions": [
+        "Sejuani",
+        "Viego"
+      ],
+      "refs": [
+        "Sejuani:E",
+        "Viego:Q",
+        "Viego:W",
+        "Viego:P"
+      ],
+      "why": "Viego’s melee attacks can help Sejuani reach Permafrost, while his own stun can extend the chase when timed separately.",
+      "play": "Focus one target with melee attacks, then stagger Viego’s stun and Sejuani’s E instead of spending both control tools at once.",
+      "risk": "Viego’s possession changes his available kit. Do not assume his normal attack-and-stun sequence remains available in another champion’s body.",
+      "goals": [
+        "early",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "sejuani-ambessa",
+      "champions": [
+        "Sejuani",
+        "Ambessa"
+      ],
+      "refs": [
+        "Sejuani:E",
+        "Ambessa:P"
+      ],
+      "why": "Ambessa’s melee attacks between spells can add Frost while she uses her passive movement to stay near the target.",
+      "play": "Stay within Sejuani’s support range and weave the actual melee attacks between Ambessa’s spell uses.",
+      "risk": "Movement and spell damage alone do not replace the required attacks. Overextending through repeated dashes can leave Sejuani too far away to cast E.",
+      "goals": [
+        "early",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "orianna-hecarim",
+      "champions": [
+        "Orianna",
+        "Hecarim"
+      ],
+      "refs": [
+        "Orianna:E",
+        "Orianna:R",
+        "Hecarim:R"
+      ],
+      "why": "Hecarim can carry Orianna’s Ball into a group before Shockwave pulls nearby enemies toward it.",
+      "play": "Attach the Ball before the charge and confirm its position after Onslaught of Shadows lands. Use Shockwave when the team can follow.",
+      "risk": "Hecarim’s long entry can break the Ball leash. Fear can also move enemies away from the expected Shockwave position.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "orianna-pantheon",
+      "champions": [
+        "Orianna",
+        "Pantheon"
+      ],
+      "refs": [
+        "Orianna:E",
+        "Orianna:R",
+        "Pantheon:W"
+      ],
+      "why": "Pantheon’s targeted leap and stun can put Orianna’s attached Ball beside a priority enemy for Shockwave.",
+      "play": "Send the Ball before Pantheon uses Shield Vault, then follow the confirmed stun with a correctly placed Shockwave.",
+      "risk": "The Ball needs travel time and leash range. Pantheon arriving alone does not guarantee that Orianna or the team can safely reach the fight.",
+      "goals": [
+        "pick",
+        "early"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "orianna-alistar",
+      "champions": [
+        "Orianna",
+        "Alistar"
+      ],
+      "refs": [
+        "Orianna:E",
+        "Orianna:R",
+        "Alistar:Q",
+        "Alistar:W"
+      ],
+      "why": "Alistar can deliver Orianna’s Ball into close range and knock enemies up before a Shockwave follow-up.",
+      "play": "Attach the Ball first and use Alistar’s intended W-Q entry as the cue to check Shockwave placement.",
+      "risk": "A separate Headbutt can push the target away from the Ball. Confirm the actual enemy position and Ball leash before committing R.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "orianna-leona",
+      "champions": [
+        "Orianna",
+        "Leona"
+      ],
+      "refs": [
+        "Orianna:E",
+        "Orianna:R",
+        "Leona:E",
+        "Leona:Q"
+      ],
+      "why": "Leona’s entry can carry Orianna’s Ball onto a stopped enemy, placing Shockwave close to the intended target.",
+      "play": "Shield Leona before she goes in, wait for her E or Q control to connect, then use the Ball’s actual position for R.",
+      "risk": "A failed or distant entry can leave the Ball out of place. Attaching E after Leona has already entered can be too late.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "orianna-renekton",
+      "champions": [
+        "Orianna",
+        "Renekton"
+      ],
+      "refs": [
+        "Orianna:E",
+        "Orianna:R",
+        "Renekton:E",
+        "Renekton:W"
+      ],
+      "why": "Renekton can carry Orianna’s Ball through his dash and hold a nearby target with Ruthless Predator.",
+      "play": "Attach the Ball before Renekton commits. Use his stun as the Shockwave cue and save a route for the team’s follow-up.",
+      "risk": "Renekton’s Fury and dash route affect the entry. His mobility can also pull the Ball beyond its leash if Orianna stays too far back.",
+      "goals": [
+        "early",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "orianna-camille",
+      "champions": [
+        "Orianna",
+        "Camille"
+      ],
+      "refs": [
+        "Orianna:E",
+        "Orianna:R",
+        "Camille:E",
+        "Camille:R"
+      ],
+      "why": "Camille can carry Orianna’s Ball toward her engage, with Hextech Ultimatum restricting the chosen target’s escape area.",
+      "play": "Send the Ball before Hookshot and confirm it remains on Camille when she lands or uses R. Place Shockwave around the trapped target.",
+      "risk": "Camille’s travel can break the Ball leash, and her ultimate confines one target rather than the whole team. A long unsupported entry remains risky.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "galio-malphite",
+      "champions": [
+        "Galio",
+        "Malphite"
+      ],
+      "refs": [
+        "Galio:R",
+        "Galio:W",
+        "Malphite:R"
+      ],
+      "why": "Malphite can enter as Galio’s landing anchor, with Galio’s delayed arrival extending pressure after Unstoppable Force.",
+      "play": "Coordinate the engage before Malphite uses R. Have Galio commit early enough for his landing and taunt to follow the first knock-up.",
+      "risk": "Galio’s landing is delayed and enemies can move after Malphite’s control. The magic shield does not cover every kind of return damage.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "galio-diana",
+      "champions": [
+        "Galio",
+        "Diana"
+      ],
+      "refs": [
+        "Galio:R",
+        "Galio:W",
+        "Diana:E",
+        "Diana:R"
+      ],
+      "why": "Diana’s close-range entry and Moonfall pull can provide a landing area for Galio’s follow-up knock-up.",
+      "play": "Use Diana as the agreed anchor after she enters. Time Galio’s landing around the group Diana has actually pulled together.",
+      "risk": "A moving target group can leave the landing marker. Both champions committing together still needs allied damage and a survivable entry.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "galio-wukong",
+      "champions": [
+        "Galio",
+        "Wukong"
+      ],
+      "refs": [
+        "Galio:R",
+        "Wukong:E",
+        "Wukong:R"
+      ],
+      "why": "Wukong can enter and knock enemies up, giving Galio an allied anchor for another delayed area-control window.",
+      "play": "Plan the landing around Wukong’s real entry. Use the next control window as follow-up instead of stacking every knock-up at the same instant.",
+      "risk": "Galio must target Wukong rather than mistake his clone for the anchor. Distance, landing delay and enemy disengage can split the sequence.",
+      "goals": [
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "galio-rakan",
+      "champions": [
+        "Galio",
+        "Rakan"
+      ],
+      "refs": [
+        "Galio:R",
+        "Rakan:W",
+        "Rakan:R"
+      ],
+      "why": "Rakan’s engage can place Galio’s landing marker near a charmed or knocked-up group.",
+      "play": "Agree on where Rakan will hold the group before Galio commits. Follow the first control with Galio’s landing and nearby spells.",
+      "risk": "Rakan may need to retreat quickly, while Galio’s landing is delayed. The enemy can leave the area if the initial control does not connect.",
+      "goals": [
+        "teamfight",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "shen-masteryi",
+      "champions": [
+        "Shen",
+        "Master Yi"
+      ],
+      "refs": [
+        "Shen:R",
+        "Shen:E",
+        "Master Yi:Q",
+        "Master Yi:R"
+      ],
+      "why": "Shen can protect Yi’s committed approach and arrive with a taunt to create another attack window.",
+      "play": "Apply Stand United before Yi becomes untargetable in Alpha Strike. Shen should taunt the dangerous return threat when he arrives.",
+      "risk": "The channel is delayed and can be interrupted. Yi can still die before Shen arrives or return from Q into an unsafe position.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "shen-olaf",
+      "champions": [
+        "Shen",
+        "Olaf"
+      ],
+      "refs": [
+        "Shen:R",
+        "Shen:E",
+        "Olaf:R"
+      ],
+      "why": "Stand United adds a shield to Olaf’s control-immune commitment, and Shen can arrive to taunt enemies trying to leave him.",
+      "play": "Shield before Olaf takes the main return damage, then use Shen’s arrival to keep a reachable enemy in the melee fight.",
+      "risk": "Ragnarok does not prevent incoming damage. Shen’s channel can fail, and Olaf can lose contact before the support arrives.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "shen-briar",
+      "champions": [
+        "Shen",
+        "Briar"
+      ],
+      "refs": [
+        "Shen:R",
+        "Shen:E",
+        "Briar:W"
+      ],
+      "why": "Shen can shield Briar’s committed frenzy and arrive with control near the target she is attacking.",
+      "play": "Coordinate Stand United before Briar enters a dangerous frenzy, and taunt a threat or escape route once Shen arrives.",
+      "risk": "Briar’s forced aggression can carry her into a bad fight during the delay. Shen’s shield does not give her independent target control.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "shen-tryndamere",
+      "champions": [
+        "Shen",
+        "Tryndamere"
+      ],
+      "refs": [
+        "Shen:R",
+        "Shen:E",
+        "Tryndamere:E",
+        "Tryndamere:R"
+      ],
+      "why": "Shen’s shield and arrival can support Tryndamere’s melee commitment, with a taunt available as his short survival window ends.",
+      "play": "Call the timing of Undying Rage and Stand United so the shield and arrival protect useful portions of the fight rather than expiring together.",
+      "risk": "Undying Rage’s protection ends, and Shen’s arrival is not instant. Bad timing can leave Tryndamere with no safe exit after both spells are spent.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "jinx-nami",
+      "champions": [
+        "Jinx",
+        "Nami"
+      ],
+      "refs": [
+        "Jinx:E",
+        "Jinx:P",
+        "Nami:Q",
+        "Nami:E"
+      ],
+      "why": "Nami’s bubble gives Jinx time to place Chompers, while Tidecaller’s Blessing helps her attack and slow a reachable target.",
+      "play": "Use a confirmed bubble as the cue to place the traps on the target’s escape path. Focus the stopped target and look for the first takedown.",
+      "risk": "Chompers need time to arm, and a bubble can miss. The play does not guarantee Jinx’s reset or give her a dash out of danger.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "jinx-leona",
+      "champions": [
+        "Jinx",
+        "Leona"
+      ],
+      "refs": [
+        "Jinx:E",
+        "Jinx:P",
+        "Leona:E",
+        "Leona:Q"
+      ],
+      "why": "Leona’s control chain gives Jinx a place to set Chompers and start focused attacks toward her first takedown.",
+      "play": "Follow the confirmed E-Q stop, place the traps before the target can leave, and keep Jinx behind Leona while attacking.",
+      "risk": "Leona can engage farther than Jinx can safely follow. The trap’s arming delay and Jinx’s immobility still matter.",
+      "goals": [
+        "early",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "jinx-nautilus",
+      "champions": [
+        "Jinx",
+        "Nautilus"
+      ],
+      "refs": [
+        "Jinx:E",
+        "Jinx:P",
+        "Nautilus:P",
+        "Nautilus:R"
+      ],
+      "why": "Nautilus’s root and knock-up create clear trap and attack windows for Jinx’s first takedown attempt.",
+      "play": "Place Chompers around the controlled target or their exit, then use Jinx’s attacks while Nautilus keeps the immediate threat occupied.",
+      "risk": "Do not chase every distant ultimate target. Jinx must stay in attack range without exposing herself to the rest of the enemy team.",
+      "goals": [
+        "early",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "jinx-rakan",
+      "champions": [
+        "Jinx",
+        "Rakan"
+      ],
+      "refs": [
+        "Jinx:Q",
+        "Jinx:E",
+        "Rakan:W",
+        "Rakan:R"
+      ],
+      "why": "Rakan’s knock-up or charm can hold enemies for Jinx’s traps and rocket attacks.",
+      "play": "Let Rakan’s entry connect, cover the retreat path with Chompers, and attack from behind the engage instead of walking through it.",
+      "risk": "Rakan can escape quickly after entering, while Jinx cannot. A missed entry can leave her without a safe attack window.",
+      "goals": [
+        "teamfight",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "jinx-taric",
+      "champions": [
+        "Jinx",
+        "Taric"
+      ],
+      "refs": [
+        "Jinx:Q",
+        "Taric:W",
+        "Taric:R",
+        "Taric:E"
+      ],
+      "why": "Taric can link protection to Jinx and time Cosmic Radiance around a committed attack window, with Dazzle available to stop an approaching enemy.",
+      "play": "Set Bastion before the fight and start R before the enemy’s main damage reaches Jinx. Keep her within the linked protection area.",
+      "risk": "Cosmic Radiance is delayed and does not grant crowd-control immunity. Taric and Jinx can still be separated or stopped before their damage window.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "jinx-sona",
+      "champions": [
+        "Jinx",
+        "Sona"
+      ],
+      "refs": [
+        "Jinx:E",
+        "Jinx:P",
+        "Sona:W",
+        "Sona:R"
+      ],
+      "why": "Sona can heal or shield Jinx and use Crescendo to create a short window for Chompers and focused attacks.",
+      "play": "Keep Jinx in Sona’s protection range, then place the traps as a confirmed Crescendo stop begins.",
+      "risk": "Both champions are vulnerable to being reached together. Sona’s short stun and Jinx’s trap delay do not remove the need for safe spacing.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "jinx-ivern",
+      "champions": [
+        "Jinx",
+        "Ivern"
+      ],
+      "refs": [
+        "Jinx:Q",
+        "Jinx:E",
+        "Ivern:Q",
+        "Ivern:E"
+      ],
+      "why": "Ivern’s root sets a target for Jinx’s rockets and traps, while Triggerseed can shield her and slow a nearby diver.",
+      "play": "Use a landed root to set Chompers and start attacking. Save the shield for the enemy’s approach rather than spending every tool to chase.",
+      "risk": "Rootcaller’s optional dash can move Jinx into danger. She should keep her firing position instead of treating every rooted target as a safe entry.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "seraphine-lulu",
+      "champions": [
+        "Seraphine",
+        "Lulu"
+      ],
+      "refs": [
+        "Seraphine:W",
+        "Lulu:E"
+      ],
+      "why": "Lulu can shield Seraphine before Surround Sound, meeting its existing-shield condition for healing nearby allies.",
+      "play": "Apply Help, Pix! to Seraphine first, then cast W while that shield remains and the intended allies are nearby.",
+      "risk": "Shielding another ally does not meet Seraphine’s own condition. The shield can be removed before W, and grouping too closely invites area damage.",
+      "goals": [
+        "protect",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "seraphine-karma",
+      "champions": [
+        "Seraphine",
+        "Karma"
+      ],
+      "refs": [
+        "Seraphine:W",
+        "Karma:E",
+        "Karma:R"
+      ],
+      "why": "A Karma shield on Seraphine can prepare Surround Sound’s healing condition, including when a Mantra shield reaches the group.",
+      "play": "Have Inspire cover Seraphine before W, then cast the heal while teammates are still inside Surround Sound’s area.",
+      "risk": "Karma must actually shield Seraphine, and the shield must remain for the condition. Spending Mantra on another spell changes the planned group protection.",
+      "goals": [
+        "protect",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "seraphine-lux",
+      "champions": [
+        "Seraphine",
+        "Lux"
+      ],
+      "refs": [
+        "Seraphine:W",
+        "Lux:W"
+      ],
+      "why": "Prismatic Barrier can give Seraphine the existing shield needed for Surround Sound’s group heal.",
+      "play": "Aim Lux’s returning shield path through Seraphine and wait for the shield to arrive before pressing Surround Sound.",
+      "risk": "Lux’s projectile takes travel time and can miss Seraphine’s path. A shield that arrives after W is too late for the intended condition.",
+      "goals": [
+        "protect",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "seraphine-janna",
+      "champions": [
+        "Seraphine",
+        "Janna"
+      ],
+      "refs": [
+        "Seraphine:W",
+        "Janna:E"
+      ],
+      "why": "Eye Of The Storm can shield Seraphine first so her next Surround Sound can provide its healing effect.",
+      "play": "Call for the shield before Seraphine casts W, then keep the allies needing recovery inside her area.",
+      "risk": "The shield must be on Seraphine and still present. Using Janna’s shield here also spends protection she might need for a threatened carry.",
+      "goals": [
+        "protect",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "seraphine-ivern",
+      "champions": [
+        "Seraphine",
+        "Ivern"
+      ],
+      "refs": [
+        "Seraphine:W",
+        "Seraphine:E",
+        "Ivern:E",
+        "Ivern:Q"
+      ],
+      "why": "Ivern can pre-shield Seraphine for Surround Sound’s heal, while his root can turn a timely Beat Drop into a stun.",
+      "play": "Use Triggerseed before W when the team needs recovery. In a catch, land Rootcaller before Seraphine’s E hits the rooted enemy.",
+      "risk": "The shield or root must still be active at the relevant cast or hit. A late Beat Drop returns to its normal weaker control.",
+      "goals": [
+        "protect",
+        "pick"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "seraphine-nami",
+      "champions": [
+        "Seraphine",
+        "Nami"
+      ],
+      "refs": [
+        "Seraphine:E",
+        "Nami:Q",
+        "Nami:R"
+      ],
+      "why": "Nami’s already-applied control can upgrade Beat Drop: a slowed target can be rooted, and an immobilized target can be stunned.",
+      "play": "Let the wave or bubble apply its effect first, then aim Seraphine E before that control wears off.",
+      "risk": "A missed wave or late follow-up leaves the upgrade absent. Do not assume an ordinary unprepared Beat Drop automatically roots.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "locke-taric",
+      "champions": [
+        "Locke",
+        "Taric"
+      ],
+      "refs": [
+        "Locke:W",
+        "Locke:E",
+        "Taric:W",
+        "Taric:R"
+      ],
+      "why": "Taric can link his delayed invulnerability to Locke’s committed entry and attack window.",
+      "play": "Set Bastion first and begin Cosmic Radiance before Locke takes the enemy’s main damage. Keep the two champions within the link’s useful range.",
+      "risk": "The protection is delayed and does not prevent control. Locke must still manage his W health use and avoid leaving the linked area too early.",
+      "goals": [
+        "protect",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "samira-taric",
+      "champions": [
+        "Samira",
+        "Taric"
+      ],
+      "refs": [
+        "Samira:R",
+        "Taric:W",
+        "Taric:R"
+      ],
+      "why": "Taric can time linked invulnerability over Samira’s vulnerable close-range ultimate channel.",
+      "play": "Establish Bastion and begin R before the dangerous entry, with Samira preparing her Style and channel for the protection window.",
+      "risk": "Samira still needs Style before using R. Invulnerability does not stop enemy crowd control from interrupting her channel.",
+      "goals": [
+        "protect",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "fiora-ivern",
+      "champions": [
+        "Fiora",
+        "Ivern"
+      ],
+      "refs": [
+        "Fiora:P",
+        "Fiora:Q",
+        "Ivern:Q",
+        "Ivern:E"
+      ],
+      "why": "Ivern’s root and delayed shield slow help Fiora keep contact and move to the next vital during a duel.",
+      "play": "Use a landed root to approach, shield Fiora before the return trade, then let her choose the position for Lunge and the next vital.",
+      "risk": "The root does not expose every vital from one position. Fiora still needs space to move and must avoid wasting her defensive timing.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "jax-lulu",
+      "champions": [
+        "Jax",
+        "Lulu"
+      ],
+      "refs": [
+        "Jax:P",
+        "Jax:E",
+        "Lulu:W",
+        "Lulu:E"
+      ],
+      "why": "Lulu’s speed and shielding support Jax’s repeated attacks, with his own Counter Strike covering a timed attack-denial window.",
+      "play": "Buff Jax when he reaches a target he can keep hitting. Use the shield around the return damage and preserve his E for the actual attacks.",
+      "risk": "Counter Strike does not block every kind of damage. Spending Whimsy offensively also gives up its polymorph option for that moment.",
+      "goals": [
+        "protect",
+        "scaling"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "irelia-nami",
+      "champions": [
+        "Irelia",
+        "Nami"
+      ],
+      "refs": [
+        "Irelia:Q",
+        "Irelia:P",
+        "Nami:E",
+        "Nami:W"
+      ],
+      "why": "Nami’s damage-and-slow buff supports Irelia’s attacks and spell hits, with healing available during a committed melee trade.",
+      "play": "Apply Tidecaller’s Blessing just before Irelia’s real entry and stay close enough to return a useful heal.",
+      "risk": "Nami’s slow does not mark targets for Irelia’s Q reset. Irelia must still satisfy her own reset and passive requirements.",
+      "goals": [
+        "early",
+        "protect"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "heimerdinger-zyra",
+      "champions": [
+        "Heimerdinger",
+        "Zyra"
+      ],
+      "refs": [
+        "Heimerdinger:Q",
+        "Heimerdinger:E",
+        "Zyra:E"
+      ],
+      "why": "Zyra’s root can hold a target inside Heimerdinger’s turret area and make his grenade center easier to aim.",
+      "play": "Set the turret position first, land Grasping Roots, then aim the grenade’s center before the root ends.",
+      "risk": "Turrets and plants can be cleared, and the root can miss. This setup needs an established area rather than a blind chase away from the turrets.",
+      "goals": [
+        "pick",
+        "teamfight"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kassadin-nautilus",
+      "champions": [
+        "Kassadin",
+        "Nautilus"
+      ],
+      "refs": [
+        "Kassadin:R",
+        "Nautilus:P",
+        "Nautilus:R"
+      ],
+      "why": "Nautilus can hold a target while Kassadin chooses a Riftwalk follow-up position.",
+      "play": "Follow the confirmed root or knock-up, with enough mana and a return route for Kassadin’s next movement.",
+      "risk": "A distant Nautilus engage can exceed Kassadin’s useful reach. Entering without mana or an exit can turn the catch against him.",
+      "goals": [
+        "pick",
+        "scaling"
+      ],
+      "priority": 2
     }
   ],
   "abilities": {
@@ -3700,1688 +6072,2162 @@ const teamSynergyResearch = {
       "slot": "R",
       "name": "Last Breath",
       "description": "Blinks to an <factionIonia1>Airborne</factionIonia1> enemy champion, dealing physical damage and holding all <factionIonia1>Airborne</factionIonia1> enemies in the area in the air. Grants maximum Flow but resets all stacks of Gathering Storm.<br><br>For a moderate time afterwards, Yasuo's critical strikes gain significant Bonus Armor Penetration.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Yasuo.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yasuo.json"
     },
     "Malphite:R": {
       "champion": "Malphite",
       "slot": "R",
       "name": "Unstoppable Force",
       "description": "Malphite launches himself to a location at high speed, damaging enemies and knocking them into the air.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Malphite.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Malphite.json"
     },
     "Neeko:R": {
       "champion": "Neeko",
       "slot": "R",
       "name": "Pop Blossom",
       "description": "After a short preparation, Neeko leaps into the air, knocking up all nearby enemies. Upon landing, nearby enemies are damaged and stunned. The preparation is hidden if Neeko is disguised.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Neeko.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Neeko.json"
     },
     "Rell:W": {
       "champion": "Rell",
       "slot": "W",
       "name": "Ferromancy: Crash Down",
       "description": "Mounted: Rell Dismounts, crashing down in her armor, Knocking enemies up and gaining a large Shield. While dismounted, she gains Armor, Magic Resist, Attack Speed, and Attack Range, but is Slowed.<br><br>Dismounted: Rell forms her Mount, gaining a burst of speed and Knocking Up the next enemy she attacks.<br><br>",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Rell.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rell.json"
     },
     "Wukong:R": {
       "champion": "Wukong",
       "slot": "R",
       "name": "Cyclone",
       "description": "Wukong's extends his staff and spins it around repeatedly, gaining Move Speed.<br><br>Enemies struck take damage and are knocked up.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/MonkeyKing.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/MonkeyKing.json"
     },
     "Alistar:Q": {
       "champion": "Alistar",
       "slot": "Q",
       "name": "Pulverize",
       "description": "Alistar smashes the ground, dealing damage to nearby enemies and tossing them into the air.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Alistar.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Alistar.json"
     },
     "Nautilus:R": {
       "champion": "Nautilus",
       "slot": "R",
       "name": "Depth Charge",
       "description": "Nautilus fires a shockwave into the earth that chases an opponent. This shockwave rips up the earth above it, knocking enemies into the air. When it reaches the opponent, the shockwave erupts, knocking his target into the air and stunning them.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Nautilus.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nautilus.json"
     },
     "Rakan:W": {
       "champion": "Rakan",
       "slot": "W",
       "name": "Grand Entrance",
       "description": "Dashes to a location, knocking up nearby enemies on arrival.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Rakan.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rakan.json"
     },
     "Gragas:E": {
       "champion": "Gragas",
       "slot": "E",
       "name": "Body Slam",
       "description": "Gragas charges to a location and collides with the first enemy unit he comes across, dealing damage to all nearby enemy units and stunning them.",
-      "tooltip": "Gragas charges forward, colliding with the first enemy, <status>Knocking Up</status> nearby enemies for {{ stunduration }} second and dealing <magicDamage>{{ totaldamage }} magic damage</magicDamage> to them.<br /><br />This Ability's Cooldown is reduced by {{ cooldownrefund*100 }}% if Gragas collides with an enemy.{{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Gragas.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gragas.json",
+      "tooltip": "Gragas charges forward, colliding with the first enemy, <status>Knocking Up</status> nearby enemies for {{ stunduration }} second and dealing <magicDamage>{{ totaldamage }} magic damage</magicDamage> to them.<br /><br />This Ability's Cooldown is reduced by {{ cooldownrefund*100 }}% if Gragas collides with an enemy.{{ spellmodifierdescriptionappend }}"
     },
     "Ornn:R": {
       "champion": "Ornn",
       "slot": "R",
       "name": "Call of the Forge God",
       "description": "Ornn summons a massive elemental at a location which travels toward him with increasing speed. Enemies run over by the elemental take damage, are slowed and are made Brittle. Ornn can recast the ability to charge into the elemental, redirecting it in the direction he hits it, causing the elemental to affect any enemies it runs over to be knocked up, dealing the same damage and re-applying Brittle.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Ornn.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ornn.json"
     },
     "Zac:E": {
       "champion": "Zac",
       "slot": "E",
       "name": "Elastic Slingshot",
       "description": "Zac attaches his arms to the ground and stretches back, launching himself forward.",
-      "tooltip": "<charge>Begin Charging:</charge> Zac pulls himself taut, charging up a dash over {{ channeltime }} seconds.<br /><br /><release>Release:</release> Zac launches himself and <status>Knocks Up</status> enemies where he lands for up to {{ maxstun }} second (based on charge time), dealing them <magicDamage>{{ damage }} magic damage</magicDamage>. Zac spawns an extra chunk of <keywordMajor>Goo</keywordMajor> for each enemy champion hit.{{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Zac.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zac.json",
+      "tooltip": "<charge>Begin Charging:</charge> Zac pulls himself taut, charging up a dash over {{ channeltime }} seconds.<br /><br /><release>Release:</release> Zac launches himself and <status>Knocks Up</status> enemies where he lands for up to {{ maxstun }} second (based on charge time), dealing them <magicDamage>{{ damage }} magic damage</magicDamage>. Zac spawns an extra chunk of <keywordMajor>Goo</keywordMajor> for each enemy champion hit.{{ spellmodifierdescriptionappend }}"
     },
     "Jarvan IV:Q": {
       "champion": "Jarvan IV",
       "slot": "Q",
       "name": "Dragon Strike",
       "description": "Jarvan IV extends his lance, dealing physical damage and lowering the Armor of enemies in its path. Additionally, this will pull Jarvan to his Demacian Standard, knocking up enemies in his path.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/JarvanIV.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/JarvanIV.json"
     },
     "Jarvan IV:E": {
       "champion": "Jarvan IV",
       "slot": "E",
       "name": "Demacian Standard",
       "description": "Jarvan IV carries the pride of Demacia, passively granting him bonus Attack Speed. Activating Demacian Standard allows Jarvan IV to place a Demacian flag that deals magic damage on impact and grants Attack Speed to nearby allied champions.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/JarvanIV.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/JarvanIV.json"
     },
     "Nami:R": {
       "champion": "Nami",
       "slot": "R",
       "name": "Tidal Wave",
       "description": "Summons a massive Tidal Wave that knocks up, slows, and damages enemies. Allies hit gain double the effect of Surging Tides.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Nami.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nami.json"
     },
     "Braum:R": {
       "champion": "Braum",
       "slot": "R",
       "name": "Glacial Fissure",
       "description": "Braum slams the ground, knocking up enemies nearby and in a line in front of him. A fissure is left along the line that slows enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Braum.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Braum.json"
     },
     "Vi:R": {
       "champion": "Vi",
       "slot": "R",
       "name": "Cease and Desist",
       "description": "Vi runs down an enemy, knocking aside anyone in the way. When she reaches her target she knocks it into the air, jumps after it, and slams it back into the ground.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Vi.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vi.json"
     },
     "Xin Zhao:Q": {
       "champion": "Xin Zhao",
       "slot": "Q",
       "name": "Three Talon Strike",
       "description": "Xin Zhao's next 3 standard attacks deal increased damage with the third attack knocking an opponent into the air.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/XinZhao.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/XinZhao.json"
     },
     "Lee Sin:R": {
       "champion": "Lee Sin",
       "slot": "R",
       "name": "Dragon's Rage",
       "description": "Lee Sin performs a powerful roundhouse kick launching his target back, dealing physical damage to the target and any enemies they collide with. Enemies the target collides with are knocked into the air for a short duration. This technique was taught to him by Jesse Perring, although Lee Sin does not kick players off the map.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/LeeSin.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/LeeSin.json"
     },
     "Orianna:E": {
       "champion": "Orianna",
       "slot": "E",
       "name": "Command: Protect",
       "description": "Orianna commands her Ball to attach to an allied champion, Shielding them and dealing magic damage to any enemies it passes through on the way. Additionally, the Ball grants additional Armor and Magic Resist to the champion it is attached to.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Orianna.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Orianna.json"
     },
     "Orianna:R": {
       "champion": "Orianna",
       "slot": "R",
       "name": "Command: Shockwave",
       "description": "Orianna commands her Ball to unleash a shockwave, dealing magic damage and launching nearby enemies towards the Ball after a short delay.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Orianna.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Orianna.json"
     },
     "Jarvan IV:R": {
       "champion": "Jarvan IV",
       "slot": "R",
       "name": "Cataclysm",
       "description": "Jarvan IV heroically leaps into battle at a target with such force that he terraforms the surrounding area to create an arena around them. Nearby enemies are damaged at the moment of impact.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/JarvanIV.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/JarvanIV.json"
     },
     "Diana:E": {
       "champion": "Diana",
       "slot": "E",
       "name": "Lunar Rush",
       "description": "Becomes the living embodiment of the vengeful moon, dashing to an enemy and dealing magic damage.<br><br>Lunar Rush has no cooldown when used to dash to an enemy afflicted with Moonlight. All other enemies will have the Moonlight debuff removed regardless of whether they were the target of Lunar Rush.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Diana.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Diana.json"
     },
     "Wukong:E": {
       "champion": "Wukong",
       "slot": "E",
       "name": "Nimbus Strike",
       "description": "Wukong dashes to a targeted enemy and sends out images to attack enemies near his target, dealing damage to each enemy struck.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/MonkeyKing.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/MonkeyKing.json"
     },
     "Nocturne:R": {
       "champion": "Nocturne",
       "slot": "R",
       "name": "Paranoia",
       "description": "Nocturne reduces the sight radius of all enemy champions and removes their ally vision in the process. He can then launch himself at a nearby enemy champion.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Nocturne.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nocturne.json"
     },
     "Xin Zhao:E": {
       "champion": "Xin Zhao",
       "slot": "E",
       "name": "Audacious Charge",
       "description": "Xin Zhao charges to an enemy, gaining increased Attack Speed and dealing damage to all enemies in the area, slowing them briefly. This Ability gains increased range against Challenged targets.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/XinZhao.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/XinZhao.json"
     },
     "Miss Fortune:R": {
       "champion": "Miss Fortune",
       "slot": "R",
       "name": "Bullet Time",
       "description": "Miss Fortune channels a barrage of bullets into a cone in front of her, dealing large amounts of damage to enemies. Each wave of Bullet Time can critically strike",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/MissFortune.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/MissFortune.json"
     },
     "Amumu:R": {
       "champion": "Amumu",
       "slot": "R",
       "name": "Curse of the Sad Mummy",
       "description": "Amumu entangles surrounding enemy units in bandages, applying his <keywordMajor>Curse</keywordMajor>, damaging and stunning them.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Amumu.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Amumu.json"
     },
     "Leona:R": {
       "champion": "Leona",
       "slot": "R",
       "name": "Solar Flare",
       "description": "Leona calls down a beam of solar energy, dealing damage to enemies in an area. Enemies in the center of the area are stunned, while enemies on the outside are slowed.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Leona.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Leona.json"
     },
     "Rell:R": {
       "champion": "Rell",
       "slot": "R",
       "name": "Magnet Storm",
       "description": "Rell explodes in a magnetic fury, violently Pulling nearby enemies toward herself. Then Rell constantly Drags nearby enemies toward herself for a short while, dealing magic damage over time.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Rell.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rell.json"
     },
     "Seraphine:R": {
       "champion": "Seraphine",
       "slot": "R",
       "name": "Encore",
       "description": "Seraphine deals damage and charms enemies hit, refreshing the range with every allied or enemy champion hit.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Seraphine.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Seraphine.json"
     },
     "Sona:R": {
       "champion": "Sona",
       "slot": "R",
       "name": "Crescendo",
       "description": "Sona plays her ultimate chord, stunning enemy champions and forcing them to dance and dealing magic damage to them.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Sona.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sona.json"
     },
     "Ashe:R": {
       "champion": "Ashe",
       "slot": "R",
       "name": "Enchanted Crystal Arrow",
       "description": "Ashe fires a missile of ice in a straight line. If the arrow collides with an enemy Champion, it deals damage and stuns the Champion, stunning for longer the farther arrow has traveled. In addition, surrounding enemy units take damage and are slowed.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Ashe.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ashe.json"
     },
     "Sejuani:E": {
       "champion": "Sejuani",
       "slot": "E",
       "name": "Permafrost",
       "description": "Sejuani freezes and stuns an enemy champion that has maximum Frost stacks.",
-      "tooltip": "<spellPassive>Passive:</spellPassive> Nearby melee allied champions' Attacks apply a stack to champions and jungle monsters.<br /><br /><spellPassive>Active:</spellPassive> Sejuani deals <magicDamage>{{ totaldamage }} magic damage</magicDamage> to target enemy with 4 stacks and <status>Stuns</status> them for {{ ccduration }} second. {{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Sejuani.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sejuani.json",
+      "tooltip": "<spellPassive>Passive:</spellPassive> Nearby melee allied champions' Attacks apply a stack to champions and jungle monsters.<br /><br /><spellPassive>Active:</spellPassive> Sejuani deals <magicDamage>{{ totaldamage }} magic damage</magicDamage> to target enemy with 4 stacks and <status>Stuns</status> them for {{ ccduration }} second. {{ spellmodifierdescriptionappend }}"
     },
     "Darius:E": {
       "champion": "Darius",
       "slot": "E",
       "name": "Apprehend",
       "description": "Darius hones his axe, passively causing his physical damage to ignore a percentage of his target's Armor. When activated, Darius sweeps up his enemies with his axe's hook and pulls them to him.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Darius.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Darius.json"
     },
     "Renekton:W": {
       "champion": "Renekton",
       "slot": "W",
       "name": "Ruthless Predator",
       "description": "Renekton slashes his target twice, dealing moderate physical damage and stuns them for 0.75 seconds. If Renekton has more than 50 Fury, he slashes his target three times, destroying damage shields on the target, dealing high physical damage, and stunning them for 1.5 seconds.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Renekton.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Renekton.json"
     },
     "Jax:E": {
       "champion": "Jax",
       "slot": "E",
       "name": "Counter Strike",
       "description": "Jax's combat prowess allows him to dodge all incoming attacks for a short duration and then quickly counterattack, stunning all surrounding enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Jax.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jax.json"
     },
     "Irelia:Q": {
       "champion": "Irelia",
       "slot": "Q",
       "name": "Bladesurge",
       "description": "Irelia dashes forward to strike her target, healing herself. If the target is Marked or dies to Bladesurge, its cooldown refreshes.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Irelia.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Irelia.json"
     },
     "Camille:E": {
       "champion": "Camille",
       "slot": "E",
       "name": "Hookshot",
       "description": "Camille pulls herself to a wall, leaping off and knocking up enemy champions upon landing.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Camille.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Camille.json"
     },
     "Yone:Q": {
       "champion": "Yone",
       "slot": "Q",
       "name": "Mortal Steel",
       "description": "Thrusts forward, damaging all enemies in a line.<br><br>On hit, grants a stack of Gathering Storm for a few seconds. At 2 stacks, Mortal Steel dashes Yone forward with a gust of wind knocking enemies <status>Airborne</status>.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Yone.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yone.json"
     },
     "Yasuo:Q": {
       "champion": "Yasuo",
       "slot": "Q",
       "name": "Steel Tempest",
       "description": "Thrusts forward, damaging all enemies in a line.<br><br>On hit, grants a stack of Gathering Storm for a few seconds. At 2 stacks, Steel Tempest fires a whirlwind that knocks <font color='#6655CC'>Airborne</font>.<br><br>Steel Tempest is treated as a basic attack and scales with all the same things.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Yasuo.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yasuo.json"
     },
     "Tryndamere:E": {
       "champion": "Tryndamere",
       "slot": "E",
       "name": "Spinning Slash",
       "description": "Tryndamere slices toward a target unit, dealing damage to enemies in his path.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Tryndamere.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Tryndamere.json"
     },
     "Lulu:W": {
       "champion": "Lulu",
       "slot": "W",
       "name": "Whimsy",
       "description": "If cast on an ally, grants them Attack Speed and Move Speed for a short time. If cast on an enemy, turns them into an adorable critter that can't attack or cast spells.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Lulu.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lulu.json"
     },
     "Lulu:E": {
       "champion": "Lulu",
       "slot": "E",
       "name": "Help, Pix!",
       "description": "If cast on an ally, commands Pix to jump to an ally and shield them. He then follows them and aids their attacks. If cast on an enemy, commands Pix to jump to an enemy and damage them. He then follows them and grants you vision of that enemy.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Lulu.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lulu.json"
     },
     "Lulu:R": {
       "champion": "Lulu",
       "slot": "R",
       "name": "Wild Growth",
       "description": "Lulu enlarges an ally, knocking nearby enemies into the air and granting the ally a large amount of bonus health. For the next few seconds, that ally gains an aura that slows nearby enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Lulu.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lulu.json"
     },
     "Jinx:Q": {
       "champion": "Jinx",
       "slot": "Q",
       "name": "Switcheroo!",
       "description": "Jinx modifies her basic attacks by swapping between Pow-Pow, her minigun and Fishbones, her rocket launcher. Attacks with Pow-Pow grant Attack Speed, while attacks with Fishbones deal area of effect damage, gain increased range, but drain Mana and attack slower.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Jinx.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jinx.json"
     },
     "Kog'Maw:W": {
       "champion": "Kog'Maw",
       "slot": "W",
       "name": "Bio-Arcane Barrage",
       "description": "Kog'Maw's attacks gain range and deal a percent of the target's maximum health as magic damage %i:OnHit% <OnHit>On-Hit</OnHit>.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/KogMaw.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/KogMaw.json"
     },
     "Twitch:R": {
       "champion": "Twitch",
       "slot": "R",
       "name": "Spray and Pray",
       "description": "Twitch unleashes the full power of his crossbow, shooting bolts over a great distance that pierce all enemies caught in their path.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Twitch.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Twitch.json"
     },
     "Vayne:W": {
       "champion": "Vayne",
       "slot": "W",
       "name": "Silver Bolts",
       "description": "Vayne tips her bolts with a rare metal, toxic to evil things. The third consecutive attack or ability against the same target deals a percentage of the target's max health as bonus true damage.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Vayne.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vayne.json"
     },
     "Zeri:Q": {
       "champion": "Zeri",
       "slot": "Q",
       "name": "Burst Fire",
       "description": "Burst Fire shoots a burst of 7 rounds that deal attack damage to the first enemy hit. This Ability is treated as an Attack.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Zeri.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zeri.json"
     },
     "Milio:W": {
       "champion": "Milio",
       "slot": "W",
       "name": "Cozy Campfire",
       "description": "Create an empowering zone that heals allies and increases attack range to those inside. The zone follows the ally nearest to the cast point.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Milio.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Milio.json"
     },
     "Milio:E": {
       "champion": "Milio",
       "slot": "E",
       "name": "Warm Hugs",
       "description": "Milio tosses a shield to an ally, temporarily increasing their movement speed. This ability has 2 charges.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Milio.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Milio.json"
     },
     "Milio:R": {
       "champion": "Milio",
       "slot": "R",
       "name": "Breath of Life",
       "description": "Milio unleashes a wave of soothing flames that heal and remove crowd control effects from allies in range.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Milio.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Milio.json"
     },
     "Jinx:P": {
       "champion": "Jinx",
       "slot": "P",
       "name": "Get Excited!",
       "description": "Jinx receives massively increased Move Speed and Attack Speed whenever she helps kill or destroy an enemy champions epic jungle monster, or structure.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Jinx.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jinx.json"
     },
     "Janna:Q": {
       "champion": "Janna",
       "slot": "Q",
       "name": "Howling Gale",
       "description": "By creating a localized change in pressure and temperature, Janna is able to create a small storm that grows in size with time. She can activate the spell again to release the storm. On release this storm will fly towards the direction it was cast in, dealing damage and knocking away any enemies in its path.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Janna.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Janna.json"
     },
     "Janna:E": {
       "champion": "Janna",
       "slot": "E",
       "name": "Eye Of The Storm",
       "description": "Janna conjures a defensive gale that shields an ally champion or turret from incoming damage and increases their Attack Damage.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Janna.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Janna.json"
     },
     "Janna:R": {
       "champion": "Janna",
       "slot": "R",
       "name": "Monsoon",
       "description": "Janna surrounds herself in a magical storm, throwing enemies back. After the storm has settled, soothing winds heal nearby allies while the ability is active.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Janna.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Janna.json"
     },
     "Thresh:W": {
       "champion": "Thresh",
       "slot": "W",
       "name": "Dark Passage",
       "description": "Thresh throws out a lantern that shields nearby allied Champions from damage. Allies can click the lantern to dash to Thresh.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Thresh.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Thresh.json"
     },
     "Thresh:E": {
       "champion": "Thresh",
       "slot": "E",
       "name": "Flay",
       "description": "Thresh's attacks wind up, dealing more damage the longer he waits between attacks. When activated, Thresh sweeps his chain, knocking all enemies hit in the direction of the blow.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Thresh.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Thresh.json"
     },
     "Braum:P": {
       "champion": "Braum",
       "slot": "P",
       "name": "Concussive Blows",
       "description": "Braum's basic attacks apply Concussive Blows. Once the first stack is applied, <font color='#FFF673'>ally</font> basic attacks also stack Concussive Blows. <br><br>Upon reaching 4 stacks, the target is stunned and takes magic damage. For the next few seconds they cannot receive new stacks, but take bonus magic damage from Braum's attacks.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Braum.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Braum.json"
     },
     "Braum:E": {
       "champion": "Braum",
       "slot": "E",
       "name": "Unbreakable",
       "description": "Braum raises his shield in a direction for several seconds, intercepting all projectiles causing them to hit him and be destroyed. He negates the damage of the first attack completely and reduces the damage of all subsequent attacks from this direction.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Braum.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Braum.json"
     },
     "Renata Glasc:W": {
       "champion": "Renata Glasc",
       "slot": "W",
       "name": "Bailout",
       "description": "Renata buffs an allied champion to fight harder, delaying their death and potentially saving them if they get a takedown.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Renata.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Renata.json"
     },
     "Lucian:P": {
       "champion": "Lucian",
       "slot": "P",
       "name": "Lightslinger",
       "description": "Whenever Lucian uses an ability, his next attack becomes a double-shot. When Lucian is healed or shielded by an ally, or when a nearby enemy Champion is immobilized, his next 2 basic attacks will deal bonus magic damage.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Lucian.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lucian.json"
     },
     "Nami:E": {
       "champion": "Nami",
       "slot": "E",
       "name": "Tidecaller's Blessing",
       "description": "Empowers an allied champion for a short duration. The ally's basic attacks and spells deal bonus magic damage and slow the target.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Nami.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nami.json"
     },
     "Caitlyn:W": {
       "champion": "Caitlyn",
       "slot": "W",
       "name": "Yordle Snap Trap",
       "description": "Caitlyn sets a trap that, when sprung, reveals and immobilizes the enemy champion for 1.5 seconds, granting Caitlyn an empowered Headshot.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Caitlyn.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Caitlyn.json",
+      "tooltip": "Caitlyn sets a trap that <status>Roots</status> the first champion that steps on it for {{ rootduration }} seconds and granting <keywordStealth>True Sight</keywordStealth> of them for 3 seconds. Traps last for {{ trapduration }} seconds, and {{ maximumtraps }} traps may be active at once. This Ability has {{ maximumcharges }} charges ({{ ammorechargetime }} second refresh).<br /><br />Targets rooted by this Ability take an additional <physicalDamage>{{ headshotbonusdamage }} physical damage</physicalDamage> from <keywordMajor>Headshot</keywordMajor>.{{ spellmodifierdescriptionappend }}"
     },
     "Lux:Q": {
       "champion": "Lux",
       "slot": "Q",
       "name": "Light Binding",
       "description": "Lux releases a sphere of light that binds and deals damage to up to two enemy units.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Lux.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lux.json"
     },
     "Morgana:Q": {
       "champion": "Morgana",
       "slot": "Q",
       "name": "Dark Binding",
       "description": "Morgana binds an enemy in place with dark magic, forcing them to feel the pain they've caused and dealing magic damage. ",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Morgana.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Morgana.json"
     },
     "Nautilus:P": {
       "champion": "Nautilus",
       "slot": "P",
       "name": "Staggering Blow",
       "description": "Nautilus' first Attack against a target deals increased physical damage and roots them briefly.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Nautilus.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nautilus.json"
     },
     "Jhin:W": {
       "champion": "Jhin",
       "slot": "W",
       "name": "Deadly Flourish",
       "description": "Jhin brandishes his cane, firing a single shot with incredible range. It pierces through minions and monsters, but stops on the first champion hit. If the target was recently struck by Jhin's allies, lotus traps, or damaged by Jhin, they are rooted.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Jhin.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jhin.json",
+      "tooltip": "Jhin fires a long range shot dealing <physicalDamage>{{ totaldamage }} physical damage</physicalDamage> to the first champion hit and other enemies along the way.<br /><br />If this skill strikes a champion that has been damaged by an allied champion within the last {{ spottingduration }} seconds, it will <status>Root</status> them for {{ rootduration }} seconds and grant Jhin <spellName>Whisper</spellName>'s Move Speed.{{ spellmodifierdescriptionappend }}"
     },
     "Ashe:W": {
       "champion": "Ashe",
       "slot": "W",
       "name": "Volley",
       "description": "Ashe fires arrows in a cone for increased damage. Also applies Frost Shot.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Ashe.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ashe.json"
     },
     "Zyra:E": {
       "champion": "Zyra",
       "slot": "E",
       "name": "Grasping Roots",
       "description": "Zyra sends forth vines through the ground to ensnare her target, dealing damage and rooting enemies they come across. If cast near a seed, Grasping Roots grows a Vine Lasher, whose short range attacks reduce enemy Move Speed.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Zyra.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zyra.json"
     },
     "Kalista:R": {
       "champion": "Kalista",
       "slot": "R",
       "name": "Fate's Call",
       "description": "Kalista teleports the Oathsworn ally to herself. They gain the ability to dash toward a position, knocking enemy champions back.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Kalista.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kalista.json"
     },
     "Nautilus:Q": {
       "champion": "Nautilus",
       "slot": "Q",
       "name": "Dredge Line",
       "description": "Nautilus hurls his anchor forward.  Colliding with an enemy pulls them and Nautilus together, dealing magic damage.  Colliding with terrain pulls Nautilus towards it.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Nautilus.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nautilus.json"
     },
     "Leona:E": {
       "champion": "Leona",
       "slot": "E",
       "name": "Zenith Blade",
       "description": "Leona projects a solar image of her sword, dealing magic damage to all enemies in a line. When the image fades, the last enemy champion struck will be briefly immobilized and Leona will dash to them.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Leona.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Leona.json"
     },
     "Galio:R": {
       "champion": "Galio",
       "slot": "R",
       "name": "Hero's Entrance",
       "description": "Galio designates an ally's position as his landing spot, granting all allies in the area a magic shield. After a delay Galio smashes down location, knocking up nearby enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Galio.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Galio.json"
     },
     "Camille:R": {
       "champion": "Camille",
       "slot": "R",
       "name": "The Hextech Ultimatum",
       "description": "Camille dashes to target champion, anchoring them to the area. She also deals bonus magic damage to the target with her basic attacks.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Camille.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Camille.json"
     },
     "Shen:R": {
       "champion": "Shen",
       "slot": "R",
       "name": "Stand United",
       "description": "Shen shields target allied champion from incoming damage, and soon after teleports to their location.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Shen.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shen.json"
     },
     "Nilah:P": {
       "champion": "Nilah",
       "slot": "P",
       "name": "Joy Unending",
       "description": "Nilah gains increased experience from last-hitting minions along with the ability to enhance and share nearby healing and shielding from her allies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Nilah.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nilah.json"
     },
     "Nami:W": {
       "champion": "Nami",
       "slot": "W",
       "name": "Ebb and Flow",
       "description": "Unleashes a stream of water that bounces back and forth between allied and enemy champions, healing allies and damaging enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Nami.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nami.json"
     },
     "Soraka:W": {
       "champion": "Soraka",
       "slot": "W",
       "name": "Astral Infusion",
       "description": "Soraka sacrifices a portion of her own health to heal another friendly champion.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Soraka.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Soraka.json"
     },
     "Sona:W": {
       "champion": "Sona",
       "slot": "W",
       "name": "Aria of Perseverance",
       "description": "Sona plays the Aria of Perseverance, sending out protective melodies, healing Sona and a nearby wounded ally. Sona gains a temporary aura that grants allies tagged by the zone a temporary shield.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Sona.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sona.json"
     },
     "Taric:Q": {
       "champion": "Taric",
       "slot": "Q",
       "name": "Starlight's Touch",
       "description": "Heals nearby allied champions based on charges stored. Bravado-empowered attacks grant a charge of Starlight's Touch.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Taric.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Taric.json"
     },
     "Kai'Sa:P": {
       "champion": "Kai'Sa",
       "slot": "P",
       "name": "Second Skin",
       "description": "Kai'Sa's basic attacks stack Plasma, dealing increasing bonus magic damage. Allies' immobilizing effects help stack Plasma. Additionally, Kai'Sa's item purchases upgrade her basic spells to have more powerful properties.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Kaisa.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kaisa.json"
     },
     "Kai'Sa:R": {
       "champion": "Kai'Sa",
       "slot": "R",
       "name": "Killer Instinct",
       "description": "Kai'Sa dashes near an enemy champion.",
-      "tooltip": "Kai'Sa warps near an enemy champion affected by <keywordMajor>Plasma</keywordMajor> and gains <shield>{{ rcalculatedshieldvalue }} Shield</shield> for {{ rshieldduration }} seconds.{{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Kaisa.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kaisa.json",
+      "tooltip": "Kai'Sa warps near an enemy champion affected by <keywordMajor>Plasma</keywordMajor> and gains <shield>{{ rcalculatedshieldvalue }} Shield</shield> for {{ rshieldduration }} seconds.{{ spellmodifierdescriptionappend }}"
     },
     "Blitzcrank:E": {
       "champion": "Blitzcrank",
       "slot": "E",
       "name": "Power Fist",
       "description": "Blitzcrank charges up their fist to make the next attack deal double damage and pop their target up in the air.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Blitzcrank.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Blitzcrank.json"
     },
     "Cho'Gath:Q": {
       "champion": "Cho'Gath",
       "slot": "Q",
       "name": "Rupture",
       "description": "Ruptures the ground at target location, popping enemy units into the air, dealing damage and slowing them.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Chogath.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Chogath.json"
     },
     "Gnar:R": {
       "champion": "Gnar",
       "slot": "R",
       "name": "GNAR!",
       "description": "Mega Gnar throws everything around him in a chosen direction, dealing damage and slowing them.  Any enemy that hits a wall is stunned and takes bonus damage.",
-      "tooltip": "<keywordMajor>Mini Gnar Passive:</keywordMajor> Increase <spellName>Hyper's</spellName> <speed>Move Speed</speed>.<br /><br /><keywordMajor>Mega Gnar:</keywordMajor> Gnar tosses nearby enemies, dealing <physicalDamage>{{ damage }} physical damage</physicalDamage>, <status>Knocking Back</status>, and <status>Slowing</status> them by {{ rslowpercent }}% for {{ rccduration }} seconds. Enemies that hit a wall instead take <physicalDamage>{{ walldamage }} physical damage</physicalDamage> and are <status>Stunned</status>.{{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Gnar.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gnar.json",
+      "tooltip": "<keywordMajor>Mini Gnar Passive:</keywordMajor> Increase <spellName>Hyper's</spellName> <speed>Move Speed</speed>.<br /><br /><keywordMajor>Mega Gnar:</keywordMajor> Gnar tosses nearby enemies, dealing <physicalDamage>{{ damage }} physical damage</physicalDamage>, <status>Knocking Back</status>, and <status>Slowing</status> them by {{ rslowpercent }}% for {{ rccduration }} seconds. Enemies that hit a wall instead take <physicalDamage>{{ walldamage }} physical damage</physicalDamage> and are <status>Stunned</status>.{{ spellmodifierdescriptionappend }}"
     },
     "K'Sante:R": {
       "champion": "K'Sante",
       "slot": "R",
       "name": "All Out",
       "description": "K'Sante knocks an enemy back, launching them through any wall in their path. Then, K'Sante goes All Out and dashes after them, gaining increased damage, healing, and transformed abilities at the cost of reduced defenses.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/KSante.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/KSante.json"
     },
     "Sett:E": {
       "champion": "Sett",
       "slot": "E",
       "name": "Facebreaker",
       "description": "Sett pulls in all enemies on opposite sides of him, dealing damage and stunning them. If enemies were only on one side, they are slowed instead of stunned.",
-      "tooltip": "Sett smashes enemies on either side of him into each other, dealing <physicalDamage>{{ damagecalc }} physical damage</physicalDamage> and <status>Slowing</status> them by {{ slowamount*100 }}% for {{ slowduration }} seconds. If Sett grabbed at least one enemy on each side, all enemies are <status>Stunned</status> for {{ stunduration }} second.{{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Sett.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sett.json",
+      "tooltip": "Sett smashes enemies on either side of him into each other, dealing <physicalDamage>{{ damagecalc }} physical damage</physicalDamage> and <status>Slowing</status> them by {{ slowamount*100 }}% for {{ slowduration }} seconds. If Sett grabbed at least one enemy on each side, all enemies are <status>Stunned</status> for {{ stunduration }} second.{{ spellmodifierdescriptionappend }}"
     },
     "Skarner:R": {
       "champion": "Skarner",
       "slot": "R",
       "name": "Impale",
       "description": "Skarner's tails lash forward to suppress enemy champions. Once suppressed, the victims will be dragged along by Skarner as he moves around.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Skarner.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Skarner.json"
     },
     "Urgot:E": {
       "champion": "Urgot",
       "slot": "E",
       "name": "Disdain",
       "description": "Urgot charges in a direction, shielding himself and trampling non-champion enemies. If he catches an enemy champion, he will stop and hurl them out of his way.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Urgot.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Urgot.json"
     },
     "Volibear:Q": {
       "champion": "Volibear",
       "slot": "Q",
       "name": "Thundering Smash",
       "description": "Volibear gains speed towards enemies, <status>Stunning</status> and damaging the first one he Attacks.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Volibear.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Volibear.json"
     },
     "Maokai:W": {
       "champion": "Maokai",
       "slot": "W",
       "name": "Twisted Advance",
       "description": "Maokai contorts into a mass of moving roots, becoming untargetable and dashing to the target. Upon arrival, he roots the target.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Maokai.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Maokai.json"
     },
     "Rammus:E": {
       "champion": "Rammus",
       "slot": "E",
       "name": "Frenzying Taunt",
       "description": "Rammus taunts an enemy champion or monster into a reckless assault against him.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Rammus.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rammus.json"
     },
     "Pantheon:W": {
       "champion": "Pantheon",
       "slot": "W",
       "name": "Shield Vault",
       "description": "Pantheon dashes to a target, damaging and stunning them.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Pantheon.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Pantheon.json"
     },
     "Leona:Q": {
       "champion": "Leona",
       "slot": "Q",
       "name": "Shield of Daybreak",
       "description": "Leona uses her shield to perform her next basic attack, dealing bonus magic damage and stunning the target.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Leona.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Leona.json"
     },
     "Azir:R": {
       "champion": "Azir",
       "slot": "R",
       "name": "Emperor's Divide",
       "description": "Azir summons a wall of soldiers which charge forward, knocking back and damaging enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Azir.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Azir.json"
     },
     "Bel'Veth:W": {
       "champion": "Bel'Veth",
       "slot": "W",
       "name": "Above and Below",
       "description": "Bel'Veth slams her tail to the ground, damaging, knocking up, and slowing her enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Belveth.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Belveth.json"
     },
     "Rek'Sai:W": {
       "champion": "Rek'Sai",
       "slot": "W",
       "name": "Burrow / Un-burrow",
       "description": "Rek'Sai burrows into the ground, gaining new abilities and increased Move Speed. Her vision range is reduced and she cannot use basic attacks.<br><br>While Burrowed, Rek'Sai may cast Unburrow to knock up and damage nearby enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/RekSai.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/RekSai.json"
     },
     "Sion:Q": {
       "champion": "Sion",
       "slot": "Q",
       "name": "Decimating Smash",
       "description": "Sion charges a powerful swing in an area in front of himself that will deal damage to enemies when released. If he charges for enough time, enemies hit by the swing will also be knocked up and stunned.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Sion.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sion.json"
     },
     "Zaahen:Q": {
       "champion": "Zaahen",
       "slot": "Q",
       "name": "The Darkin Glaive",
       "description": "Zaahen slashes twice on his next attack, dealing bonus damage and healing himself. Zaahen can recast this ability to have his next attack deal bonus damage and knock up his target.<br>",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Zaahen.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zaahen.json"
     },
     "Ambessa:R": {
       "champion": "Ambessa",
       "slot": "R",
       "name": "Public Execution",
       "description": "Ambessa blinks to the farthest enemy champion in a line of her choosing and suppresses them upon her arrival. She then slams the enemy into the ground where they take damage and are stunned.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Ambessa.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ambessa.json"
     },
     "Briar:R": {
       "champion": "Briar",
       "slot": "R",
       "name": "Certain Death",
       "description": "Briar kicks her pillory's hemolith gemstone, marking the first champion it hits as her prey. She then beelines straight to them, fearing other surrounding enemies upon arriving at her target, and enters a state of complete hemomania. She will pursue her prey until death, gaining the benefits of Blood Frenzy as well as additional Armor, Magic Resistance, Life Steal, and Move Speed.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Briar.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Briar.json"
     },
     "Kayn:E": {
       "champion": "Kayn",
       "slot": "E",
       "name": "Shadow Step",
       "description": "Kayn can walk through terrain.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Kayn.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kayn.json"
     },
     "Shyvana:R": {
       "champion": "Shyvana",
       "slot": "R",
       "name": "Dragon's Descent",
       "description": "Shyvana transforms into a Dragon and leaps forward causing enemies along her path to flee. While in Dragon form she becomes larger and her basic abilities are empowered.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Shyvana.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shyvana.json"
     },
     "Annie:P": {
       "champion": "Annie",
       "slot": "P",
       "name": "Pyromania",
       "description": "After casting 4 spells, Annie's next offensive spell will stun the target.<br><br>Annie begins the game and respawns with Pyromania available.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Annie.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Annie.json"
     },
     "Annie:R": {
       "champion": "Annie",
       "slot": "R",
       "name": "Summon: Tibbers",
       "description": "Annie wills her bear Tibbers to life, dealing damage to units in the area. Tibbers can attack and also burns enemies that stand near him.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Annie.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Annie.json"
     },
     "Fiddlesticks:R": {
       "champion": "Fiddlesticks",
       "slot": "R",
       "name": "Crowstorm",
       "description": "A murder of crows flock wildly around Fiddlesticks, dealing damage per second to all enemy units in the area.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Fiddlesticks.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fiddlesticks.json"
     },
     "Katarina:R": {
       "champion": "Katarina",
       "slot": "R",
       "name": "Death Lotus",
       "description": "Katarina becomes a flurry of blades, dealing massive magic damage while she channels to the 3 nearest enemy champions.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Katarina.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Katarina.json"
     },
     "Aurelion Sol:E": {
       "champion": "Aurelion Sol",
       "slot": "E",
       "name": "Singularity",
       "description": "Aurelion Sol summons a black hole, damaging enemies and slowly pulling them toward its center. This ability grants Stardust each time an enemy dies within the black hole and for each second an enemy champion is caught inside it. The center of the black hole executes enemies who are below a certain percentage of their maximum health. Stardust increases Singularity's area as well as the execution threshold.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/AurelionSol.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/AurelionSol.json"
     },
     "Brand:R": {
       "champion": "Brand",
       "slot": "R",
       "name": "Pyroclasm",
       "description": "Brand unleashes a devastating torrent of fire that bounces up to 5 times off of Brand and nearby enemies, dealing magic damage to enemies each time bounce. Bounces prioritize stacking Blaze to max on Champions. If a target is ablaze, Pyroclasm will briefly slow them.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Brand.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Brand.json"
     },
     "Gangplank:R": {
       "champion": "Gangplank",
       "slot": "R",
       "name": "Cannon Barrage",
       "description": "Gangplank signals his ship to bombard an area, slowing and damaging enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Gangplank.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gangplank.json"
     },
     "Hwei:R": {
       "champion": "Hwei",
       "slot": "R",
       "name": "Spiraling Despair",
       "description": "Hwei paints a vision of pure despair. The first enemy champion struck becomes the center of an expanding painting that slows and damages nearby enemies. The vision explodes after reaching its maximum size or when the champion dies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Hwei.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Hwei.json"
     },
     "Illaoi:R": {
       "champion": "Illaoi",
       "slot": "R",
       "name": "Leap of Faith",
       "description": "Illaoi smashes her idol into the ground, dealing physical damage to nearby enemies. A Tentacle spawns for each enemy champion hit.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Illaoi.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Illaoi.json"
     },
     "Illaoi:W": {
       "champion": "Illaoi",
       "slot": "W",
       "name": "Harsh Lesson",
       "description": "Illaoi leaps to her target, dealing physical damage and causing nearby Tentacles to also swing at the target.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Illaoi.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Illaoi.json"
     },
     "Rumble:R": {
       "champion": "Rumble",
       "slot": "R",
       "name": "The Equalizer",
       "description": "Rumble fires off a group of rockets, creating a wall of flames that damages and slows enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Rumble.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rumble.json"
     },
     "Swain:R": {
       "champion": "Swain",
       "slot": "R",
       "name": "Demonic Ascension",
       "description": "Swain transforms into a demon and drains health from nearby enemy champions, minions, and neutral monsters. Swain can cast Demonflare to decimate and slow nearby enemies with a nova of soulfire. This form is indefinite as long as Swain drains enemy champions.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Swain.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Swain.json"
     },
     "Kennen:R": {
       "champion": "Kennen",
       "slot": "R",
       "name": "Slicing Maelstrom",
       "description": "Kennen summons a storm that strikes at nearby enemy champions for magical damage.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Kennen.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kennen.json"
     },
     "Viktor:W": {
       "champion": "Viktor",
       "slot": "W",
       "name": "Gravity Field",
       "description": "Viktor conjures a heavy gravitational field that slows enemies caught within its radius. Enemies who stay in the field for too long become stunned.<br><br>Augment: Viktor's spells apply a slow to enemies.<br>",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Viktor.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Viktor.json"
     },
     "Aatrox:W": {
       "champion": "Aatrox",
       "slot": "W",
       "name": "Infernal Chains",
       "description": "Aatrox smashes the ground, dealing damage to the first enemy hit. Champions and large monsters have to leave the impact area quickly or they will be dragged to the center and take the damage again.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Aatrox.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Aatrox.json"
     },
     "Ivern:Q": {
       "champion": "Ivern",
       "slot": "Q",
       "name": "Rootcaller",
       "description": "Ivern conjures a vine, dealing damage and rooting enemy targets hit. Ivern's allies can dash to the rooted target.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Ivern.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ivern.json"
     },
     "Ivern:E": {
       "champion": "Ivern",
       "slot": "E",
       "name": "Triggerseed",
       "description": "Ivern places a shield on an ally which explodes after a short duration slowing and damaging enemies. The shield refreshes if it hits no enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Ivern.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ivern.json"
     },
     "Ahri:E": {
       "champion": "Ahri",
       "slot": "E",
       "name": "Charm",
       "description": "Ahri blows a kiss that damages and charms an enemy it encounters, instantly stopping movement abilities and causing them to walk harmlessly towards her.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Ahri.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ahri.json"
     },
     "Elise:E": {
       "champion": "Elise",
       "slot": "E",
       "name": "Cocoon / Rappel",
       "description": "Human Form: Stuns the first enemy unit hit and reveals them if they are not stealthed.<br><br>Spider Form: Elise and her Spiderlings ascend into the air and then descend upon target enemy. After descending on an enemy target, Elise's bonus damage and healing from Spider Queen is increased.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Elise.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Elise.json"
     },
     "Akali:E": {
       "champion": "Akali",
       "slot": "E",
       "name": "Shuriken Flip",
       "description": "Flip backward and fire a shuriken forward, dealing magic damage. The first enemy or smoke cloud hit is marked. Re-cast to dash to the marked target, dealing additional damage.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Akali.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Akali.json"
     },
     "Fizz:Q": {
       "champion": "Fizz",
       "slot": "Q",
       "name": "Urchin Strike",
       "description": "Fizz dashes through his target, dealing magic damage and applying on hit effects.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Fizz.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fizz.json"
     },
     "Kled:R": {
       "champion": "Kled",
       "slot": "R",
       "name": "Chaaaaaaaarge!!!",
       "description": "Kled and Skaarl charge to a location, leaving a speed-granting trail behind them and gaining a shield. Skaarl locks onto and rams the first enemy champion encountered.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Kled.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kled.json"
     },
     "Talon:E": {
       "champion": "Talon",
       "slot": "E",
       "name": "Assassin's Path",
       "description": "Talon vaults over any terrain or structure, up to a max distance. This ability has a low cooldown, but puts the used terrain on a long cooldown.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Talon.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Talon.json"
     },
     "Zed:R": {
       "champion": "Zed",
       "slot": "R",
       "name": "Death Mark",
       "description": "Zed becomes untargetable and dashes to an enemy champion, marking them. After 3 seconds the mark triggers, repeating a portion of all the damage Zed dealt to the target while they were marked.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Zed.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zed.json"
     },
     "Naafiri:R": {
       "champion": "Naafiri",
       "slot": "R",
       "name": "Hounds' Pursuit",
       "description": "Naafiri and her packmates dash at a champion, dealing damage. Naafiri reveals nearby enemies if she scores a takedown and can recast this Ability once. The second cast grants a shield.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Naafiri.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Naafiri.json"
     },
     "Rengar:R": {
       "champion": "Rengar",
       "slot": "R",
       "name": "Thrill of the Hunt",
       "description": "Rengar's predatory instincts take over, <font color='#cd90ee'>Camouflaging</font> him and revealing the nearest enemy champion in a large radius around him. During Thrill of the Hunt, Rengar gains Move Speed and he can leap to the tracked enemy without being in brush, reducing their armor.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Rengar.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rengar.json"
     },
     "Akshan:P": {
       "champion": "Akshan",
       "slot": "P",
       "name": "Dirty Fighting",
       "description": "Every three hits from Akshan's Attacks and Abilities deals bonus damage and grants him a Shield if the target was a champion.<br><br>When Akshan Attacks, he fires an additional Attack for reduced damage. If he cancels the additional Attack, he instead gains Move Speed.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Akshan.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Akshan.json"
     },
     "Akshan:E": {
       "champion": "Akshan",
       "slot": "E",
       "name": "Heroic Swing",
       "description": "Akshan fires a grappling hook into terrain then swings around it, repeatedly firing at the nearest enemy while swinging. He can jump off early or gets knocked off when colliding with champions or terrain.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Akshan.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Akshan.json"
     },
     "Anivia:W": {
       "champion": "Anivia",
       "slot": "W",
       "name": "Crystallize",
       "description": "Anivia condenses the moisture in the air into an impassable wall of ice to block all movement. The wall only lasts a short duration before it melts.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Anivia.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Anivia.json"
     },
     "Poppy:E": {
       "champion": "Poppy",
       "slot": "E",
       "name": "Heroic Charge",
       "description": "Poppy dashes to the target and pushes it back. If the target is pushed into a wall, it is stunned.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Poppy.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Poppy.json"
     },
     "Aphelios:Q": {
       "champion": "Aphelios",
       "slot": "Q",
       "name": "Weapon Abilites",
       "description": "Aphelios has 5 different activated abilities, based on his main-hand weapon:<br><br>Calibrum (Rifle): Long range shot that marks its target for a long-range follow-up attack.<br>Severum (Scythe Pistol): Run fast while attacking nearby enemies with both weapons.<br>Gravitum (Cannon): Root all enemies slowed by this weapon.<br>Infernum (Flamethrower): Blast enemies in a cone and attack them with your off-hand weapon.<br>Crescendum (Chakram): Deploy a sentry that shoots your off-hand weapon.<br>",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Aphelios.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Aphelios.json"
     },
     "Aurora:R": {
       "champion": "Aurora",
       "slot": "R",
       "name": "Between Worlds",
       "description": "Aurora leaps in a direction of her choosing, releasing a shockwave that damages and slows any enemies it hits. Afterward, she creates an area that slows enemies within it and allows Aurora to teleport from one side of the area to the other.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Aurora.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Aurora.json"
     },
     "Bard:R": {
       "champion": "Bard",
       "slot": "R",
       "name": "Tempered Fate",
       "description": "Bard sends spirit energy arcing to a location, putting all champions, minions, monsters, and turrets hit into stasis for a brief time.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Bard.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Bard.json"
     },
     "Corki:R": {
       "champion": "Corki",
       "slot": "R",
       "name": "Missile Barrage",
       "description": "Corki fires a missile toward his target location that explodes on impact, dealing damage to enemies in an area. Corki stores missiles over time, up to a maximum. Every 3rd missile fired will be a Big One, dealing extra damage.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Corki.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Corki.json"
     },
     "Dr. Mundo:Q": {
       "champion": "Dr. Mundo",
       "slot": "Q",
       "name": "Infected Bonesaw",
       "description": "Dr. Mundo throws an infected bonesaw, dealing damage to the first enemy hit based on their current health and slowing them.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/DrMundo.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/DrMundo.json"
     },
     "Dr. Mundo:R": {
       "champion": "Dr. Mundo",
       "slot": "R",
       "name": "Maximum Dosage",
       "description": "Dr. Mundo pumps himself with chemicals, instantly healing a percent of his missing Health. He then gains Move Speed and regenerates a portion of his maximum Health over a long duration.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/DrMundo.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/DrMundo.json"
     },
     "Sivir:R": {
       "champion": "Sivir",
       "slot": "R",
       "name": "On The Hunt",
       "description": "Sivir leads her allies in battle, granting them a surge of Move Speed for a period of time. In addition, Sivir's attacks reduce her spell cooldowns.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Sivir.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sivir.json"
     },
     "Draven:Q": {
       "champion": "Draven",
       "slot": "Q",
       "name": "Spinning Axe",
       "description": "Draven's next attack will deal bonus physical damage. This axe will ricochet off the target high up into the air. If Draven catches it, he automatically readies another Spinning Axe. Draven can have two Spinning Axes at once.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Draven.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Draven.json"
     },
     "Smolder:Q": {
       "champion": "Smolder",
       "slot": "Q",
       "name": "Super Scorcher Breath",
       "description": "Smolder breathes fire on an enemy. As he gains more stacks, this ability becomes more powerful.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Smolder.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Smolder.json"
     },
     "Ekko:W": {
       "champion": "Ekko",
       "slot": "W",
       "name": "Parallel Convergence",
       "description": "Ekko's basic attacks deal bonus magic damage to low health enemies. He can cast Parallel Convergence to split the timeline, creating an anomaly after a few seconds that slows enemies caught inside. If Ekko enters the anomaly, he gains shielding and stuns enemies by suspending them in time.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Ekko.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ekko.json"
     },
     "Lissandra:R": {
       "champion": "Lissandra",
       "slot": "R",
       "name": "Frozen Tomb",
       "description": "If cast on an enemy champion, the target is frozen solid, stunning it. If cast on Lissandra, she encases herself in dark ice, healing herself while becoming untargetable and invulnerable. Dark ice then emanates from the target dealing magic damage to enemies and slowing Move Speed.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Lissandra.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lissandra.json"
     },
     "Evelynn:W": {
       "champion": "Evelynn",
       "slot": "W",
       "name": "Allure",
       "description": "Evelynn curses her target, causing her next attack or spell after a delay to charm her target and reduce their magic resist.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Evelynn.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Evelynn.json"
     },
     "Ezreal:Q": {
       "champion": "Ezreal",
       "slot": "Q",
       "name": "Mystic Shot",
       "description": "Ezreal fires a damaging bolt of energy which reduces all of his cooldowns slightly if it strikes an enemy unit.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Ezreal.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ezreal.json"
     },
     "Karma:Q": {
       "champion": "Karma",
       "slot": "Q",
       "name": "Inner Flame",
       "description": "Karma sends forth a ball of spirit energy that explodes and deals damage upon hitting an enemy unit.<br><br>Mantra Bonus: In addition to the explosion, Mantra increases the destructive power of her Inner Flame, creating a cataclysm which deals damage after a short delay.",
-      "tooltip": "Karma fires a blast of energy, dealing <magicDamage>{{ totaldamage }} magic damage</magicDamage> to the first target hit and surrounding enemies, and <status>Slowing</status> them by {{ slowamount*-100 }}% for {{ slowduration }} seconds.{{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Karma.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Karma.json",
+      "tooltip": "Karma fires a blast of energy, dealing <magicDamage>{{ totaldamage }} magic damage</magicDamage> to the first target hit and surrounding enemies, and <status>Slowing</status> them by {{ slowamount*-100 }}% for {{ slowduration }} seconds.{{ spellmodifierdescriptionappend }}"
     },
     "Karma:E": {
       "champion": "Karma",
       "slot": "E",
       "name": "Inspire",
       "description": "Karma summons a protective shield that absorbs incoming damage and increases the Move Speed of the protected ally.<br><br>Mantra Bonus: Energy radiates out from her target, strengthening the initial shield and applying Inspire to nearby allied champions.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Karma.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Karma.json"
     },
     "Fiora:Q": {
       "champion": "Fiora",
       "slot": "Q",
       "name": "Lunge",
       "description": "Fiora lunges in a direction and stabs a nearby enemy, dealing physical damage and applying on-hit effects.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Fiora.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fiora.json"
     },
     "Taric:W": {
       "champion": "Taric",
       "slot": "W",
       "name": "Bastion",
       "description": "Passively increase the Armor of Taric and any allied champion with Bastion.<br><br>Actively shields an ally and grants them Bastion for as long as they remain near Taric. Taric's spells also cast off the ally with Bastion.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Taric.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Taric.json"
     },
     "Taric:E": {
       "champion": "Taric",
       "slot": "E",
       "name": "Dazzle",
       "description": "Taric readies a beam of starlight that, after a brief delay, deals magic damage and stuns enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Taric.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Taric.json"
     },
     "Riven:Q": {
       "champion": "Riven",
       "slot": "Q",
       "name": "Broken Wings",
       "description": "Riven lashes out in a series of strikes. This ability can be reactivated three times in a short time frame with the third hit knocking back nearby enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Riven.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Riven.json"
     },
     "Graves:Q": {
       "champion": "Graves",
       "slot": "Q",
       "name": "End of the Line",
       "description": "Graves fires an explosive shell that detonates after 1 second, or after colliding with terrain.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Graves.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Graves.json"
     },
     "Twisted Fate:W": {
       "champion": "Twisted Fate",
       "slot": "W",
       "name": "Pick a Card",
       "description": "Twisted Fate chooses a magic card from his deck, and uses that for his next attack, causing bonus effects.",
-      "tooltip": "Twisted Fate begins shuffling his deck, allowing him to <recast>Recast</recast> to lock in one of three cards and enhance his next Attack.<br /><li>The Blue Card deals <magicDamage>{{ bluedamage }} magic damage</magicDamage> and restores <scaleMana>{{ e6 }} Mana</scaleMana>.<li>The Red Card deals <magicDamage>{{ reddamage }}</magicDamage> to nearby enemies and <status>Slows</status> by {{ e2 }}% for 2.5 seconds.<li>The Gold Card deals <magicDamage>{{ golddamage }}</magicDamage> and <status>Stuns</status> for {{ e3 }} seconds.{{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/TwistedFate.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/TwistedFate.json",
+      "tooltip": "Twisted Fate begins shuffling his deck, allowing him to <recast>Recast</recast> to lock in one of three cards and enhance his next Attack.<br /><li>The Blue Card deals <magicDamage>{{ bluedamage }} magic damage</magicDamage> and restores <scaleMana>{{ e6 }} Mana</scaleMana>.<li>The Red Card deals <magicDamage>{{ reddamage }}</magicDamage> to nearby enemies and <status>Slows</status> by {{ e2 }}% for 2.5 seconds.<li>The Gold Card deals <magicDamage>{{ golddamage }}</magicDamage> and <status>Stuns</status> for {{ e3 }} seconds.{{ spellmodifierdescriptionappend }}"
     },
     "Gwen:Q": {
       "champion": "Gwen",
       "slot": "Q",
       "name": "Snip Snip!",
       "description": "Gwen snips her scissors in a cone up to 6 times dealing magic damage. Gwen deals true damage to units in the center and applies her passive to them on each snip.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Gwen.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gwen.json"
     },
     "Taric:R": {
       "champion": "Taric",
       "slot": "R",
       "name": "Cosmic Radiance",
       "description": "Pulses cosmic energy onto nearby allied champions after a delay, making them invulnerable for a short duration.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Taric.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Taric.json"
     },
     "Hecarim:P": {
       "champion": "Hecarim",
       "slot": "P",
       "name": "Warpath",
       "description": "Hecarim gains Attack Damage equal to a percentage of his bonus Move Speed.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Hecarim.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Hecarim.json"
     },
     "Hecarim:E": {
       "champion": "Hecarim",
       "slot": "E",
       "name": "Devastating Charge",
       "description": "Hecarim gains increasing Move Speed and can move through units for a short duration. His next attack knocks the target back and deals additional physical damage based on the distance he has traveled since activating the ability.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Hecarim.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Hecarim.json"
     },
     "Zilean:E": {
       "champion": "Zilean",
       "slot": "E",
       "name": "Time Warp",
       "description": "Zilean bends time around any unit, decreasing an enemy's Move Speed or increasing an ally's Move Speed for a short time.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Zilean.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zilean.json"
     },
     "Heimerdinger:Q": {
       "champion": "Heimerdinger",
       "slot": "Q",
       "name": "H-28 G Evolution Turret",
       "description": "Heimerdinger lays down a rapid-fire cannon turret equipped with a secondary pass-through beam attack (turrets deal half damage to towers).",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Heimerdinger.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Heimerdinger.json"
     },
     "Heimerdinger:E": {
       "champion": "Heimerdinger",
       "slot": "E",
       "name": "CH-2 Electron Storm Grenade",
       "description": "Heimerdinger lobs a grenade at a location, dealing damage to enemy units, as well as stunning anyone directly hit and slowing surrounding units.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Heimerdinger.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Heimerdinger.json"
     },
     "Jayce:Q": {
       "champion": "Jayce",
       "slot": "Q",
       "name": "To the Skies! / Shock Blast",
       "description": "Hammer Stance: Leaps to an enemy dealing physical damage and slowing enemies.<br><br>Cannon Stance: Fires an orb of electricity that detonates upon hitting an enemy (or reaching the end of its path) dealing physical damage to all enemies hit.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Jayce.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jayce.json"
     },
     "Jayce:E": {
       "champion": "Jayce",
       "slot": "E",
       "name": "Thundering Blow / Acceleration Gate",
       "description": "Hammer Stance: Deals magic damage to an enemy and knocks them back a short distance.<br><br>Cannon Stance: Deploys an Acceleration Gate increasing the Move Speed of all allied champions who pass through it. If Shock Blast is fired through the gate the missile speed, range, and damage will increase.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Jayce.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jayce.json"
     },
     "Karthus:R": {
       "champion": "Karthus",
       "slot": "R",
       "name": "Requiem",
       "description": "After channeling for 3 seconds, Karthus deals damage to all enemy champions.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Karthus.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Karthus.json"
     },
     "Amumu:P": {
       "champion": "Amumu",
       "slot": "P",
       "name": "Cursed Touch",
       "description": "Amumu's basic attacks <font color='#9b0f5f'>Curse</font> his enemies, causing them to take bonus true damage from incoming magic damage.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Amumu.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Amumu.json"
     },
     "Kassadin:R": {
       "champion": "Kassadin",
       "slot": "R",
       "name": "Riftwalk",
       "description": "Kassadin teleports to a nearby location dealing damage to nearby enemy units. Multiple Riftwalks in a short period of time cost additional Mana but also deal additional damage.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Kassadin.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kassadin.json"
     },
     "Kayle:E": {
       "champion": "Kayle",
       "slot": "E",
       "name": "Starfire Spellblade",
       "description": "Passive: Kayle's celestial sword, Virtue, deals bonus magic damage to enemies she attacks.<br><br>Active: Kayle's next attack smites her target with celestial fire, dealing bonus damage proportionate to their missing health.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Kayle.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kayle.json"
     },
     "Yunara:Q": {
       "champion": "Yunara",
       "slot": "Q",
       "name": "Cultivation of Spirit",
       "description": "Yunara gains Attack Speed, bonus damage On-Hit, and her Attacks spread to nearby enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Yunara.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yunara.json"
     },
     "Locke:P": {
       "champion": "Locke",
       "slot": "P",
       "name": "Silver Stake",
       "description": "Locke's attacks deal additional magic damage On-Hit, increased based on enemy missing Health.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Locke.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Locke.json"
     },
     "Kha'Zix:E": {
       "champion": "Kha'Zix",
       "slot": "E",
       "name": "Leap",
       "description": "Kha'Zix leaps to an area, dealing physical damage upon landing. If he chooses to <font color='#00DD33'>Evolve Wings</font>, Leap's range increases and the cooldown resets on champion kill or assist.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Khazix.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Khazix.json"
     },
     "Zilean:R": {
       "champion": "Zilean",
       "slot": "R",
       "name": "Chronoshift",
       "description": "Zilean places a protective time rune on an allied champion, teleporting the champion back in time if they take lethal damage.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Zilean.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zilean.json"
     },
     "Kindred:R": {
       "champion": "Kindred",
       "slot": "R",
       "name": "Lamb's Respite",
       "description": "Lamb grants all living things inside a zone a respite from death. Until the effect ends, nothing can die. At the end, units are healed.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Kindred.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kindred.json"
     },
     "LeBlanc:E": {
       "champion": "LeBlanc",
       "slot": "E",
       "name": "Ethereal Chains",
       "description": "LeBlanc launches a chain that shackles the first enemy hit. If the target remains shackled for 1.5 seconds, LeBlanc roots them and deals additional damage.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Leblanc.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Leblanc.json"
     },
     "Lee Sin:Q": {
       "champion": "Lee Sin",
       "slot": "Q",
       "name": "Sonic Wave / Resonating Strike",
       "description": "Sonic Wave: Lee Sin projects a discordant wave of sound to locate his enemies, dealing physical damage to the first enemy it encounters. If Sonic Wave hits, Lee Sin can cast Resonating Strike for the next 3 seconds.<br>Resonating Strike: Lee Sin dashes to the enemy hit by Sonic Wave, dealing physical damage based on the target's missing Health.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/LeeSin.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/LeeSin.json"
     },
     "Lillia:P": {
       "champion": "Lillia",
       "slot": "P",
       "name": "Dream-Laden Bough",
       "description": "Hitting a champion or monster with a skill will deal additional max Health damage over time.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Lillia.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lillia.json"
     },
     "Lillia:R": {
       "champion": "Lillia",
       "slot": "R",
       "name": "Lilting Lullaby",
       "description": "Lillia causes all enemies with Dream Dust on them to become Drowsy before falling asleep. Those enemies will take extra damage on being forcibly woken up.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Lillia.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lillia.json"
     },
     "Orianna:Q": {
       "champion": "Orianna",
       "slot": "Q",
       "name": "Command: Attack",
       "description": "Orianna commands her Ball to fire toward a target location, dealing magic damage to targets along the way (deals less damage to subsequent targets). Her Ball remains at the target location after.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Orianna.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Orianna.json"
     },
     "Malzahar:R": {
       "champion": "Malzahar",
       "slot": "R",
       "name": "Nether Grasp",
       "description": "Malzahar channels the essence of the Void to suppress an enemy champion over a zone of damaging negative energy.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Malzahar.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Malzahar.json"
     },
     "Nidalee:Q": {
       "champion": "Nidalee",
       "slot": "Q",
       "name": "Javelin Toss / Takedown",
       "description": "In human form, Nidalee throws a spiked javelin at her target that gains damage as it flies.  As a cougar, her next attack will attempt to fatally wound her target, dealing more damage the less life they have.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Nidalee.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nidalee.json"
     },
     "Master Yi:R": {
       "champion": "Master Yi",
       "slot": "R",
       "name": "Highlander",
       "description": "Master Yi moves with unparalleled agility, temporarily increasing his Move Speed and Attack Speed as well as making him immune to all slowing effects. While active, Champion kills or assists extend Highlander's duration. Passively reduces cooldown for his other abilities on a kill or assist.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/MasterYi.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/MasterYi.json"
     },
     "Mel:E": {
       "champion": "Mel",
       "slot": "E",
       "name": "Solar Snare",
       "description": "Mel fires a radiant orb forward, rooting those at its center while the area around it slows enemies and deals damage over time.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Mel.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Mel.json"
     },
     "Mordekaiser:P": {
       "champion": "Mordekaiser",
       "slot": "P",
       "name": "Darkness Rise",
       "description": "Mordekaiser gains a powerful damage aura and Move Speed after landing 3 attacks or spells against champions or monsters.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Mordekaiser.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Mordekaiser.json"
     },
     "Mordekaiser:Q": {
       "champion": "Mordekaiser",
       "slot": "Q",
       "name": "Obliterate",
       "description": "Mordekaiser smashes the ground with his mace dealing damage to each enemy struck. Damage is increased when hitting a single enemy.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Mordekaiser.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Mordekaiser.json"
     },
     "Nasus:R": {
       "champion": "Nasus",
       "slot": "R",
       "name": "Fury of the Sands",
       "description": "Nasus unleashes a mighty sandstorm that batters nearby enemies. While the storm rages, he gains increased Health, Attack Range, damages nearby enemies, has a reduced cooldown on Siphoning Strike, and gains bonus Armor and Magic Resistance.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Nasus.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nasus.json"
     },
     "Nasus:Q": {
       "champion": "Nasus",
       "slot": "Q",
       "name": "Siphoning Strike",
       "description": "Nasus strikes his foe, dealing damage and increasing the power of his future Siphoning Strikes if he slays his target.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Nasus.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nasus.json"
     },
     "Garen:Q": {
       "champion": "Garen",
       "slot": "Q",
       "name": "Decisive Strike",
       "description": "Garen gains a burst of Move Speed, breaking free of all slows affecting him. His next attack strikes a vital area of his foe, dealing bonus damage and silencing them.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Garen.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Garen.json"
     },
     "Nunu & Willump:R": {
       "champion": "Nunu & Willump",
       "slot": "R",
       "name": "Absolute Zero",
       "description": "Nunu & Willump create a powerful blizzard in an area that slows enemies and deals massive damage at the end.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Nunu.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nunu.json"
     },
     "Olaf:R": {
       "champion": "Olaf",
       "slot": "R",
       "name": "Ragnarok",
       "description": "Olaf passively gains increased armor and magic resist. He can activate this ability to become immune to disables for as long as he keeps attacking.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Olaf.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Olaf.json"
     },
     "Pyke:E": {
       "champion": "Pyke",
       "slot": "E",
       "name": "Phantom Undertow",
       "description": "Pyke dashes and leaves behind a phantom that will return to him, stunning enemy champions along its path.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Pyke.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Pyke.json"
     },
     "Qiyana:R": {
       "champion": "Qiyana",
       "slot": "R",
       "name": "Supreme Display of Talent",
       "description": "Qiyana sends out a shockwave that detonates whatever elements she hits with it, stunning and damaging nearby enemies.",
-      "tooltip": "Qiyana launches a shockwave that <status>Knocks Back</status> enemies and detonates when it hits terrain. The explosion follows the entire edge of the terrain, <status>Stunning</status> for between 0.5 and {{ stunduration }} seconds and dealing <physicalDamage>{{ damage }}</physicalDamage> plus <physicalDamage>{{ missinghealthdamagerock }} max Health physical damage</physicalDamage>. <status>Stun</status> duration scales down with distance the shockwave has travelled.<br /><br />Any river or brush the shockwave passes through also explode after a delay for the same damage and <status>Stun</status>.{{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Qiyana.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Qiyana.json",
+      "tooltip": "Qiyana launches a shockwave that <status>Knocks Back</status> enemies and detonates when it hits terrain. The explosion follows the entire edge of the terrain, <status>Stunning</status> for between 0.5 and {{ stunduration }} seconds and dealing <physicalDamage>{{ damage }}</physicalDamage> plus <physicalDamage>{{ missinghealthdamagerock }} max Health physical damage</physicalDamage>. <status>Stun</status> duration scales down with distance the shockwave has travelled.<br /><br />Any river or brush the shockwave passes through also explode after a delay for the same damage and <status>Stun</status>.{{ spellmodifierdescriptionappend }}"
     },
     "Quinn:E": {
       "champion": "Quinn",
       "slot": "E",
       "name": "Vault",
       "description": "Quinn dashes to an enemy, dealing physical damage and slowing the target's Move Speed. Upon reaching the target, she leaps off the target, briefly interrupting it, and lands near her maximum Attack Range away from the target.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Quinn.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Quinn.json"
     },
     "Quinn:P": {
       "champion": "Quinn",
       "slot": "P",
       "name": "Harrier",
       "description": "Valor, Quinn's Demacian eagle, periodically marks enemies with <keywordMajor>Harrier</keywordMajor>. Quinn's first basic attack against <keywordMajor>Harrier</keywordMajor> targets will deal bonus physical damage.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Quinn.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Quinn.json"
     },
     "Rammus:Q": {
       "champion": "Rammus",
       "slot": "Q",
       "name": "Powerball",
       "description": "Rammus accelerates in a ball towards his enemies, dealing damage and slowing targets affected by the impact.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Rammus.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rammus.json"
     },
     "Rengar:P": {
       "champion": "Rengar",
       "slot": "P",
       "name": "Unseen Predator",
       "description": "While in Brush, Rengar leaps at his target with his basic attack.<br><br>Rengar generates Ferocity whenever he casts an ability. At Max Ferocity, his next ability is empowered.<br><br>Killing enemy champions awards trophies on Rengar's <font color='#BBFFFF'>Bonetooth Necklace</font>, granting bonus attack damage.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Rengar.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rengar.json"
     },
     "Ivern:W": {
       "champion": "Ivern",
       "slot": "W",
       "name": "Brushmaker",
       "description": "In brush, Ivern and his nearby allies attacks deal bonus magic damage. Ivern can activate this ability to create a patch of brush.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Ivern.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ivern.json"
     },
     "Ryze:E": {
       "champion": "Ryze",
       "slot": "E",
       "name": "Spell Flux",
       "description": "Ryze releases an orb of pure magical power that damages an enemy and debuffs all nearby enemies. Ryze's spells have additional effects against the debuffed enemy.",
-      "tooltip": "Ryze fires an orb, dealing <magicDamage>{{ edamagecalc }} magic damage</magicDamage> and applies <keywordMajor>Flux</keywordMajor> for {{ debuffduration }} seconds to the target and nearby enemies. Enemies already afflicted with <keywordMajor>Flux</keywordMajor> will cause it to spread further.{{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Ryze.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ryze.json",
+      "tooltip": "Ryze fires an orb, dealing <magicDamage>{{ edamagecalc }} magic damage</magicDamage> and applies <keywordMajor>Flux</keywordMajor> for {{ debuffduration }} seconds to the target and nearby enemies. Enemies already afflicted with <keywordMajor>Flux</keywordMajor> will cause it to spread further.{{ spellmodifierdescriptionappend }}"
     },
     "Ryze:W": {
       "champion": "Ryze",
       "slot": "W",
       "name": "Rune Prison",
       "description": "Ryze traps a target in a cage of runes, damaging them and slowing their movement. If the target has Flux on it, they are instead rooted.",
-      "tooltip": "Ryze deals <magicDamage>{{ wdamagecalc }} magic damage</magicDamage> and <status>Slows</status> by {{ slowamount*100 }}% for {{ ccduration }} seconds. If the target has <keywordMajor>Flux</keywordMajor>, it is consumed and this Ability <status>Roots</status> instead of <status>Slowing</status>.{{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Ryze.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ryze.json",
+      "tooltip": "Ryze deals <magicDamage>{{ wdamagecalc }} magic damage</magicDamage> and <status>Slows</status> by {{ slowamount*100 }}% for {{ ccduration }} seconds. If the target has <keywordMajor>Flux</keywordMajor>, it is consumed and this Ability <status>Roots</status> instead of <status>Slowing</status>.{{ spellmodifierdescriptionappend }}"
     },
     "Samira:P": {
       "champion": "Samira",
       "slot": "P",
       "name": "Daredevil Impulse",
       "description": "Samira builds a combo by hitting attacks or abilities unique from the previous hit. Samira's attacks in melee range deal additional magic damage. Samira's attacks against enemies affected by <status>Immobilizing</status> effects will dash her to her attack range. If the enemy is <status>Knocked Up</status>, she also keeps them <status>Knocked Up</status> briefly.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Samira.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Samira.json"
     },
     "Senna:Q": {
       "champion": "Senna",
       "slot": "Q",
       "name": "Piercing Darkness",
       "description": "From the twin barrels of her Relic Cannon, Senna fires a unified beam of light and shadow through a target, healing allies and damaging enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Senna.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Senna.json"
     },
     "Senna:W": {
       "champion": "Senna",
       "slot": "W",
       "name": "Last Embrace",
       "description": "Senna sends forth a wave of Black Mist. If it hits an enemy it latches onto them hungrily, rooting them and everything nearby after a brief delay.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Senna.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Senna.json"
     },
     "Tahm Kench:R": {
       "champion": "Tahm Kench",
       "slot": "R",
       "name": "Devour",
       "description": "Tahm Kench devours a champion for a few seconds, dealing magic damage if they are an enemy, or shielding them if they are an ally.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/TahmKench.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/TahmKench.json"
     },
     "Shaco:W": {
       "champion": "Shaco",
       "slot": "W",
       "name": "Jack In The Box",
       "description": "Shaco creates a hidden animated Jack-in-the-Box. When triggered, it will fear and attack nearby enemies.",
-      "tooltip": "Shaco creates a trap that stealths itself after {{ armtime }} seconds and lasts for {{ trapduration }} seconds. It activates when an enemy comes near or when revealed, <status>Fearing</status> nearby enemy Champions for {{ fearduration }} seconds, or {{ minionfearduration }} seconds for minions and jungle monsters.<br /><br />Once activated, the trap fires at all nearby enemies for 5 seconds, dealing <magicDamage>{{ aoedamage }} magic damage</magicDamage>, or <magicDamage>{{ stdamage }} damage</magicDamage> if focused on a single target.<br /><br />Jack in the Box's attacks deal an additional <magicDamage>{{ monsterbonusdamage }}</magicDamage> damage to monsters.{{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Shaco.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shaco.json",
+      "tooltip": "Shaco creates a trap that stealths itself after {{ armtime }} seconds and lasts for {{ trapduration }} seconds. It activates when an enemy comes near or when revealed, <status>Fearing</status> nearby enemy Champions for {{ fearduration }} seconds, or {{ minionfearduration }} seconds for minions and jungle monsters.<br /><br />Once activated, the trap fires at all nearby enemies for 5 seconds, dealing <magicDamage>{{ aoedamage }} magic damage</magicDamage>, or <magicDamage>{{ stdamage }} damage</magicDamage> if focused on a single target.<br /><br />Jack in the Box's attacks deal an additional <magicDamage>{{ monsterbonusdamage }}</magicDamage> damage to monsters.{{ spellmodifierdescriptionappend }}"
     },
     "Singed:Q": {
       "champion": "Singed",
       "slot": "Q",
       "name": "Poison Trail",
       "description": "Leaves a trail of poison behind Singed, dealing damage to enemies caught in the path.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Singed.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Singed.json"
     },
     "Cassiopeia:E": {
       "champion": "Cassiopeia",
       "slot": "E",
       "name": "Twin Fang",
       "description": "Cassiopeia lets loose an attack that deals increased damage to Poisoned targets and heals her for a percentage of the damage dealt. If the target dies from this attack, Cassiopeia regains Mana.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Cassiopeia.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Cassiopeia.json"
     },
     "Teemo:E": {
       "champion": "Teemo",
       "slot": "E",
       "name": "Toxic Shot",
       "description": "Each of Teemo's attacks will poison the target %i:OnHit% <OnHit>On-Hit</OnHit>, dealing damage on impact and each second after for 4 seconds.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Teemo.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Teemo.json"
     },
     "Sylas:P": {
       "champion": "Sylas",
       "slot": "P",
       "name": "Petricite Burst",
       "description": "After casting a spell, Sylas stores a charge of Petricite Burst. Sylas's basic attacks will expend a charge and whirl his energized chains around him dealing bonus magic damage to enemies hit. While Sylas has a charge of Petricite Burst, he gains attack speed. ",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Sylas.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sylas.json"
     },
     "Syndra:Q": {
       "champion": "Syndra",
       "slot": "Q",
       "name": "Dark Sphere",
       "description": "Syndra conjures a Dark Sphere dealing magic damage. The sphere remains and can be manipulated by her other powers.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Syndra.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Syndra.json"
     },
     "Syndra:E": {
       "champion": "Syndra",
       "slot": "E",
       "name": "Scatter the Weak",
       "description": "Syndra knocks enemies and Dark Spheres back dealing magic damage. Enemies hit by Dark Spheres become stunned.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Syndra.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Syndra.json"
     },
     "Taliyah:W": {
       "champion": "Taliyah",
       "slot": "W",
       "name": "Seismic Shove",
       "description": "Taliyah causes an area of ground to erupt and throws enemies within it in a direction of her choosing.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Taliyah.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Taliyah.json"
     },
     "Taliyah:E": {
       "champion": "Taliyah",
       "slot": "E",
       "name": "Unraveled Earth",
       "description": "Taliyah creates a slowing minefield. If enemies dash through it or are knocked through it, the mines explode and stun them.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Taliyah.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Taliyah.json"
     },
     "Tristana:Q": {
       "champion": "Tristana",
       "slot": "Q",
       "name": "Rapid Fire",
       "description": "Tristana fires her weapon rapidly, increasing her Attack Speed for a short time.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Tristana.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Tristana.json"
     },
     "Tristana:E": {
       "champion": "Tristana",
       "slot": "E",
       "name": "Explosive Charge",
       "description": "When Tristana kills a unit, her cannonballs burst into shrapnel, dealing damage to surrounding enemies. Can be activated to place a bomb on a target enemy that explodes after a short duration dealing damage to surrounding units.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Tristana.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Tristana.json",
+      "tooltip": "<spellPassive>Passive: </spellPassive>Tristana's Attacks that kill enemies deal <magicDamage>{{ passivedamage }} magic damage</magicDamage> to surrounding enemies.<br /><br /><spellActive>Active:</spellActive> Tristana attaches a bomb to an enemy or turret that deals <physicalDamage>{{ activedamage }} physical damage</physicalDamage> to surrounding enemies after {{ activeduration }} seconds. The damage is increased by {{ activeperstackamp*100 }}% each time Tristana hits an Attack or Ability (max 4 stacks).<br /><br />At {{ activemaxstacks }} stacks, the bomb explodes immediately (max <physicalDamage>{{ activemaxdamage }} physical damage</physicalDamage>).{{ spellmodifierdescriptionappend }}"
     },
     "Trundle:E": {
       "champion": "Trundle",
       "slot": "E",
       "name": "Pillar of Ice",
       "description": "Trundle creates an ice pillar at target location, becoming impassable terrain and slowing all nearby enemy units.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Trundle.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Trundle.json"
     },
     "Udyr:E": {
       "champion": "Udyr",
       "slot": "E",
       "name": "Blazing Stampede",
       "description": "Udyr gains movement speed and his first attack against each target will Stun them. Recast: Gain even more movement speed and immunity to immobilizing effects for a couple seconds. ",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Udyr.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Udyr.json"
     },
     "Varus:R": {
       "champion": "Varus",
       "slot": "R",
       "name": "Chain of Corruption",
       "description": "Varus flings out a damaging tendril of corruption that immobilizes the first enemy champion hit and then spreads towards nearby uninfected champions, immobilizing them too on contact.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Varus.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Varus.json"
     },
     "Veigar:E": {
       "champion": "Veigar",
       "slot": "E",
       "name": "Event Horizon",
       "description": "Veigar twists the edges of space, creating a cage that Stuns enemies that pass through.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Veigar.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Veigar.json"
     },
     "Veigar:W": {
       "champion": "Veigar",
       "slot": "W",
       "name": "Dark Matter",
       "description": "Veigar calls a great mass of dark matter to fall from the sky to the target location, dealing magic damage when it lands. Stacks of Phenomenal Evil reduce Dark Matter's cooldown.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Veigar.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Veigar.json"
     },
     "Blitzcrank:Q": {
       "champion": "Blitzcrank",
       "slot": "Q",
       "name": "Rocket Grab",
       "description": "Blitzcrank fires their right hand to grab an opponent on its path, dealing damage and dragging it back to them.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Blitzcrank.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Blitzcrank.json"
     },
     "Vel'Koz:E": {
       "champion": "Vel'Koz",
       "slot": "E",
       "name": "Tectonic Disruption",
       "description": "Vel'Koz causes an area to explode, knocking up enemies, and knocking close enemies slightly away.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Velkoz.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Velkoz.json"
     },
     "Vel'Koz:R": {
       "champion": "Vel'Koz",
       "slot": "R",
       "name": "Life Form Disintegration Ray",
       "description": "Vel'Koz unleashes a channelled beam that follows the cursor for 2.5 seconds that deals magic damage. Organic Deconstruction Researches enemy champions causing them to take true damage instead.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Velkoz.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Velkoz.json"
     },
     "Vex:P": {
       "champion": "Vex",
       "slot": "P",
       "name": "Doom 'n Gloom",
       "description": "Vex periodically becomes empowered, causing her next basic Ability to fear enemies and interrupt dashes. Whenever a nearby enemy dashes, Vex applies a mark that can be consumed for bonus damage that also reduces the cooldown of her empowered state.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Vex.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vex.json"
     },
     "Vex:R": {
       "champion": "Vex",
       "slot": "R",
       "name": "Shadow Surge",
       "description": "Fire a missile that marks an enemy champion.  Recast to dash to them and deal damage.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Vex.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vex.json"
     },
     "Vex:W": {
       "champion": "Vex",
       "slot": "W",
       "name": "Personal Space",
       "description": "Gain a shield and damage nearby enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Vex.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vex.json"
     },
     "Viego:P": {
       "champion": "Viego",
       "slot": "P",
       "name": "Sovereign's Domination",
       "description": "Enemies who fall before Viego become wraiths. By attacking a wraith, Viego temporarily seizes control of the dead enemy's body, healing for a percentage of his target's max health and gaining access to their basic abilities and items. He replaces their Ultimate with a free cast of his own.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Viego.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Viego.json"
     },
     "Vladimir:R": {
       "champion": "Vladimir",
       "slot": "R",
       "name": "Hemoplague",
       "description": "Vladimir infects an area with a virulent plague. Affected enemies take increased damage for the duration. After a few seconds, Hemoplague deals magic damage to infected enemies and heals Vladimir for each enemy Champion hit.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Vladimir.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vladimir.json"
     },
     "Warwick:R": {
       "champion": "Warwick",
       "slot": "R",
       "name": "Infinite Duress",
       "description": "Warwick leaps in a direction (scaling with his bonus Move Speed), suppressing the first champion he collides with for 1.5 seconds.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Warwick.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Warwick.json"
     },
     "Xayah:W": {
       "champion": "Xayah",
       "slot": "W",
       "name": "Deadly Plumage",
       "description": "Xayah creates a storm of blades that increase her Attack Speed and damage while also granting her Move Speed if she attacks a champion.",
-      "tooltip": "Xayah creates a storm of blades for {{ wattackspeedduration }} seconds that grants her <attackSpeed>{{ wattackspeedamount }}% Attack Speed</attackSpeed> and cause her Attacks to fire a secondary blade that deals {{ bonusdamagepercent }}% damage.<br /><br />When the secondary blade hits a champion, she grants herself <speed>{{ wmovespeedamount }}% Move Speed</speed> for {{ wmovespeedduration }} seconds.<br /><br />If Rakan is nearby he will also gain the effects of this Ability, except he gains <speed>Move Speed</speed> when <i>Xayah</i> strikes a target.{{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Xayah.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Xayah.json",
+      "tooltip": "Xayah creates a storm of blades for {{ wattackspeedduration }} seconds that grants her <attackSpeed>{{ wattackspeedamount }}% Attack Speed</attackSpeed> and cause her Attacks to fire a secondary blade that deals {{ bonusdamagepercent }}% damage.<br /><br />When the secondary blade hits a champion, she grants herself <speed>{{ wmovespeedamount }}% Move Speed</speed> for {{ wmovespeedduration }} seconds.<br /><br />If Rakan is nearby he will also gain the effects of this Ability, except he gains <speed>Move Speed</speed> when <i>Xayah</i> strikes a target.{{ spellmodifierdescriptionappend }}"
     },
     "Xayah:E": {
       "champion": "Xayah",
       "slot": "E",
       "name": "Bladecaller",
       "description": "Xayah calls back all her dropped Feathers dealing damage and rooting enemies.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Xayah.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Xayah.json"
     },
     "Xerath:R": {
       "champion": "Xerath",
       "slot": "R",
       "name": "Rite of the Arcane",
       "description": "Xerath immobilizes himself and gains numerous long-range barrages.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Xerath.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Xerath.json"
     },
     "Yorick:W": {
       "champion": "Yorick",
       "slot": "W",
       "name": "Dark Procession",
       "description": "Yorick summons a destructible wall at target location that will block enemy movement.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Yorick.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yorick.json"
     },
     "Yuumi:W": {
       "champion": "Yuumi",
       "slot": "W",
       "name": "You and Me!",
       "description": "Yuumi dashes to a target ally, becoming untargetable from everything except turrets. While on her Best Friend, she gains Heal & Shield Power and grants her Ally On-Hit healing.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Yuumi.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yuumi.json"
     },
     "Yuumi:E": {
       "champion": "Yuumi",
       "slot": "E",
       "name": "Zoomies",
       "description": "Shields Yuumi and boosts Move Speed and Attack Speed. If she's attached, she passes it to her ally instead.<br>",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Yuumi.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yuumi.json"
     },
     "Sivir:W": {
       "champion": "Sivir",
       "slot": "W",
       "name": "Ricochet",
       "description": "Sivir's next few basic attacks gain additional attack speed and bounce to nearby targets, dealing reduced damage while bouncing.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Sivir.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sivir.json"
     },
     "Ziggs:R": {
       "champion": "Ziggs",
       "slot": "R",
       "name": "Mega Inferno Bomb",
       "description": "Ziggs deploys his ultimate creation, the Mega Inferno Bomb, hurling it an enormous distance. Enemies in the primary blast zone take more damage than those farther away.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Ziggs.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ziggs.json"
     },
     "Zoe:E": {
       "champion": "Zoe",
       "slot": "E",
       "name": "Sleepy Trouble Bubble",
       "description": "Causes the target to become drowsy, then fall asleep. While asleep, the target's Magic Resist is reduced. The first source of damage that breaks the sleep is doubled, up to a cap.",
-      "tooltip": "Zoe dropkicks a bubble that deals <magicDamage>{{ totaldamagetooltip }} magic damage</magicDamage>, lingering as a trap if it hits nothing. The bubble's range is extended when flying over terrain.<br /><br />If either the bubble or trap hits an enemy champion she refreshes {{ cooldownrefresh*100 }}% of her cooldown.<br /><br />After a delay, the victim falls <status>Asleep</status> and have their <scaleMR>Magic Resist</scaleMR> reduced by {{ percentpen*100 }}% for 2 seconds. Attacks and Ability hits wake them up but deal double damage, up to <trueDamage>{{ breakdamagetooltip }} true damage</trueDamage>.<br /><br />{{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Zoe.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zoe.json",
+      "tooltip": "Zoe dropkicks a bubble that deals <magicDamage>{{ totaldamagetooltip }} magic damage</magicDamage>, lingering as a trap if it hits nothing. The bubble's range is extended when flying over terrain.<br /><br />If either the bubble or trap hits an enemy champion she refreshes {{ cooldownrefresh*100 }}% of her cooldown.<br /><br />After a delay, the victim falls <status>Asleep</status> and have their <scaleMR>Magic Resist</scaleMR> reduced by {{ percentpen*100 }}% for 2 seconds. Attacks and Ability hits wake them up but deal double damage, up to <trueDamage>{{ breakdamagetooltip }} true damage</trueDamage>.<br /><br />{{ spellmodifierdescriptionappend }}"
     },
     "Diana:R": {
       "champion": "Diana",
       "slot": "R",
       "name": "Moonfall",
       "description": "Diana reveals and draws in all nearby enemies and slows them.<br><br>If Diana pulls in one or more enemy champions, the moonlight crashes down onto her after a short delay, dealing magic damage in an area around her, increased for each target beyond the first pulled.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Diana.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Diana.json"
     },
     "Seraphine:E": {
       "champion": "Seraphine",
       "slot": "E",
       "name": "Beat Drop",
       "description": "Seraphine deals damage and impairs the movement of enemies in a line.",
-      "tooltip": "Seraphine unleashes a heavy soundwave, dealing <magicDamage>{{ finaldamage }} magic damage</magicDamage> to enemies in a line and <status>Slowing</status> them by {{ slowvalue }}% for {{ slowduration }} seconds.<br /><br />Enemies that are already <status>Slowed</status> are <status>Rooted</status> instead, and <status>Immobilized</status> enemies are <status>Stunned</status>.{{ spellmodifierdescriptionappend }}",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Seraphine.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Seraphine.json",
+      "tooltip": "Seraphine unleashes a heavy soundwave, dealing <magicDamage>{{ finaldamage }} magic damage</magicDamage> to enemies in a line and <status>Slowing</status> them by {{ slowvalue }}% for {{ slowduration }} seconds.<br /><br />Enemies that are already <status>Slowed</status> are <status>Rooted</status> instead, and <status>Immobilized</status> enemies are <status>Stunned</status>.{{ spellmodifierdescriptionappend }}"
     },
     "Nidalee:E": {
       "champion": "Nidalee",
       "slot": "E",
       "name": "Primal Surge / Swipe",
       "description": "In human form, Nidalee channels the spirit of the cougar to heal her allies and imbue them with Attack Speed for a short duration. As a cougar, she claws in a direction, dealing damage to enemies in front of her.",
-      "source": "https://ddragon.leagueoflegends.com/cdn/16.21.1/data/en_US/champion/Nidalee.json"
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nidalee.json"
+    },
+    "Locke:W": {
+      "champion": "Locke",
+      "slot": "W",
+      "name": "Soul Ignition",
+      "description": "Locke ignites his soul, gaining Attack Speed and Move Speed, and dealing damage to himself. At the end of the duration, Locke will heal back a portion of the damage he takes during the effect.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Locke.json"
+    },
+    "Locke:Q": {
+      "champion": "Locke",
+      "slot": "Q",
+      "name": "Ritual Nails",
+      "description": "Locke readies a set of Soul Nails to throw, dealing damage to and marking enemies hit. Locke can consume the marks to deal bonus damage with his attacks.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Locke.json"
+    },
+    "Braum:Q": {
+      "champion": "Braum",
+      "slot": "Q",
+      "name": "Winter's Bite",
+      "description": "Braum propels freezing ice from his shield, slowing and dealing magic damage.<br><br>Applies a stack of <font color='#FFF673'>Concussive Blows</font>.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Braum.json"
+    },
+    "Locke:R": {
+      "champion": "Locke",
+      "slot": "R",
+      "name": "Purgatory",
+      "description": "Locke throws a binding artifact that deals damage and potentially executes enemies hit. Locke gains additional power for sealing away enemy champions.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Locke.json"
+    },
+    "Locke:E": {
+      "champion": "Locke",
+      "slot": "E",
+      "name": "Ashen Pursuit",
+      "description": "Locke teleports to a location before dashing to attack his next target, dealing damage to enemies passed through.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Locke.json"
+    },
+    "Maokai:Q": {
+      "champion": "Maokai",
+      "slot": "Q",
+      "name": "Bramble Smash",
+      "description": "Maokai knocks back nearby enemies with a shockwave, dealing magic damage and slowing them.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Maokai.json"
+    },
+    "Shen:E": {
+      "champion": "Shen",
+      "slot": "E",
+      "name": "Shadow Dash",
+      "description": "Shen dashes in a direction, taunting enemies in his path.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shen.json"
+    },
+    "Galio:W": {
+      "champion": "Galio",
+      "slot": "W",
+      "name": "Shield of Durand",
+      "description": "Galio charges a defensive stance, moving slowly. Upon releasing the charge, Galio will taunt and damage nearby enemies.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Galio.json"
+    },
+    "Milio:P": {
+      "champion": "Milio",
+      "slot": "P",
+      "name": "Fired Up!",
+      "description": "Milio's abilities enchant allies on touch, making their next damage deal a burst of extra damage and burn the target.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Milio.json"
+    },
+    "Renata Glasc:P": {
+      "champion": "Renata Glasc",
+      "slot": "P",
+      "name": "Leverage",
+      "description": "Renata's Attacks deal bonus damage and mark enemies. Renata's allies can damage marked enemies to deal bonus damage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Renata.json"
+    },
+    "Lucian:E": {
+      "champion": "Lucian",
+      "slot": "E",
+      "name": "Relentless Pursuit",
+      "description": "Lucian quickly dashes a short distance. Lightslinger attacks reduce Relentless Pursuit's cooldown.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lucian.json"
+    },
+    "Sona:E": {
+      "champion": "Sona",
+      "slot": "E",
+      "name": "Song of Celerity",
+      "description": "Sona plays the Song of Celerity, granting nearby allies bonus Move Speed. Sona gains a temporary aura that grants allied champions tagged by the zone bonus Move Speed.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sona.json"
+    },
+    "Rell:Q": {
+      "champion": "Rell",
+      "slot": "Q",
+      "name": "Shattering Strike",
+      "description": "Rell deals magic damage to units in a line, breaking their shields and stunning them. ",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rell.json"
+    },
+    "Garen:E": {
+      "champion": "Garen",
+      "slot": "E",
+      "name": "Judgment",
+      "description": "Garen rapidly spins his sword around his body, dealing physical damage to nearby enemies.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Garen.json"
+    },
+    "Darius:Q": {
+      "champion": "Darius",
+      "slot": "Q",
+      "name": "Decimate",
+      "description": "Darius winds up and swings his axe in a wide circle. Enemies struck by the blade take more damage than those struck by the handle. Darius heals based on enemy champions and large monsters hit by the blade.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Darius.json"
+    },
+    "Darius:P": {
+      "champion": "Darius",
+      "slot": "P",
+      "name": "Hemorrhage",
+      "description": "Darius' attacks and damaging abilities cause enemies to bleed for physical damage over 5 seconds, stacking up to 5 times. Darius enrages and gains massive Attack Damage when his target reaches max stacks.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Darius.json"
+    },
+    "Darius:R": {
+      "champion": "Darius",
+      "slot": "R",
+      "name": "Noxian Guillotine",
+      "description": "Darius leaps to an enemy champion and strikes a lethal blow, dealing true damage. This damage is increased for each stack of Hemorrhage on the target. If Noxian Guillotine is a killing blow, its cooldown is refreshed for a brief duration.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Darius.json"
+    },
+    "Nasus:W": {
+      "champion": "Nasus",
+      "slot": "W",
+      "name": "Wither",
+      "description": "Nasus ages an enemy champion, decelerating their Move Speed and Attack Speed over time.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nasus.json"
+    },
+    "Vi:Q": {
+      "champion": "Vi",
+      "slot": "Q",
+      "name": "Vault Breaker",
+      "description": "Vi charges her gauntlets and unleashes a vault shattering punch, carrying her forward. Enemies she hits are knocked back and receive a stack of Denting Blows.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vi.json"
+    },
+    "Amumu:Q": {
+      "champion": "Amumu",
+      "slot": "Q",
+      "name": "Bandage Toss",
+      "description": "Amumu tosses a sticky bandage at a target, stunning and damaging the target while he pulls himself to them.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Amumu.json"
+    },
+    "Sejuani:Q": {
+      "champion": "Sejuani",
+      "slot": "Q",
+      "name": "Arctic Assault",
+      "description": "Sejuani charges forward, knocking enemies into the air. The charge stops after hitting an enemy champion.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sejuani.json"
+    },
+    "Sejuani:R": {
+      "champion": "Sejuani",
+      "slot": "R",
+      "name": "Glacial Prison",
+      "description": "Sejuani throws her bola that freezes and stuns the first champion hit and creates an ice storm that slows other enemies.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sejuani.json"
+    },
+    "Alistar:W": {
+      "champion": "Alistar",
+      "slot": "W",
+      "name": "Headbutt",
+      "description": "Alistar rams a target with his head, dealing damage and knocking the target back.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Alistar.json"
+    },
+    "Rakan:R": {
+      "champion": "Rakan",
+      "slot": "R",
+      "name": "The Quickness",
+      "description": "Gains Move Speed, charming and dealing magic damage to enemies touched.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rakan.json"
+    },
+    "Zyra:R": {
+      "champion": "Zyra",
+      "slot": "R",
+      "name": "Stranglethorns",
+      "description": "Zyra summons a twisted thicket at her target location, dealing damage to enemies as it expands and knocking them airborne as it contracts. Plants within the thicket are enraged.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zyra.json"
+    },
+    "Lissandra:W": {
+      "champion": "Lissandra",
+      "slot": "W",
+      "name": "Ring of Frost",
+      "description": "Freezes nearby enemies in ice, dealing magic damage and rooting them.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lissandra.json"
+    },
+    "Kennen:P": {
+      "champion": "Kennen",
+      "slot": "P",
+      "name": "Mark of the Storm",
+      "description": "Kennen stuns enemies he hits 3 times with his abilities.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kennen.json"
+    },
+    "Brand:P": {
+      "champion": "Brand",
+      "slot": "P",
+      "name": "Blaze",
+      "description": "Brand's spells light his targets ablaze, dealing damage over 4 seconds, stacking up to 3 times. If Brand kills an enemy while it is ablaze he regains mana. When Blaze reaches max stacks on a Champion or large monster, it becomes unstable. It detonates in 2 seconds, applying spell effects and dealing massive damage in an area around the victim.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Brand.json"
+    },
+    "Cassiopeia:Q": {
+      "champion": "Cassiopeia",
+      "slot": "Q",
+      "name": "Noxious Blast",
+      "description": "Cassiopeia blasts an area with Poison after a brief delay, granting her increased Move Speed if she hits an enemy champion.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Cassiopeia.json"
+    },
+    "Anivia:R": {
+      "champion": "Anivia",
+      "slot": "R",
+      "name": "Glacial Storm",
+      "description": "Anivia summons a driving rain of ice and hail to damage her enemies and slow their advance.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Anivia.json"
+    },
+    "Anivia:Q": {
+      "champion": "Anivia",
+      "slot": "Q",
+      "name": "Flash Frost",
+      "description": "Anivia brings her wings together and summons a sphere of ice that flies towards her opponents, chilling and damaging anyone in its path. When the sphere explodes it does moderate damage in a radius, stunning anyone in the area.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Anivia.json"
+    },
+    "Viktor:E": {
+      "champion": "Viktor",
+      "slot": "E",
+      "name": "Hextech Ray",
+      "description": "Viktor uses his biomechanical arm to fire a Hextech Ray that cuts across the field in a line, dealing damage to all enemies in its path.<br><br>Augment: An explosion follows in the Hextech Ray's wake, dealing magic damage.<br>",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Viktor.json"
+    },
+    "Viktor:R": {
+      "champion": "Viktor",
+      "slot": "R",
+      "name": "Arcane Storm",
+      "description": "Viktor conjures an Arcane Storm on the field, dealing magic damage and interrupting enemy channels. The storm periodically does magic damage to all nearby enemies and can be redirected by Viktor.<br><br>Augment: The Arcane Storm moves 25% faster, and whenever champions die after taking damage from it, the storm grows and increases in its duration.<br><br>",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Viktor.json"
+    },
+    "Malzahar:E": {
+      "champion": "Malzahar",
+      "slot": "E",
+      "name": "Malefic Visions",
+      "description": "Malzahar infects his target's mind with cruel visions of their demise, dealing damage over time. Using Malzahar's other spells on the target will refresh the visions.<br><br>If the target dies while afflicted by the visions, they pass on to a nearby enemy unit and Malzahar gains Mana. Malzahar's Voidlings are attracted to affected units.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Malzahar.json"
+    },
+    "Rumble:Q": {
+      "champion": "Rumble",
+      "slot": "Q",
+      "name": "Flamespitter",
+      "description": "Rumble torches opponents in front of him, dealing magic damage in a cone for 3 seconds. While in Danger Zone this damage is increased.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rumble.json"
+    },
+    "Caitlyn:P": {
+      "champion": "Caitlyn",
+      "slot": "P",
+      "name": "Headshot",
+      "description": "Every few basic attacks, or against a target she has trapped or netted, Caitlyn will fire a headshot dealing bonus damage that scales with her critical strike chance. On trapped or netted targets, Caitlyn's Headshot attack range is doubled.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Caitlyn.json"
+    },
+    "Neeko:E": {
+      "champion": "Neeko",
+      "slot": "E",
+      "name": "Tangle-Barbs",
+      "description": "Neeko slings a tangle that damages and roots everything it passes through. If the tangle kills an enemy or passes through a champion, it becomes larger, faster, and roots for longer.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Neeko.json"
+    },
+    "Jhin:R": {
+      "champion": "Jhin",
+      "slot": "R",
+      "name": "Curtain Call",
+      "description": "Jhin channels, transforming Whisper into a shoulder-mounted mega-cannon. It is able to fire 4 super shots at extreme range that pierce through minions and monsters, but stop on the first champion impacted. Whisper cripples enemies hit, which slows them and deals execute damage. The 4th shot is perfectly crafted, epically powerful, and guaranteed to critically strike.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jhin.json"
+    },
+    "Nami:Q": {
+      "champion": "Nami",
+      "slot": "Q",
+      "name": "Aqua Prison",
+      "description": "Sends a bubble to a target area, dealing damage and stunning all enemies on impact.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nami.json"
+    },
+    "Xerath:Q": {
+      "champion": "Xerath",
+      "slot": "Q",
+      "name": "Arcanopulse",
+      "description": "Fires a long-range beam of energy, dealing magic damage to all targets hit.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Xerath.json"
+    },
+    "Xerath:E": {
+      "champion": "Xerath",
+      "slot": "E",
+      "name": "Shocking Orb",
+      "description": "Deals magic damage to an enemy and stuns them.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Xerath.json"
+    },
+    "Samira:R": {
+      "champion": "Samira",
+      "slot": "R",
+      "name": "Inferno Trigger",
+      "description": "Samira unleashes a torrent of shots from her weapons, wildly shooting all enemies surrounding her.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Samira.json",
+      "tooltip": "Samira can only use this Ability if her current <keywordMajor>Style</keywordMajor> rating is S. Using this Ability consumes all <keywordMajor>Style</keywordMajor> rating.<br /><br />Samira unleashes a torrent of shots from her weapons, wildly shooting all enemies surrounding her 10 times over 2 seconds, each shot dealing <physicalDamage>{{ damagecalc }} physical damage</physicalDamage> and applying Life Steal at {{ lifestealmod*100 }}% effectiveness. Each shot can also critically strike.{{ spellmodifierdescriptionappend }}"
+    },
+    "Aphelios:P": {
+      "champion": "Aphelios",
+      "slot": "P",
+      "name": "The Hitman and the Seer",
+      "description": "Aphelios wields 5 Lunari Weapons made by his sister Alune. He has access to two at a time: one main-hand and one off-hand. Each weapon has a unique Basic Attack and Ability. Attacks and abilities consume a weapon's ammo. When out of ammo, Aphelios discards the weapon and Alune summons the next of the 5. ",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Aphelios.json"
+    },
+    "Ashe:P": {
+      "champion": "Ashe",
+      "slot": "P",
+      "name": "Frost Shot",
+      "description": "Ashe's attacks slow their target, causing her to deal increased damage to these targets.<br><br>Ashe's critical strikes deal no bonus damage but apply an empowered slow to the target.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ashe.json"
+    },
+    "Ashe:Q": {
+      "champion": "Ashe",
+      "slot": "Q",
+      "name": "Ranger's Focus",
+      "description": "Ashe builds up Focus by attacking. At maximum Focus, Ashe can cast Ranger's Focus to consume all stacks of Focus, temporarily increasing her Attack Speed and transforming her basic attack into a powerful flurry attack for the duration.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ashe.json"
+    },
+    "Kindred:E": {
+      "champion": "Kindred",
+      "slot": "E",
+      "name": "Mounting Dread",
+      "description": "Lamb fires a carefully placed shot, slowing the target. If Lamb attacks the target two more times, her third attack instead directs Wolf to pounce on the enemy, savaging them for massive damage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kindred.json"
+    },
+    "Kalista:P": {
+      "champion": "Kalista",
+      "slot": "P",
+      "name": "Martial Poise",
+      "description": "Enter a movement command while winding up Kalista's basic attack or Pierce to lunge a short distance when she launches her attack.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kalista.json"
+    },
+    "Kalista:E": {
+      "champion": "Kalista",
+      "slot": "E",
+      "name": "Rend",
+      "description": "Attacks impale their targets with spears. Activate to rip the spears out, slowing and dealing escalating damage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kalista.json"
+    },
+    "Varus:W": {
+      "champion": "Varus",
+      "slot": "W",
+      "name": "Blighted Quiver",
+      "description": "Passive: Varus' basic attacks deal bonus magic damage and apply Blight. Varus' other abilities detonate Blight, dealing magic damage based on the target's maximum Health. Active: Varus empowers his next Piercing Arrow.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Varus.json"
+    },
+    "Olaf:P": {
+      "champion": "Olaf",
+      "slot": "P",
+      "name": "Berserker Rage",
+      "description": "Olaf gains Attack Speed and Life Steal based on his missing Health.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Olaf.json"
+    },
+    "Master Yi:P": {
+      "champion": "Master Yi",
+      "slot": "P",
+      "name": "Double Strike",
+      "description": "Every few consecutive basic attack, Master Yi strikes twice.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/MasterYi.json"
+    },
+    "Master Yi:E": {
+      "champion": "Master Yi",
+      "slot": "E",
+      "name": "Wuju Style",
+      "description": "Grants bonus true damage on basic attacks.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/MasterYi.json"
+    },
+    "Master Yi:Q": {
+      "champion": "Master Yi",
+      "slot": "Q",
+      "name": "Alpha Strike",
+      "description": "Master Yi teleports across the battlefield with blinding speed, dealing physical damage to multiple units in his path, while simultaneously becoming untargetable. Alpha Strike can critically strike and deals bonus physical damage to monsters. Basic attacks reduce Alpha Strike's cooldown.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/MasterYi.json"
+    },
+    "Viego:Q": {
+      "champion": "Viego",
+      "slot": "Q",
+      "name": "Blade of the Ruined King",
+      "description": "Viego's spectral blade passively deals bonus percent current Health damage <OnHit>On-Hit</OnHit> and strikes twice vs. enemies he recently hit with an Ability, stealing Health.<br><br>Viego can activate this Ability to thrust his zweihander forward, impaling enemies in front of him.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Viego.json"
+    },
+    "Viego:W": {
+      "champion": "Viego",
+      "slot": "W",
+      "name": "Spectral Maw",
+      "description": "Viego charges up before dashing forward, releasing a ball of concentrated Black Mist that stuns the first enemy hit.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Viego.json"
+    },
+    "Ambessa:P": {
+      "champion": "Ambessa",
+      "slot": "P",
+      "name": "Drakehound's Step",
+      "description": "Entering an attack or movement command while casting an ability will cause Ambessa to dash a short distance once the ability is cast, granting her next attack bonus range, damage, and attack speed, and refunding energy.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ambessa.json"
+    },
+    "Hecarim:R": {
+      "champion": "Hecarim",
+      "slot": "R",
+      "name": "Onslaught of Shadows",
+      "description": "Hecarim summons spectral riders and charges forward, dealing magic damage in a line. Hecarim creates a shockwave when he finishes his charge, causing nearby enemies to flee in terror.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Hecarim.json"
+    },
+    "Renekton:E": {
+      "champion": "Renekton",
+      "slot": "E",
+      "name": "Slice and Dice",
+      "description": "Renekton dashes, dealing damage to units along the way. Empowered, Renekton deals bonus damage and reduces the Armor of units hit.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Renekton.json"
+    },
+    "Briar:W": {
+      "champion": "Briar",
+      "slot": "W",
+      "name": "Blood Frenzy / Snack Attack",
+      "description": "Briar leaps forward and shatters her pillory, entering a Blood Frenzy that causes her to relentlessly pursue the nearest enemy (prioritizing champions). While frenzied, she gains increased Attack Speed and Move Speed, and her attacks deal damage in an area around her target.<br><br>Briar can reactivate this ability while frenzied to take a CHOMP out of her target on her next attack, dealing additional damage based on their missing Health, and healing Briar based on the damage she deals.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Briar.json"
+    },
+    "Tryndamere:R": {
+      "champion": "Tryndamere",
+      "slot": "R",
+      "name": "Undying Rage",
+      "description": "Tryndamere's lust for battle becomes so strong that he is unable to die, no matter how wounded he becomes.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Tryndamere.json"
+    },
+    "Jinx:E": {
+      "champion": "Jinx",
+      "slot": "E",
+      "name": "Flame Chompers!",
+      "description": "Jinx throws out a line of snare grenades that explode after 5 seconds, lighting enemies on fire. Flame Chompers will bite enemy champions who walk over them, rooting them in place.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jinx.json"
+    },
+    "Seraphine:W": {
+      "champion": "Seraphine",
+      "slot": "W",
+      "name": "Surround Sound",
+      "description": "Seraphine Shields and Hastes nearby allies. If she is already Shielded she will Heal nearby allies as well.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Seraphine.json"
+    },
+    "Karma:R": {
+      "champion": "Karma",
+      "slot": "R",
+      "name": "Mantra",
+      "description": "Karma empowers her next ability to do an additional effect. Mantra is available at level 1 and does not require a skill point.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Karma.json"
+    },
+    "Lux:W": {
+      "champion": "Lux",
+      "slot": "W",
+      "name": "Prismatic Barrier",
+      "description": "Lux throws her wand and bends the light around any friendly target it touches, protecting them from enemy damage.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lux.json"
+    },
+    "Fiora:P": {
+      "champion": "Fiora",
+      "slot": "P",
+      "name": "Duelist's Dance",
+      "description": "Fiora has revealed a <keywordMajor>Vital</keywordMajor> on this Champion. If she hits the <keywordMajor>Vital</keywordMajor>, she <healing>restores Health</healing> and gains <speed>Move Speed</speed>.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fiora.json"
+    },
+    "Jax:P": {
+      "champion": "Jax",
+      "slot": "P",
+      "name": "Relentless Assault",
+      "description": "Jax's consecutive basic attacks continuously increase his Attack Speed.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jax.json"
+    },
+    "Irelia:P": {
+      "champion": "Irelia",
+      "slot": "P",
+      "name": "Ionian Fervor",
+      "description": "When Irelia strikes enemies with spells she gains stacking bonus Attack Speed. At maximum stacks she also gains bonus damage on hit.",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Irelia.json"
     }
-  }
+  },
+  "retrievedAt": "2026-12-01T10:53:25.261Z"
 };

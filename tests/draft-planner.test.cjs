@@ -13,6 +13,8 @@ function setup() {
     favoriteChampion: { value: 'Locke', innerHTML: '' }, favoriteCore: { innerHTML: '' },
     favoriteCompSuggestions: { innerHTML: '' }, squadStatus: { textContent: '' },
     explorerSearch: { value: '' }, explorerSearchResults: { innerHTML: '' },
+    explorerClassTabs: { innerHTML: '' }, explorerTypeTabs: { innerHTML: '' },
+    explorerTypeFilters: { hidden: false }, explorerClassDescription: { textContent: '' }, explorerClassGuide: { innerHTML: '' },
     document: { querySelector: selector => selector === '#buildSquad' ? buildButton : null },
     renderAll() {}, setSaveStatus() {}
   });
@@ -27,7 +29,7 @@ function setup() {
   for (const file of files) vm.runInContext(fs.readFileSync(path.join(root, 'src', file + '.js'), 'utf8'), context, { filename: file });
   vm.runInContext('hydrateBuiltInChampionProfiles()', context);
   return { context, run: code => vm.runInContext(code, context), ...vm.runInContext(`({champions,roles,getChampion,
-    getChampionClasses,championMatchesQuery,getChampionTierRows,getFavoriteVariants,getSquadProfile,premadeComps,
+    getChampionClasses,getChampionTypes,championMatchesClassFilters,championMatchesQuery,getChampionTierRows,getFavoriteVariants,getSquadProfile,premadeComps,
     inspectSynergyRule,getCounterSummary,renderCounterInteraction,makeResearchedCounterResult,counterMatchupRules,
     escapeHtml,renderExplorerSearchResults,selectChampion,buildSquadSuggestions,loadFavoriteVariant,getFavoriteContext})`, context) };
 }
@@ -40,6 +42,32 @@ test('Tier List is the initial tab and retains the other views in their previous
   assert.match(html, /id="championExplorerView" class="app-view is-hidden/);
   const explorer = html.slice(html.indexOf('id="championExplorerView"'), html.indexOf('id="matchupView"'));
   assert.doesNotMatch(explorer, /id="tierList"/);
+});
+
+test('all roster champions have researched types and parent filters work with overlapping classes', () => {
+  const api = setup();
+  assert.ok(api.champions.every(champion=>api.getChampionTypes(champion).length));
+  assert.equal(api.run('Object.values(championClassAssignments).flat().filter(name=>!getChampion(name)).length'),0);
+  for (const [name,parent,type] of [['Braum','Tank','Warden'],['Darius','Fighter','Juggernaut'],
+    ['Vi','Fighter','Diver'],['Vladimir','Mage','Battlemage'],['Xerath','Mage','Artillery Mage'],
+    ['Annie','Mage','Burst Mage'],['Fiora','Slayer','Skirmisher'],['Zed','Slayer','Assassin'],
+    ['Lulu','Controller','Enchanter'],['Thresh','Controller','Catcher'],['Jinx','Marksman','Marksman'],
+    ['Heimerdinger','Specialist','Specialist']]) {
+    assert.ok(api.championMatchesClassFilters(api.getChampion(name),parent,type),name);
+    assert.ok(api.championMatchesQuery(api.getChampion(name),type),name);
+  }
+  assert.ok(!api.championMatchesClassFilters(api.getChampion('Braum'),'Tank','Vanguard'));
+  api.run("renderChampionExplorer=()=>{renderExplorerClassTabs();renderExplorerSearchResults()}; activeExplorerChampion='Ahri'; explorerSearch.value='Ahri'; setExplorerClassFilters('Tank','Warden')");
+  assert.equal(api.context.explorerSearch.value,'');
+  assert.ok(api.championMatchesClassFilters(api.getChampion(api.run('activeExplorerChampion')),'Tank','Warden'));
+  assert.match(api.context.explorerSearchResults.innerHTML,/data-explorer-champion="Braum"/);
+  assert.doesNotMatch(api.context.explorerSearchResults.innerHTML,/data-explorer-champion="Ahri"/);
+  api.run("setExplorerClassFilters('Marksman')");
+  assert.equal(api.context.explorerTypeFilters.hidden,true);
+  assert.equal(api.run('activeExplorerSubclass'),'All');
+  api.run("setExplorerClassFilters('All')");
+  assert.equal((api.context.explorerSearchResults.innerHTML.match(/data-explorer-champion=/g)||[]).length,173);
+  assert.match(api.context.explorerClassGuide.innerHTML,/support.riotgames.com/);
 });
 
 test('tier role filters keep native picks distinct and only add plausible off-role picks when enabled', () => {
@@ -139,7 +167,7 @@ test('squad loading fills four roles and retains only the original locked core',
   for (const role of api.roles) assert.equal(api.run(`roleState.${role}`), variant.picks[role]);
   assert.equal(api.run('favoriteState.Mid'), 'Locke');
   assert.equal(api.run('roles.filter(role=>favoriteState[role]).length'), 1);
-  assert.match(api.context.favoriteCompSuggestions.innerHTML, /template role/);
+  assert.match(api.context.favoriteCompSuggestions.innerHTML, /reviewed combos/);
   assert.match(api.context.favoriteCompSuggestions.innerHTML, /Lulu with Locke/);
 });
 

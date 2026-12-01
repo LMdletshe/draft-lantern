@@ -475,10 +475,60 @@ const draftSequence = [
   ])
 ];
 
-// Riot's broad classes, plus authored playstyle refinements used for browsing.
-const championClasses = ["Tank", "Duelist", "Bruiser", "Mage", "Marksman", "Assassin", "Enchanter", "Utility", "Specialist"];
-const riotClassLabels = { Tank: "Tank", Fighter: "Bruiser", Mage: "Mage", Marksman: "Marksman", Assassin: "Assassin", Support: "Utility" };
-const championClassRefinements = {
-  Duelist: ["Bel'Veth", "Camille", "Fiora", "Gwen", "Irelia", "Jax", "Master Yi", "Nilah", "Riven", "Tryndamere", "Viego", "Yasuo", "Yone"],
-  Enchanter: ["Ivern", "Janna", "Karma", "Lulu", "Milio", "Nami", "Renata Glasc", "Senna", "Seraphine", "Sona", "Soraka", "Taric", "Yuumi"]
+// Broad Riot tags and published playstyle terminology, reviewed against patch 16.23.1.
+const championClassReview = {
+  patch: "16.23.1",
+  date: "2026-12-01",
+  sources: [
+    { title: "Riot's champion class guide", url: "https://support.riotgames.com/en-us/league-of-legends/gameplay/choosing-the-right-champion" },
+    { title: "Riot's discussion of fighter subclasses", url: "https://www.leagueoflegends.com/en-us/news/dev/quick-gameplay-thoughts-addressing-mythics/" },
+    { title: "League Wiki class and subclass reference", url: "https://wiki.leagueoflegends.com/en-us/Champion_classes" }
+  ]
 };
+const championClassDefinitions = {
+  Tank: { label: "Tank", description: "Absorbs pressure and controls enemies so teammates can fight safely." },
+  Fighter: { label: "Fighter / Bruiser", description: "Combines close-range damage with tools to survive extended fights." },
+  Mage: { label: "Mage", description: "Uses spells to deal damage and control space." },
+  Marksman: { label: "Marksman", description: "Deals repeated ranged attack damage while managing safe positioning." },
+  Slayer: { label: "Slayer", description: "Uses mobility and high damage to threaten important targets." },
+  Controller: { label: "Controller", description: "Protects allies or creates openings with utility and crowd control." },
+  Specialist: { label: "Specialist", description: "Has a distinctive game plan that reaches beyond the usual class patterns." }
+};
+const championClasses = Object.keys(championClassDefinitions);
+const championTypeDefinitions = {
+  Vanguard: { parent: "Tank", label: "Vanguard", description: "An engage tank that starts fights and sets up follow-up." },
+  Warden: { parent: "Tank", label: "Warden", description: "A defensive tank that stops threats from reaching allies." },
+  Juggernaut: { parent: "Fighter", label: "Juggernaut", description: "A durable close-range damage threat with limited ways to reach distant targets." },
+  Diver: { parent: "Fighter", label: "Diver", description: "A fighter that commits onto a priority target." },
+  "Burst Mage": { parent: "Mage", label: "Burst Mage", description: "Looks for a short spell combo to threaten a vulnerable target." },
+  Battlemage: { parent: "Mage", label: "Battlemage", description: "Deals sustained spell damage in closer, extended fights." },
+  "Artillery Mage": { parent: "Mage", label: "Artillery Mage", description: "Pressures enemies with long-range spells before they can close in." },
+  Assassin: { parent: "Slayer", label: "Assassin", description: "Reaches vulnerable targets and delivers a quick burst of damage." },
+  Skirmisher: { parent: "Slayer", label: "Skirmisher / Duelist", description: "Wins repeated close-range trades using sustained damage and timed defensive tools." },
+  Enchanter: { parent: "Controller", label: "Enchanter", description: "Improves allies with healing, shielding or combat buffs." },
+  Catcher: { parent: "Controller", label: "Catcher", description: "Catches an exposed enemy with control so teammates can follow." }
+};
+const championClassAssignments = {
+  Vanguard: ["Alistar", "Amumu", "Gragas", "Leona", "Malphite", "Maokai", "Nautilus", "Nunu & Willump", "Ornn", "Rammus", "Rell", "Sejuani", "Sion", "Skarner", "Zac"],
+  Warden: ["Braum", "Galio", "K'Sante", "Poppy", "Shen", "Tahm Kench", "Taric"],
+  Juggernaut: ["Aatrox", "Darius", "Dr. Mundo", "Garen", "Illaoi", "Mordekaiser", "Nasus", "Sett", "Skarner", "Trundle", "Udyr", "Urgot", "Volibear", "Yorick"],
+  Diver: ["Ambessa", "Briar", "Camille", "Diana", "Elise", "Hecarim", "Irelia", "Jarvan IV", "Lee Sin", "Olaf", "Pantheon", "Rek'Sai", "Renekton", "Rengar", "Shyvana", "Vi", "Warwick", "Wukong", "Xin Zhao"],
+  "Burst Mage": ["Ahri", "Annie", "Aurora", "Brand", "Karma", "LeBlanc", "Lissandra", "Lux", "Neeko", "Orianna", "Seraphine", "Sylas", "Syndra", "Twisted Fate", "Veigar", "Vex", "Zoe"],
+  Battlemage: ["Anivia", "Aurelion Sol", "Cassiopeia", "Karthus", "Malzahar", "Rumble", "Ryze", "Swain", "Taliyah", "Viktor", "Vladimir"],
+  "Artillery Mage": ["Hwei", "Jayce", "Lux", "Mel", "Varus", "Vel'Koz", "Xerath", "Ziggs"],
+  Assassin: ["Akali", "Akshan", "Aurora", "Diana", "Ekko", "Evelynn", "Fizz", "Kassadin", "Katarina", "Kha'Zix", "LeBlanc", "Locke", "Naafiri", "Nocturne", "Pyke", "Qiyana", "Rengar", "Shaco", "Talon", "Yone", "Zed"],
+  Skirmisher: ["Ambessa", "Bel'Veth", "Fiora", "Gwen", "Jax", "K'Sante", "Kayn", "Kled", "Lillia", "Master Yi", "Nilah", "Riven", "Sylas", "Tryndamere", "Viego", "Yasuo", "Yone", "Zaahen"],
+  Enchanter: ["Janna", "Karma", "Lulu", "Milio", "Nami", "Renata Glasc", "Senna", "Seraphine", "Sona", "Soraka", "Taric", "Yuumi"],
+  Catcher: ["Bard", "Blitzcrank", "Ivern", "Jhin", "Morgana", "Neeko", "Pyke", "Rakan", "Thresh", "Zyra"],
+  Marksman: ["Akshan", "Aphelios", "Ashe", "Caitlyn", "Corki", "Draven", "Ezreal", "Jhin", "Jinx", "Kai'Sa", "Kalista", "Kindred", "Kog'Maw", "Lucian", "Miss Fortune", "Samira", "Senna", "Sivir", "Smolder", "Tristana", "Twitch", "Varus", "Vayne", "Xayah", "Yunara", "Zeri"],
+  Specialist: ["Azir", "Cho'Gath", "Fiddlesticks", "Gangplank", "Gnar", "Graves", "Heimerdinger", "Kayle", "Kennen", "Nidalee", "Quinn", "Singed", "Teemo", "Zilean"]
+};
+const championClassAliases = {
+  Fighter: ["Bruiser"],
+  Skirmisher: ["Duelist"],
+  Controller: ["Support", "Utility"],
+  Battlemage: ["Battle Mage", "Warlock"],
+  "Burst Mage": ["Burst"],
+  "Artillery Mage": ["Artillery"]
+};
+const riotClassLabels = { Tank: "Tank", Fighter: "Fighter", Mage: "Mage", Marksman: "Marksman", Assassin: "Slayer", Support: "Controller" };
