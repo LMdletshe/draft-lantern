@@ -52,8 +52,9 @@ function renderMatchupOutcomeEvidence(rule) {
   const current = evidence.current, previous = evidence.previous;
   return `<div class="matchup-outcome"><strong>Stat-supported option · dated snapshot</strong>
     <p>${escapeHtml(rule.candidate)} game win rate: ${current.candidateWinRate.toFixed(2)}% in ${current.games.toLocaleString()} games. Normalized matchup effect: +${current.candidateDelta2.toFixed(2)} percentage points.</p>
-    <p>All ranks · all source-supported regions · ranked mode · ${escapeHtml(rule.role)} vs ${escapeHtml(rule.enemyRole)} · patch ${escapeHtml(matchupOutcomeSnapshot.patch)}. Captured ${escapeHtml(evidence.retrievedAt.slice(0,10))}.</p>
+
     <details class="counter-sources"><summary>Outcome sources and limits</summary>
+      <p>All ranks · all source-supported regions · ranked mode · ${escapeHtml(rule.role)} vs ${escapeHtml(rule.enemyRole)} · patch ${escapeHtml(matchupOutcomeSnapshot.patch)}. Captured ${escapeHtml(evidence.retrievedAt.slice(0,10))}.</p>
       <p><a href="${escapeHtml(evidence.source)}" target="_blank" rel="noopener noreferrer">LoLalytics ${escapeHtml(matchupOutcomeSnapshot.patch)} table</a>. Previous patch ${escapeHtml(matchupOutcomeSnapshot.previousPatch)}: ${previous.candidateWinRate.toFixed(2)}% in ${previous.games.toLocaleString()} games, +${previous.candidateDelta2.toFixed(2)} pp normalized effect. <a href="${escapeHtml(evidence.previousSource)}" target="_blank" rel="noopener noreferrer">Previous-patch table</a>.</p>
       <p>These are pooled game outcomes, not lane-win rates, controlled duels or proof of a hard counter at every rank. The single-publisher screen requires 1,000+ games in each patch and a positive normalized effect; independent tactical validation is still needed. Rune choices below are authored and are not statistically optimized.</p>
     </details></div>`;

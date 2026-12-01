@@ -1168,3 +1168,117 @@ select:focus {
 .warning-suggestions small {
   color: var(--muted);
 }
+
+.filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filter-tab {
+  min-height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 9px 14px;
+  background: rgba(255, 255, 255, 0.025);
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.filter-tab:hover {
+  border-color: var(--gold);
+  color: var(--text);
+}
+
+.filter-tab.is-active {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: rgba(215, 172, 85, 0.1);
+}
+
+.filter-tab:focus-visible, .explorer-search-results button:focus-visible, .tier-chip:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.filter-hint {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.squad-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.squad-controls label {
+  display: grid;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.squad-controls select {
+  width: 100%;
+  min-height: 42px;
+}
+
+.favorite-comp-suggestions {
+  display: grid;
+  gap: 14px;
+}
+
+.favorite-variant__heading {
+  flex-wrap: wrap;
+}
+
+.favorite-variant__heading > strong {
+  font-size: 0.8rem;
+}
+
+.favorite-variant__reasons {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.favorite-variant__reasons p {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.favorite-variant__roster span, .favorite-variant__roster small {
+  font-size: 0.75rem;
+}
+
+.favorite-variant__roster strong {
+  font-size: 0.875rem;
+}
+
+.squad-evidence {
+  margin-top: 14px;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.squad-evidence summary {
+  color: var(--text);
+  cursor: pointer;
+}
+
+.squad-evidence .synergy-link {
+  margin-top: 14px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}

@@ -2,6 +2,9 @@ const roleState = Object.fromEntries(roles.map((role) => [role, null]));
 const favoriteState = Object.fromEntries(roles.map((role) => [role, null]));
 
 let activeRole = "All";
+let activeTierRole = "All";
+let activeExplorerClass = "All";
+let favoriteVariantsContext = "";
 let selectedDetailChampion = null;
 let activePremadeId = premadeComps[0].id;
 let favoriteVariantsCache = [];

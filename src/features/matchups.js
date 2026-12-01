@@ -1,3 +1,10 @@
+function renderExplorerClassTabs() {
+  const filters = ["All", ...championClasses.filter(className => champions.some(champion => getChampionClasses(champion).includes(className)))];
+  explorerClassTabs.innerHTML = filters.map(className =>
+    `<button type="button" class="filter-tab ${activeExplorerClass === className ? "is-active" : ""}" data-champion-class="${className}" aria-pressed="${activeExplorerClass === className}">${className}</button>`
+  ).join("");
+}
+
 function optionList(items, selected) {
   return items.map((item) => `<option value="${escapeHtml(item)}" ${item === selected ? "selected" : ""}>${escapeHtml(item)}</option>`).join("");
 }
@@ -186,188 +193,6 @@ function populateExplorerControls() {
     .join("");
 }
 
-function populateTierControls() {
-  if (!tierRole) return;
-  const currentRole = tierRole.value || "All";
-  tierRole.innerHTML = optionList(["All", ...roles], currentRole);
-}
-
-function getRoleTierWeights(role) {
-  const weights = {
-    Top: { engage: 0.7, frontline: 1.1, damage: 1.1, pick: 0.65, poke: 0.55, peel: 0.45, scaling: 0.95 },
-    Jungle: { engage: 1.15, frontline: 0.85, damage: 0.95, pick: 1.05, poke: 0.35, peel: 0.35, scaling: 0.55 },
-    Mid: { engage: 0.55, frontline: 0.35, damage: 1.25, pick: 1.2, poke: 1.05, peel: 0.4, scaling: 0.95 },
-    ADC: { engage: 0.25, frontline: 0.2, damage: 1.65, pick: 0.45, poke: 0.85, peel: 0.25, scaling: 1.3 },
-    Support: { engage: 1.15, frontline: 0.75, damage: 0.3, pick: 1.05, poke: 0.75, peel: 1.55, scaling: 0.35 }
-  };
-  return weights[role] || recommendationGoals.balanced.weights;
-}
-
-function getRoleTraitBonus(champion, role) {
-  const traits = getChampionProfileSignals(champion);
-  const roleTraits = {
-    Top: ["duel", "sustain", "frontline", "split-push", "durable", "wave-clear"],
-    Jungle: ["early", "skirmish", "mobility", "engage", "pick", "map-pressure"],
-    Mid: ["burst", "poke", "wave-clear", "pick", "mobility", "scaling"],
-    ADC: ["marksman", "range", "high-dps", "safe", "scaling", "frontline-check"],
-    Support: ["utility", "peel", "engage", "pick", "disengage", "low-income-value"]
-  };
-  return (roleTraits[role] || []).filter((trait) => traits.has(trait)).length * 1.8;
-}
-
-function getChampionTier(score) {
-  if (score >= 78) return { key: "S", label: "S tier", className: "is-s-tier" };
-  if (score >= 70) return { key: "A", label: "A tier", className: "is-a-tier" };
-  if (score >= 58) return { key: "B", label: "B tier", className: "is-b-tier" };
-  if (score >= 52) return { key: "C", label: "C tier", className: "is-c-tier" };
-  return { key: "D", label: "D tier", className: "is-d-tier" };
-}
-
-function getChampionTierByKey(key) {
-  const tiers = {
-    S: { key: "S", label: "S tier", className: "is-s-tier" },
-    A: { key: "A", label: "A tier", className: "is-a-tier" },
-    B: { key: "B", label: "B tier", className: "is-b-tier" },
-    C: { key: "C", label: "C tier", className: "is-c-tier" },
-    D: { key: "D", label: "D tier", className: "is-d-tier" }
-  };
-  return tiers[key] || tiers.D;
-}
-
-function getRankedTier(index, total) {
-  const percentile = (index + 1) / Math.max(1, total);
-  if (percentile <= 0.08) return getChampionTierByKey("S");
-  if (percentile <= 0.28) return getChampionTierByKey("A");
-  if (percentile <= 0.68) return getChampionTierByKey("B");
-  if (percentile <= 0.9) return getChampionTierByKey("C");
-  return getChampionTierByKey("D");
-}
-
-function getChampionTierScore(champion, role = champion.roles[0]) {
-  const scores = champion.scores || {};
-  const info = getChampionInfo(champion);
-  const roleFit = getRoleFit(champion, role);
-  const weights = getRoleTierWeights(role);
-  const traits = getChampionProfileSignals(champion);
-  const scoreTotal = scoreKeys.reduce((total, [key]) => total + ((scores[key] || 0) * (weights[key] || 1)), 0);
-  const scoreMax = scoreKeys.reduce((total, [key]) => total + (5 * (weights[key] || 1)), 0);
-  let score = 25 + (scoreTotal / Math.max(1, scoreMax)) * 38;
-  const reasons = [];
-
-  score += roleFit.offRole ? (roleFit.score - 0.58) * 18 : roleFit.score * 5;
-  score += getRoleTraitBonus(champion, role);
-  score += Math.min(4, (info.attack || 0) * 0.24 + (info.defense || 0) * 0.16 + (info.magic || 0) * 0.16);
-
-  if (traits.has("early") && traits.has("scaling")) {
-    score += 3.5;
-    reasons.push("Has both early pressure and scaling insurance.");
-  }
-  if (champion.roles.length > 1) {
-    score += Math.min(2.5, champion.roles.length * 0.9);
-    reasons.push("Flexible role profile gives draft value.");
-  }
-  if (getDifficulty(champion) === "Beginner") {
-    score += 1;
-    reasons.push("Lower execution floor makes the pick easier to convert.");
-  } else if (getDifficulty(champion) === "Advanced") {
-    score -= 1.5;
-    reasons.push("High execution demand lowers blind climb reliability.");
-  }
-  if (roleFit.offRole) {
-    reasons.push(`${roleFit.label} for ${role}, so the score is role-fit adjusted.`);
-  } else {
-    reasons.push(`Natural ${role} profile.`);
-  }
-
-  const finalScore = Math.max(1, Math.min(99, Math.round(score)));
-  return {
-    champion,
-    role,
-    score: finalScore,
-    tier: getChampionTier(finalScore),
-    roleFit,
-    reasons: uniqueList(reasons).slice(0, 4)
-  };
-}
-
-function getBestTierRole(champion) {
-  return champion.roles
-    .map((role) => getChampionTierScore(champion, role))
-    .sort((a, b) => b.score - a.score || a.role.localeCompare(b.role))[0];
-}
-
-function getChampionTierRows(role = "All", includeOffRole = true) {
-  const tierKeys = ["S", "A", "B", "C", "D"];
-  const rows = Object.fromEntries(tierKeys.map((tier) => [tier, []]));
-  const items = [];
-
-  champions.forEach((champion) => {
-    let item = null;
-    if (role === "All") {
-      item = getBestTierRole(champion);
-    } else if (champion.roles.includes(role)) {
-      item = getChampionTierScore(champion, role);
-    } else if (includeOffRole) {
-      const roleFit = getRoleFit(champion, role);
-      if (roleFit.score >= 0.58) item = getChampionTierScore(champion, role);
-    }
-
-    if (item) items.push(item);
-  });
-
-  items
-    .sort((a, b) => b.score - a.score || a.champion.name.localeCompare(b.champion.name))
-    .forEach((item, index) => {
-      const rankedItem = { ...item, tier: getRankedTier(index, items.length) };
-      rows[rankedItem.tier.key].push(rankedItem);
-    });
-
-  return rows;
-}
-
-function renderChampionTierList() {
-  if (!tierList) return;
-  if (!tierRole.innerHTML) populateTierControls();
-
-  const role = tierRole.value || "All";
-  const includeOffRole = Boolean(tierIncludeOffRole?.checked);
-  const rows = getChampionTierRows(role, includeOffRole);
-  const dataSourceLabel = getRiotDataSourceLabel();
-
-  tierList.innerHTML = `
-    <div class="tier-list__note">
-      <strong>${escapeHtml(dataSourceLabel)}</strong>
-      <span>Model-based S to D ranking from Riot champion attributes, role fit, archetype value, and matchup rules. This is not a live global win-rate feed.</span>
-    </div>
-    ${["S", "A", "B", "C", "D"].map((tierKey) => {
-      const items = rows[tierKey] || [];
-      return `
-        <section class="tier-row tier-row--${tierKey.toLowerCase()}">
-          <div class="tier-row__label">
-            <strong>${tierKey}</strong>
-            <span>${items.length} pick${items.length === 1 ? "" : "s"}</span>
-          </div>
-          <div class="tier-row__champions">
-            ${
-              items.length
-                ? items.map((item) => `
-                    <button type="button" class="tier-chip ${item.tier.className}" data-tier-champion="${escapeHtml(item.champion.name)}" title="${escapeHtml(item.reasons.join(" "))}">
-                      ${getChampionIconMarkup(item.champion, "small")}
-                      <span>
-                        <strong>${escapeHtml(item.champion.name)}</strong>
-                        <small>${escapeHtml(item.role)}${item.roleFit.offRole ? " off-role" : ""} &middot; ${item.score}/100</small>
-                      </span>
-                    </button>
-                  `).join("")
-                : `<p class="empty-state">No champions meet this tier with the current filters.</p>`
-            }
-          </div>
-        </section>
-      `;
-    }).join("")}
-  `;
-}
-
 function getRankedExplorerMatchups(champion, role = "All") {
   return getResearchedExplorerMatchups(champion, role);
 }
@@ -385,35 +210,31 @@ function getExplorerOpponentPlan(champion, opponent) {
 
 function renderExplorerSearchResults() {
   const query = explorerSearch.value.trim().toLowerCase();
-  if (!query || normalizeChampionName(query) === normalizeChampionName(activeExplorerChampion)) {
-    explorerSearchResults.innerHTML = "";
-    return;
-  }
 
   const matches = champions
-    .filter((champion) => championMatchesQuery(champion, query))
+    .filter((champion) => (activeExplorerClass === "All" || getChampionClasses(champion).includes(activeExplorerClass))
+      && (!query || championMatchesQuery(champion, query)))
     .sort((a, b) => {
       const aStarts = a.name.toLowerCase().startsWith(query) ? 0 : 1;
       const bStarts = b.name.toLowerCase().startsWith(query) ? 0 : 1;
       return aStarts - bStarts || a.name.localeCompare(b.name);
-    })
-    .slice(0, 10);
+    });
 
   explorerSearchResults.innerHTML = matches.length
     ? matches.map((champion) => `
-        <button type="button" data-explorer-champion="${escapeHtml(champion.name)}">
+        <button type="button" class="${activeExplorerChampion === champion.name ? "is-selected" : ""}" data-explorer-champion="${escapeHtml(champion.name)}" aria-pressed="${activeExplorerChampion === champion.name}">
           ${getChampionIconMarkup(champion, "small")}
-          <span><strong>${escapeHtml(champion.name)}</strong><small>${escapeHtml(champion.roles.join(" / "))} - ${escapeHtml(champion.style)}</small></span>
+          <span><strong>${escapeHtml(champion.name)}</strong><small>${escapeHtml(getChampionClasses(champion).join(" / "))} &middot; ${escapeHtml(champion.roles.join(" / "))}</small></span>
         </button>
       `).join("")
-    : `<p class="empty-state">No champion matches that search.</p>`;
+    : `<p class="empty-state">No champions match these filters.</p>`;
 }
 
 function selectExplorerChampion(name) {
   const champion = getChampion(name);
   if (!champion) return;
   activeExplorerChampion = champion.name;
-  explorerSearch.value = champion.name;
+  explorerSearch.value = "";
   renderChampionExplorer();
 }
 
@@ -426,6 +247,7 @@ function renderChampionExplorer() {
     champion = getChampion("Xin Zhao") || champions[0];
     activeExplorerChampion = champion?.name || "";
   }
+  renderExplorerClassTabs();
   explorerRosterCount.textContent = `${champions.length} champions`;
 
   if (!champion) {
@@ -434,16 +256,11 @@ function renderChampionExplorer() {
     return;
   }
 
-  if (!explorerSearch.value) explorerSearch.value = champion.name;
   renderExplorerSearchResults();
 
   const scores = champion.scores;
   const info = getChampionInfo(champion);
-  const evalRole = explorerRole.value && explorerRole.value !== "All"
-    ? explorerRole.value
-    : tierRole?.value && tierRole.value !== "All"
-      ? tierRole.value
-      : champion.roles[0];
+  const evalRole = champion.roles[0];
   const tierEval = getChampionTierScore(champion, evalRole);
   const matchups = getExplorerMatchups(champion);
   const researchedCount = getRankedExplorerMatchups(champion).length;
@@ -465,6 +282,7 @@ function renderChampionExplorer() {
     </div>
 
     <div class="explorer-profile-facts">
+      <div><span>Classes</span><strong>${escapeHtml(getChampionClasses(champion).join(" / "))}</strong></div>
       <div><span>Patch tier model</span><strong>${escapeHtml(tierEval.tier.label)} as ${escapeHtml(evalRole)} (${tierEval.score}/100)</strong></div>
       <div><span>Role fit</span><strong>${escapeHtml(tierEval.roleFit.label)}${tierEval.roleFit.offRole ? ` for ${escapeHtml(evalRole)}` : ""}</strong></div>
       <div><span>Power curve</span><strong>${escapeHtml(champion.profile?.powerCurve || "Most reliable in the mid game")}</strong></div>
@@ -531,10 +349,10 @@ function renderResearchedCounterCard(result, index, explorer = false, toolOnly =
   return `<article class="${explorer ? "explorer-matchup-card" : "counter-card"}">
     <div class="counter-card__top">
       ${getChampionIconMarkup(shownChampion, "small")}
-      <div><span class="counter-card__rank">${outcome ? "Stat-supported pick" : "Ability tool only"} ${index + 1}</span><h3>${escapeHtml(shownChampion.name)}</h3><small>${escapeHtml(result.rule.role)} vs ${escapeHtml(result.rule.enemyRole)}</small></div>
+      <div><span class="counter-card__rank">${outcome ? "Stat-supported pick" : "Conditional tool"}</span><h3>${escapeHtml(shownChampion.name)}</h3><small>${escapeHtml(result.rule.role)} vs ${escapeHtml(result.rule.enemyRole)}</small></div>
     </div>
     <span class="difficulty-pill ${result.tier.className}">${escapeHtml(result.tier.label)}</span>
-    ${outcome ? renderMatchupOutcomeEvidence(result.rule) : '<p class="ability-tool-limit">This answers part of the kit. It has not qualified as a stat-supported matchup pick.</p>'}
+    ${outcome ? renderMatchupOutcomeEvidence(result.rule) : '<p class="ability-tool-limit">Useful for a specific play. Check the timing and limits below.</p>'}
     ${renderCounterInteraction(result)}
     ${renderMatchupRunes(result.candidate, result.opponent, result.rule.role, result.rule)}
     <div class="counter-card__actions">
@@ -563,15 +381,13 @@ function renderCounters() {
       ${getChampionIconMarkup(enemy, "small")}<div><span>Facing ${escapeHtml(enemy.name)} as enemy ${escapeHtml(enemyRole.value)}</span><strong>${escapeHtml(enemy.style)}</strong></div>
     </div>
     <div class="matchup-overview__notes">
-      <span><strong>Showing:</strong> ${candidates.length} stat-supported ${escapeHtml(role)} pick${candidates.length === 1 ? "" : "s"}, up to ${coverage.maximumPicks}. No minimum is forced.</span>
-      <span><strong>Basis:</strong> Dated all-ranks game outcomes, a positive normalized matchup effect and usable ability/rune evidence. Sorted by normalized effect, then sample size. These are not certified hard counters or lane-win predictions.</span>
-      <span><strong>Evidence coverage:</strong> ${coverage.entries} qualifying pairings across ${coverage.rolesCovered}/${coverage.rolesTotal} supported enemy lanes. Ability tools are listed separately and do not count as qualifying picks.</span>
-      <span><strong>Loaded data:</strong> ${escapeHtml(getRiotDataSourceLabel())}.</span>
+      <span>${candidates.length} stat-supported ${escapeHtml(role)} pick${candidates.length === 1 ? "" : "s"} · ${escapeHtml(getRiotDataSourceLabel())}</span>
+      <details><summary>How picks qualify</summary><p>Up to ${coverage.maximumPicks} picks with enough games, a positive matchup effect, and usable ability and rune evidence. ${coverage.entries} dated pairings qualify across ${coverage.rolesCovered}/${coverage.rolesTotal} lanes. Open each pick for its sources and patch.</p></details>
     </div>`;
   counterResults.innerHTML = (candidates.length
     ? candidates.map((result, index) => renderResearchedCounterCard(result, index)).join("")
-    : `<p class="empty-state matchup-empty">No pick meets the current evidence requirements for this champion and role. Missing samples, patch changes or unusable ability/rune evidence can prevent qualification. This does not mean the champion has no counters.</p>`)
-    + (tools.length ? `<details class="counter-ability-tools"><summary>Conditional ability tools · ${tools.length} options</summary><p>These narrower interactions may help a specific play. They are not recommended as proven winning matchups and do not fill the stat-supported shortlist.</p><div class="counter-results">${tools.map((result,index) => renderResearchedCounterCard(result,index,false,true)).join("")}</div></details>` : '');
+    : `<p class="empty-state matchup-empty">No stat-supported pick is available for this patch and role.${tools.length ? ' Open the conditional tools below for specific ability plays.' : ' Try another role or champion.'}</p>`)
+    + (tools.length ? `<details class="counter-ability-tools"><summary>Conditional ability tools · ${tools.length} options</summary><p>Use these for a specific ability interaction. Read the timing and watch-outs before picking.</p><div class="counter-results">${tools.map((result,index) => renderResearchedCounterCard(result,index,false,true)).join("")}</div></details>` : '');
 }
 
 function getMatchupSuggestions(enemy, role, enemyPosition) {

@@ -102,9 +102,11 @@ function selectChampion(name, role) {
   if (!champion) return;
   const targetRole = roles.includes(role) ? role : champion.roles[0];
   const wasEmpty = !roleState[targetRole];
-  if (favoriteState[targetRole] && favoriteState[targetRole] !== name) {
-    favoriteState[targetRole] = null;
+  for (const slot of roles.filter(slot => slot !== targetRole && roleState[slot] === name)) {
+    roleState[slot] = null;
+    favoriteState[slot] = null;
   }
+  favoriteState[targetRole] = name;
   roleState[targetRole] = name;
   if (wasEmpty && recommendRole?.value === targetRole) {
     recommendRole.value = roles.find((candidateRole) => !roleState[candidateRole]) || targetRole;

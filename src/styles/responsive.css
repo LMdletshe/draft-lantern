@@ -679,3 +679,46 @@
     text-align: left;
   }
 }
+
+@media (max-width: 1100px) {
+  .explorer-search-results {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+}
+@media (max-width: 700px) {
+  .explorer-search-results {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tier-panel {
+    padding: 12px;
+  }
+
+  .tier-controls {
+    align-items: flex-start;
+  }
+
+  .favorite-variant__reasons {
+    grid-template-columns: 1fr;
+  }
+
+  .favorite-variant__heading > strong {
+    white-space: normal;
+  }
+
+}
+@media (max-width: 420px) {
+  .squad-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-tab {
+    padding-inline: 10px;
+  }
+
+  .explorer-search-results {
+    grid-template-columns: 1fr;
+  }
+
+}

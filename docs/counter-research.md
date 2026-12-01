@@ -46,6 +46,11 @@ legal runes. Pages are explicitly **not statistically optimized**. There are no
 matchup-conditioned rune outcome samples. Unsupported pairs receive no generic
 page. Team Builder retains its separate researched synergy shortlist.
 
+Cards preview the first complete sentence of the interaction, play and risk,
+using champion spell keys where a long ability name would obscure the action.
+The full original plan remains expandable alongside its sources and runes.
+Eligibility and review gates continue to use the complete authored records.
+
 Riot ability names, normalized descriptions, selected full mechanic tooltips
 and rune effects are checked against reviewed snapshots. Drift withholds the
 affected plan. Missing live kit data uses dated references; it does not convert

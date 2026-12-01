@@ -1,3 +1,12 @@
+function getChampionClasses(champion) {
+  if (!champion) return [];
+  const classes = (champion.official?.tags || []).map(tag => riotClassLabels[tag]).filter(Boolean);
+  for (const [className, names] of Object.entries(championClassRefinements)) {
+    if (names.includes(champion.name)) classes.push(className);
+  }
+  return classes.length ? uniqueList(classes) : ["Specialist"];
+}
+
 function escapeHtml(value) {
   return String(value)
     .replaceAll("&", "&amp;")
@@ -258,6 +267,7 @@ function getChampionSearchHaystack(champion) {
     champion.official?.kitText || "",
     champion.profile?.powerCurve || "",
     champion.profile?.fightPattern || "",
+    ...getChampionClasses(champion),
     ...champion.roles,
     ...champion.tags,
     ...(champion.profile?.strengths || []),

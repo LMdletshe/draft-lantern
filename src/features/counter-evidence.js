@@ -99,15 +99,32 @@ function getCounterEvidenceStatus(inspection) {
     : `Reviewed ability snapshot ${counterMatchupReview.patch}`;
 }
 
+function getCounterSummary(text, rule) {
+  let summary = text.match(/^.*?(?<!\bDr)[.!?](?:\s|$)/)?.[0]?.trim() || text;
+  const abilities = rule.refs.map(ref => reviewedAbilityEvidence.abilities[ref]).filter(Boolean)
+    .sort((a, b) => b.name.length - a.name.length);
+  for (const ability of abilities) {
+    summary = summary.replaceAll(ability.name, ability.champion + ' ' + (ability.slot === 'P' ? 'passive' : ability.slot));
+  }
+  return summary.replaceAll('telegraphed', 'clearly signaled')
+    .replaceAll('before the contact', 'before it hits')
+    .replaceAll('disable immunity', 'crowd-control immunity')
+    .replaceAll('attack-focused trade', 'attack trade');
+}
+
 function renderCounterInteraction(result) {
   const { rule, inspection } = result;
   const context = rule.role === rule.enemyRole ? `${rule.role} matchup`
     : `${rule.role} answer to enemy ${rule.enemyRole}; team context`;
   return `
     <div class="counter-proof"><span>${escapeHtml(context)}</span><strong>${inspection.status === "current-kit" ? "Kit checked" : "Dated reference"}</strong></div>
-    <div class="counter-interaction"><h4>Specific interaction</h4><p>${escapeHtml(rule.why)}</p></div>
-    <div class="lane-tip"><strong>Execute the counter:</strong> ${escapeHtml(rule.play)}</div>
-    <div class="counter-risk"><strong>When it fails:</strong> ${escapeHtml(rule.risk)}</div>
+    <div class="counter-interaction"><h4>Why it helps</h4><p>${escapeHtml(getCounterSummary(rule.why, rule))}</p></div>
+    <div class="lane-tip"><strong>Your play</strong> ${escapeHtml(getCounterSummary(rule.play, rule))}</div>
+    <div class="counter-risk"><strong>Watch out</strong> ${escapeHtml(getCounterSummary(rule.risk, rule))}</div>
+    <details class="counter-sources counter-full-plan"><summary>Full matchup plan</summary>
+      <p>${escapeHtml(rule.why)}</p><p><strong>Your play</strong> ${escapeHtml(rule.play)}</p>
+      <p><strong>Watch out</strong> ${escapeHtml(rule.risk)}</p>
+    </details>
     <details class="counter-sources">
       <summary>Evidence and patch review</summary>
       <p>${escapeHtml(getCounterEvidenceStatus(inspection))}. Tactical review: ${escapeHtml(counterMatchupReview.patch)} (${escapeHtml(counterMatchupReview.date)}). Official abilities support the interaction; the counter plan is authored analysis, not Riot matchup statistics.</p>

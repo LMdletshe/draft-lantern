@@ -18,10 +18,12 @@ Draft Lantern brings champion exploration, five-role team building, researched s
 
 ## What the app includes
 
-- **Champion Explorer** with roster search, roles, champion details, modeled profiles, and matchup tools.
-- **Team Builder** for five-role drafts, team balance, composition risks, game plans, and next-pick ideas.
+- **Tier List** as the first tab, with All, Top, Jungle, Mid, ADC, and Support filters and labeled off-role picks. Its S–D tiers estimate champion and role fit.
+- **Champion Explorer** with roster search and class filters for tanks, duelists, bruisers, mages, marksmen, assassins, enchanters, and utility champions. Champions can have several classes.
+- **Team Builder** for five-role drafts, team balance, composition risks, game plans, and next-pick ideas. Select your champions, choose a comp style, and use **Build squad** to fill the remaining roles from adapted comp templates and usable reviewed pairs.
 - **Team synergy suggestions** with three researched options by default and an option to expand to six when enough reviewed pairings qualify. The library describes ability interactions and limitations. Its pair research is tactical analysis, not measured duo win rates.
 - **Matchup research** with up to six stat-supported picks when the evidence qualifies. Lanes with fewer qualifying picks show a shorter list. Conditional ability interactions appear separately and do not fill the outcome-based shortlist.
+- **Short matchup explanations** show why an ability helps, how to use it, and one watch-out. Expand the full plan, evidence, or rune panel for the complete research.
 - **Matchup rune plans** for researched directed pairings, including rune choices, reasoning, and validation against the loaded rune catalogue. These are authored tactical plans, not statistically proven optimal pages.
 - **Premade compositions** with team styles, variations, swaps, and early-, mid-, and late-game plans.
 - **Draft Room** for comparing two teams, their win conditions, strengths, risks, and game stages.
@@ -31,6 +33,10 @@ Draft Lantern brings champion exploration, five-role team building, researched s
 ## How recommendations work
 
 Draft Lantern combines Riot’s public Data Dragon roster and champion ability descriptions with authored champion profiles, reviewed ability interactions, team-role rules, and dated game-outcome research.
+
+Squad building preserves locked champions and adapts the selected Premade Comps style, its variations, and role swaps. It weighs reviewed ability links alongside the template's role needs and modeled team balance. Each squad shows its reviewed connections and labels other contributions as template roles. Loading a squad fills the open roles while keeping the original core locked. Individual next-pick suggestions continue to require a usable reviewed pairing.
+
+Champion class filters map Riot's broad classes into familiar labels, including Fighter as Bruiser. Authored Duelist and Enchanter refinements allow more specific browsing. These labels can overlap. The damage-mix model treats Locke as mixed damage to account for Silver Stake's magic on-hit damage alongside his attacks.
 
 Matchup recommendations depend on the available outcome evidence. The published all-ranks snapshot dated 2026-11-05 contains 23 qualifying pairings across 21 of 263 supported enemy lanes. A pairing must pass sample, patch, effect, and evidence checks to appear in the stat-supported shortlist. This is a limited snapshot of game-result associations. It does not establish that a pick is a hard counter or predict an individual lane result.
 

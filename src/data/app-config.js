@@ -193,7 +193,7 @@ const magicDamageChampions = new Set([
 ]);
 
 const hybridDamageChampions = new Set([
-  "Corki", "Ezreal", "Jax", "Kai'Sa", "Kog'Maw", "Shaco", "Smolder", "Varus",
+  "Corki", "Ezreal", "Jax", "Kai'Sa", "Kog'Maw", "Locke", "Shaco", "Smolder", "Varus",
   "Volibear", "Yone"
 ]);
 
@@ -474,3 +474,11 @@ const draftSequence = [
     { type: "pick", side: "Red", role }
   ])
 ];
+
+// Riot's broad classes, plus authored playstyle refinements used for browsing.
+const championClasses = ["Tank", "Duelist", "Bruiser", "Mage", "Marksman", "Assassin", "Enchanter", "Utility", "Specialist"];
+const riotClassLabels = { Tank: "Tank", Fighter: "Bruiser", Mage: "Mage", Marksman: "Marksman", Assassin: "Assassin", Support: "Utility" };
+const championClassRefinements = {
+  Duelist: ["Bel'Veth", "Camille", "Fiora", "Gwen", "Irelia", "Jax", "Master Yi", "Nilah", "Riven", "Tryndamere", "Viego", "Yasuo", "Yone"],
+  Enchanter: ["Ivern", "Janna", "Karma", "Lulu", "Milio", "Nami", "Renata Glasc", "Senna", "Seraphine", "Sona", "Soraka", "Taric", "Yuumi"]
+};

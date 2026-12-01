@@ -3,10 +3,8 @@ function switchView(viewId) {
   document.querySelectorAll(".view-tab").forEach((tab) => tab.classList.toggle("is-active", tab.dataset.view === viewId));
   if (viewId === "draftRoomView") renderDraftRoom();
   if (viewId === "premadeView") renderPremadeComps();
-  if (viewId === "championExplorerView") {
-    renderChampionExplorer();
-    renderChampionTierList();
-  }
+  if (viewId === "championExplorerView") renderChampionExplorer();
+  if (viewId === "tierView") renderChampionTierList();
   window.scrollTo({ top: document.querySelector(".view-tabs").offsetTop - 12, behavior: "smooth" });
 }
 
@@ -132,7 +130,28 @@ explorerSearch.addEventListener("keydown", (event) => {
 });
 explorerRole.addEventListener("change", renderChampionExplorer);
 explorerStrength.addEventListener("change", renderChampionExplorer);
-tierRole.addEventListener("change", renderChampionTierList);
+tierRoleTabs.addEventListener("click", event => {
+  const button = event.target.closest("[data-tier-role]");
+  if (!button) return;
+  activeTierRole = button.dataset.tierRole;
+  renderChampionTierList();
+});
+explorerClassTabs.addEventListener("click", event => {
+  const button = event.target.closest("[data-champion-class]");
+  if (!button) return;
+  activeExplorerClass = button.dataset.championClass;
+  explorerSearch.value = "";
+  const first = champions.find(champion => activeExplorerClass === "All" || getChampionClasses(champion).includes(activeExplorerClass));
+  if (first && !getChampionClasses(getChampion(activeExplorerChampion)).includes(activeExplorerClass) && activeExplorerClass !== "All") activeExplorerChampion = first.name;
+  renderChampionExplorer();
+});
+favoriteStyle.addEventListener("change", () => {
+  const style = squadStyleProfiles[favoriteStyle.value];
+  if (style) recommendGoal.value = style.goal;
+  renderFavoriteBuilder();
+  renderRecommendations();
+});
+document.querySelector("#buildSquad").addEventListener("click", buildSquadSuggestions);
 tierIncludeOffRole.addEventListener("change", renderChampionTierList);
 explorerSearchResults.addEventListener("click", (event) => {
   const button = event.target.closest("[data-explorer-champion]");
@@ -140,7 +159,10 @@ explorerSearchResults.addEventListener("click", (event) => {
 });
 tierList.addEventListener("click", (event) => {
   const button = event.target.closest("[data-tier-champion]");
-  if (button) selectExplorerChampion(button.dataset.tierChampion);
+  if (!button) return;
+  activeExplorerClass = "All";
+  selectExplorerChampion(button.dataset.tierChampion);
+  switchView("championExplorerView");
 });
 explorerProfile.addEventListener("click", (event) => {
   const button = event.target.closest("[data-explorer-pick]");

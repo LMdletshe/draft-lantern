@@ -179,3 +179,12 @@ Automated daily check-ins will appear below.
 - 2026-11-28 16:11:34 UTC daily check-in
 - 2026-11-29 16:16:53 UTC daily check-in
 - 2026-11-30 20:15:46 UTC daily check-in
+
+## 2026-12-01 - Tier List, champion classes and template squads
+
+- Moved Tier List into its own first tab with All and five role filters, labeled off-role picks, and links into Champion Explorer. Tier logic and styles now have their own feature files.
+- Added overlapping class filters and class labels to Champions, using Riot classes plus authored Duelist and Enchanter refinements. Search includes these labels.
+- Added comp-style squad generation around locked picks. Search reuses the Premade Comps rosters, variations and role swaps, considers usable reviewed ability links, and scores team balance. Results show reviewed combos and template roles, preserve the locked core, and prevent duplicate champions. Locke's damage-mix model includes his magic on-hit passive.
+- Shortened visible matchup explanations into why, play and watch-out previews. Complete authored plans, source disclosures and rune pages remain expandable.
+- All 53 regression tests passed. Both offline research audits, changed JavaScript syntax checks, the static build and asset-reference checks passed. Browser checks covered the Locke-in-Mid flow, style changes, loading a squad, tier/off-role filtering, champion classes, matchup disclosures and layouts from 320 to 1280 pixels, with no application console errors observed.
+- Live Riot Data Dragon 16.23.1 requires a research refresh. The dated 16.22.1 outcome snapshot qualifies zero current-patch picks. The counter audit reports 2,098 usable ability tools and 95 directed plans needing ability/rune review. The full synergy live audit requests explicit review beyond its 16.21.1 snapshot.

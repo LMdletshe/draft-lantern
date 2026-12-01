@@ -53,10 +53,23 @@ not covered, and not every open role has three or six suitable choices.
 Some combinations can have no eligible suggestion. Do not add a pair merely
 to meet a quota; review its actual mechanics first.
 
-The next-pick strip uses this research gate. Favorite-core full-team variants,
-Draft Room suggestions, broad draft warnings and premade templates continue to
-use their existing modeled/curated logic; they are not newly research-verified
-by this change.
+The next-pick strip uses this research gate. Full squads adapt the selected
+Premade Comps template, its named variations and role swaps around the locked
+champions. Squad search considers all remaining role orders, retains a bounded
+set of candidate teams, and ranks template fit, usable reviewed links, the
+chosen goal and modeled team balance. The default uses native roles. Enabling
+off-role picks allows plausible alternatives with a role-fit score of at least
+0.58. Selected champions keep their assigned roles.
+
+An added squad pick comes from the template's role pool or a usable reviewed
+pairing with a teammate. The result shows concrete reviewed connections and
+labels other contributions as template roles. A template role can remain
+available when a pair's evidence needs review, with that pair omitted from the
+research count and source panels. These squads combine curated composition
+plans and authored analysis. They do not establish a measured full-team win rate.
+Changing locks, style, role settings or loaded Riot data clears stale suggestions.
+Loading a squad preserves the original locked core. Draft Room suggestions,
+broad draft warnings and the templates retain their modeled/curated scope.
 
 ## Validation
 
@@ -65,6 +78,10 @@ no-filler behavior, selected/excluded picks, goal changes, changed mechanics,
 dated sources, multi-partner ranking, replacements and expansion resets,
 alongside existing matchup/rune regression tests. Live source comparison
 confirmed all 239 reviewed ability records against Data Dragon 16.21.1.
+
+`tests/draft-planner.test.cjs` checks the Locke-in-Mid example, all twelve comp
+styles with multiple locked champions, native-role eligibility, distinct picks,
+source drift, stale actions and loading a squad while preserving its core.
 
 Run `node scripts/check-team-synergy.cjs --live --write-audit` to check source
 names, descriptions and required tooltips against official data, verify role

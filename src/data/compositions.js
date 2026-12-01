@@ -608,3 +608,19 @@ const favoriteCompProfiles = [
     tags: ["peel", "shield", "frontline", "scaling", "disengage"]
   }
 ];
+
+// Full-squad styles reuse the templates and their role rosters above.
+const squadStyleProfiles = {
+  "wombo-combo": { goal: "teamfight", plan: "Start with crowd control, then layer area damage while enemies are grouped." },
+  "protect-jinx": { goal: "protect", plan: "Keep the carries behind a frontline. Save shields and control for anyone diving them." },
+  "global-pick": { goal: "pick", plan: "Find an isolated enemy, arrive together, then turn the catch into an objective." },
+  "siege-net": { goal: "pick", plan: "Push first, chip enemies from range, and use catches to open a safe path to towers." },
+  "simple-engage": { goal: "teamfight", plan: "Follow one clear engage call. Chain control on the same target and move to an objective." },
+  "front-to-back": { goal: "protect", plan: "Let the frontline hold space while the carries hit the nearest safe target." },
+  "anti-dive": { goal: "protect", plan: "Hold your defensive spells. Stop the enemy dive, then punish their spent cooldowns." },
+  "catch-reset": { goal: "pick", plan: "Catch one enemy, focus them together, then use the opening to keep the fight moving." },
+  "dive-reset": { goal: "early", plan: "Choose one backline target and enter together. Keep enough protection for your follow-up damage." },
+  "one-three-one": { goal: "scaling", plan: "Pressure side lanes while the middle group clears safely. Collapse when an enemy overcommits." },
+  "early-skirmish": { goal: "early", plan: "Move with lane priority, take small fights together, and spend the lead on objectives." },
+  "objective-zone": { goal: "teamfight", plan: "Arrive early, control the entrances, and make enemies walk into your damage and crowd control." }
+};

@@ -5,12 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#101419" />
     <title>Draft Lantern</title>
-    <link rel="stylesheet" href="src/styles/styles.css?v=20261024-team-synergy" />
+    <link rel="stylesheet" href="src/styles/styles.css?v=20261201-draft-refresh" />
     <link rel="stylesheet" href="src/styles/premade.css?v=20261003-premade-variants" />
-    <link rel="stylesheet" href="src/styles/matchups.css?v=20261105-qualified-matchups" />
+    <link rel="stylesheet" href="src/styles/tier-list.css?v=20261201-draft-refresh" />
+    <link rel="stylesheet" href="src/styles/matchups.css?v=20261201-draft-refresh" />
     <link rel="stylesheet" href="src/styles/draft-room.css" />
     <link rel="stylesheet" href="src/styles/learn.css" />
-    <link rel="stylesheet" href="src/styles/responsive.css?v=20261023-matchup-spacing" />
+    <link rel="stylesheet" href="src/styles/responsive.css?v=20261201-draft-refresh" />
   </head>
   <body>
     <main class="app-shell">
@@ -27,13 +28,36 @@
       </section>
 
       <nav class="view-tabs" aria-label="App views">
-        <button class="view-tab is-active" type="button" data-view="championExplorerView">Champions</button>
+        <button class="view-tab is-active" type="button" data-view="tierView">Tier List</button>
+        <button class="view-tab" type="button" data-view="championExplorerView">Champions</button>
         <button class="view-tab" type="button" data-view="matchupView">Matchups</button>
         <button class="view-tab" type="button" data-view="builderView">Team Builder</button>
         <button class="view-tab" type="button" data-view="premadeView">Premade Comps</button>
         <button class="view-tab" type="button" data-view="draftRoomView">Draft Room</button>
         <button class="view-tab" type="button" data-view="learnView">How to Play</button>
       </nav>
+
+      <section id="tierView" class="app-view tier-view" aria-label="Champion tier list">
+        <div class="panel tier-panel">
+          <section class="champion-tier-section" aria-label="Current patch champion tier model">
+            <div class="champion-tier-section__header">
+              <div>
+                <p class="eyebrow">Current Patch Model</p>
+                <h2>Champion tier list</h2>
+              </div>
+              <div class="tier-controls">
+                <div id="tierRoleTabs" class="filter-tabs" role="group" aria-label="Tier list role"></div>
+                <label class="toggle-field toggle-field--control">
+                  <input id="tierIncludeOffRole" type="checkbox" checked />
+                  <span>Include off-role picks</span>
+                </label>
+              </div>
+            </div>
+            <p id="tierFilterHint" class="filter-hint"></p>
+            <div id="tierList" class="tier-list" aria-live="polite"></div>
+          </section>
+        </div>
+      </section>
 
       <section id="builderView" class="app-view is-hidden" aria-label="Team builder">
         <div class="workspace">
@@ -93,8 +117,8 @@
           <section class="favorite-builder" aria-label="Build a team around favorite champions">
             <div class="section-heading">
               <div>
-                <p class="eyebrow">Favorite Core</p>
-                <h2>Build around your champions</h2>
+                <p class="eyebrow">Your Squad</p>
+                <h2>Build around your picks</h2>
               </div>
               <button id="useCurrentPicks" class="text-button" type="button">Lock current picks</button>
             </div>
@@ -112,6 +136,11 @@
               <button id="clearFavorites" class="text-button text-button--danger" type="button">Clear</button>
             </div>
 
+            <div class="squad-controls">
+              <label><span>Comp style</span><select id="favoriteStyle"></select></label>
+              <button id="buildSquad" class="text-button" type="button">Build squad</button>
+            </div>
+            <p id="squadStatus" class="filter-hint" role="status"></p>
             <div id="favoriteCore" class="favorite-core"></div>
             <div id="favoriteCompSuggestions" class="favorite-comp-suggestions" aria-live="polite"></div>
           </section>
@@ -140,7 +169,7 @@
                 </label>
               </div>
             </div>
-            <p class="recommendation-basis">Specific ability interactions with your selected teammates. Ranked by researched connections, your goal and modeled team needs; not measured pair win rates. Three picks by default, up to six when enough qualify.</p>
+            <p class="recommendation-basis">Ability combos with your selected teammates. Choose a role and goal to see up to six reviewed partners.</p>
             <p id="teamSynergyCoverage" class="recommendation-basis"></p>
             <p id="recommendationStatus" class="recommendation-status" role="status"></p>
             <div id="recommendations" class="recommendation-grid"></div>
@@ -213,7 +242,7 @@
         </div>
       </section>
 
-      <section id="championExplorerView" class="app-view champion-explorer-view" aria-label="Champion explorer and counter plans">
+      <section id="championExplorerView" class="app-view is-hidden champion-explorer-view" aria-label="Champion explorer and counter plans">
         <div class="panel champion-explorer-panel">
           <div class="panel__header">
             <div>
@@ -226,7 +255,7 @@
           <div class="explorer-controls">
             <label class="search-field">
               <span>Search champion</span>
-              <input id="explorerSearch" type="search" placeholder="Xin Zhao, Ahri, tank..." autocomplete="off" />
+              <input id="explorerSearch" type="search" placeholder="Search by champion or playstyle..." autocomplete="off" />
             </label>
             <label>
               <span>Opponent role</span>
@@ -238,6 +267,7 @@
             </label>
           </div>
 
+          <div id="explorerClassTabs" class="filter-tabs" role="group" aria-label="Champion classes"></div>
           <div id="explorerSearchResults" class="explorer-search-results"></div>
           <div id="explorerProfile" class="explorer-profile"></div>
           <details class="explorer-counter-disclosure">
@@ -250,25 +280,7 @@
             </summary>
             <div id="explorerCounterResults" class="explorer-counter-results" aria-live="polite"></div>
           </details>
-          <section class="champion-tier-section" aria-label="Current patch champion tier model">
-            <div class="champion-tier-section__header">
-              <div>
-                <p class="eyebrow">Current Patch Model</p>
-                <h2>Champion tiers</h2>
-              </div>
-              <div class="tier-controls">
-                <label>
-                  <span>Role filter</span>
-                  <select id="tierRole"></select>
-                </label>
-                <label class="toggle-field toggle-field--control">
-                  <input id="tierIncludeOffRole" type="checkbox" checked />
-                  <span>Include plausible off-role picks</span>
-                </label>
-              </div>
-            </div>
-            <div id="tierList" class="tier-list" aria-live="polite"></div>
-          </section>
+
         </div>
       </section>
 
@@ -392,34 +404,35 @@
       <div id="championDetails"></div>
     </dialog>
 
-    <script src="src/data/app-config.js?v=20261005-matchup-hard-counters"></script>
+    <script src="src/data/app-config.js?v=20261201-draft-refresh"></script>
     <script src="src/data/champions.js"></script>
     <script src="src/data/roster-snapshot.js?v=20261105-qualified-matchups"></script>
-    <script src="src/data/compositions.js?v=20261003-premade-variants"></script>
+    <script src="src/data/compositions.js?v=20261201-draft-refresh"></script>
     <script src="src/data/runes.js?v=20261105-qualified-matchups"></script>
     <script src="src/data/counter-matchups.js?v=20261105-qualified-matchups"></script>
     <script src="src/data/counter-roster.js?v=20261105-qualified-matchups"></script>
     <script src="src/data/counter-options.js?v=20261105-qualified-matchups"></script>
     <script src="src/data/counter-six-options.js?v=20261105-qualified-matchups"></script>
     <script src="src/data/ability-evidence.js?v=20261105-qualified-matchups"></script>
-    <script src="src/data/matchup-outcomes.js?v=20261105-qualified-matchups"></script>
+    <script src="src/data/matchup-outcomes.js?v=20261201-draft-refresh"></script>
     <script src="src/data/team-synergies.js?v=20261024-full-team-synergy"></script>
-    <script src="src/core/state.js"></script>
-    <script src="src/core/dom.js?v=20261024-full-team-synergy"></script>
-    <script src="src/core/utils.js?v=20261024-team-synergy"></script>
-    <script src="src/features/team-builder.js"></script>
+    <script src="src/core/state.js?v=20261201-draft-refresh"></script>
+    <script src="src/core/dom.js?v=20261201-draft-refresh"></script>
+    <script src="src/core/utils.js?v=20261201-draft-refresh"></script>
+    <script src="src/features/team-builder.js?v=20261201-draft-refresh"></script>
     <script src="src/features/draft-analysis.js"></script>
     <script src="src/features/team-synergy.js?v=20261024-full-team-synergy"></script>
     <script src="src/features/recommendations.js?v=20261024-full-team-synergy"></script>
-    <script src="src/features/favorite-builder.js"></script>
+    <script src="src/features/favorite-builder.js?v=20261201-draft-refresh"></script>
     <script src="src/features/premade-comps.js?v=20261003-premade-variants"></script>
-    <script src="src/features/counter-evidence.js?v=20261105-qualified-matchups"></script>
-    <script src="src/features/matchup-outcomes.js?v=20261105-qualified-matchups"></script>
+    <script src="src/features/counter-evidence.js?v=20261201-draft-refresh"></script>
+    <script src="src/features/matchup-outcomes.js?v=20261201-draft-refresh"></script>
     <script src="src/features/runes.js?v=20261105-qualified-matchups"></script>
-    <script src="src/features/matchups.js?v=20261105-qualified-matchups"></script>
+    <script src="src/features/tier-list.js?v=20261201-draft-refresh"></script>
+    <script src="src/features/matchups.js?v=20261201-draft-refresh"></script>
     <script src="src/features/persistence.js"></script>
     <script src="src/features/draft-room.js"></script>
-    <script src="src/core/app.js?v=20261024-team-synergy"></script>
+    <script src="src/core/app.js?v=20261201-draft-refresh"></script>
     <script src="src/features/learn.js"></script>
     <script src="src/guides/top-lane-theory.js"></script>
     <script src="src/guides/jungle-theory.js"></script>

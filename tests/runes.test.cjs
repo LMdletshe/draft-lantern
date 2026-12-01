@@ -199,7 +199,7 @@ test('empty outcome shortlist and conditional tools render in separate sections'
     const matchupOverview={innerHTML:''},counterResults={innerHTML:''};
     renderCounters(); counterResults.innerHTML;
   `,api.context);
-  assert.match(html,/No pick meets the current evidence requirements/);
+  assert.match(html,/No stat-supported pick is available for this patch and role/);
   assert.match(html,/<details class="counter-ability-tools">/);
   assert.doesNotMatch(html.split('<details class="counter-ability-tools">')[0],/Stat-supported pick/);
   const qualified=vm.runInContext("enemyPick.value='Garen';renderCounters();counterResults.innerHTML",api.context);
@@ -264,7 +264,7 @@ test("rendered cards name the interaction and failure window without invented pr
   const api = setup();
   const row = api.getResearchedCounters(api.getChampion("Malphite"), "Top", "Top")[0];
   const html = api.renderResearchedCounterCard(row, 0);
-  assert.match(html, /Hijack/); assert.match(html, /When it fails/); assert.match(html, /Second Wind/);
+  assert.match(html, /Hijack/); assert.match(html, /Watch out/); assert.match(html, /Second Wind/);
   assert.doesNotMatch(html, /% proof|Hard-counter confidence|General advantage/);
   assert.notEqual(api.getEvidenceBackedDifficulty(99).key, "hard");
 });
